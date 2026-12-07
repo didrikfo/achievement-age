@@ -162,5 +162,6 @@ Check every record:
 3. Every name, place, number and outcome in `text` is still there (artifacts aside).
 4. It reads like a sentence a person would write: no repeated name right after the hinge, no
    stranded clauses, no "as a [label]" that isn't the office the person acted in, no label
-   bolted on as its own sentence, no Markdown, ends with a period.
+   bolted on as its own sentence, no epithet ("the navigator", "the dictator") standing in for
+   the person after the hinge, no Markdown, ends with a period.
 5. `text` and `name` are copied unchanged.
