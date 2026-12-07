@@ -508,5 +508,200 @@
     "event_id": 795,
     "issue_type": "facts",
     "detail": "missing from phrase: British"
+  },
+  {
+    "event_id": 802,
+    "issue_type": "match",
+    "detail": "James Cook was already dead on this date; the ship's return is not something he did at this age."
+  },
+  {
+    "event_id": 819,
+    "issue_type": "match",
+    "detail": "Pope Sixtus IV was already dead when his successor was chosen; this is not something he did at this age."
+  },
+  {
+    "event_id": 824,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Sayyid Qutb' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 825,
+    "issue_type": "match",
+    "detail": "Pope Pius II was already dead when his successor was chosen; this is not something he did at this age."
+  },
+  {
+    "event_id": 835,
+    "issue_type": "facts",
+    "detail": "missing from phrase: United, States"
+  },
+  {
+    "event_id": 859,
+    "issue_type": "match",
+    "detail": "Name appears only in the airport's name, and John F. Kennedy was already dead by 1970."
+  },
+  {
+    "event_id": 860,
+    "issue_type": "match",
+    "detail": "Name appears only in the arts center's name, and John F. Kennedy was already dead by 1971."
+  },
+  {
+    "event_id": 862,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 871,
+    "issue_type": "source",
+    "detail": "Text is a sentence fragment with no main verb."
+  },
+  {
+    "event_id": 880,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Birth"
+  },
+  {
+    "event_id": 898,
+    "issue_type": "source",
+    "detail": "Text implies the Council of Europe was founded on the date of Churchill's Zurich speech; worth checking the date."
+  },
+  {
+    "event_id": 929,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of a power station; Enrico Fermi had already died by 1966."
+  },
+  {
+    "event_id": 944,
+    "issue_type": "match",
+    "detail": "Anwar Sadat had already been assassinated; the event is Hosni Mubarak's election."
+  },
+  {
+    "event_id": 947,
+    "issue_type": "facts",
+    "detail": "missing from phrase: France"
+  },
+  {
+    "event_id": 948,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Union"
+  },
+  {
+    "event_id": 961,
+    "issue_type": "match",
+    "detail": "Huldrych Zwingli died in 1531, so this 1534 event happened after his death."
+  },
+  {
+    "event_id": 962,
+    "issue_type": "match",
+    "detail": "Charles I was executed in 1649, so this 1660 event happened after his death."
+  },
+  {
+    "event_id": 970,
+    "issue_type": "match",
+    "detail": "Erwin Rommel was already dead; this is his funeral, not something he did."
+  },
+  {
+    "event_id": 970,
+    "issue_type": "facts",
+    "detail": "missing from phrase: The"
+  },
+  {
+    "event_id": 978,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Moshe Dayan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 983,
+    "issue_type": "subject",
+    "detail": "suggested subject \"Felim O'Neill of Kinard\" recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 998,
+    "issue_type": "source",
+    "detail": "Text is a sentence fragment with no verb and gives little detail of the event."
+  },
+  {
+    "event_id": 999,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Israel"
+  },
+  {
+    "event_id": 1002,
+    "issue_type": "match",
+    "detail": "Louis IX was already dead; the agreement was made by his brother Charles I of Anjou."
+  },
+  {
+    "event_id": 1004,
+    "issue_type": "match",
+    "detail": "Joseph Stalin was already dead; the event concerns his body."
+  },
+  {
+    "event_id": 1009,
+    "issue_type": "match",
+    "detail": "Joseph Stalin was already dead; the event concerns his body."
+  },
+  {
+    "event_id": 1010,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Citing"
+  },
+  {
+    "event_id": 1030,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Erwin Rommel' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1030,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Disobeying"
+  },
+  {
+    "event_id": 1033,
+    "issue_type": "subject",
+    "detail": "suggested subject 'William III of Orange' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1052,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Robert McNamara' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1062,
+    "issue_type": "match",
+    "detail": "Name appears only in the airport name; John F. Kennedy was long dead by 2001."
+  },
+  {
+    "event_id": 1067,
+    "issue_type": "facts",
+    "detail": "missing from phrase: British"
+  },
+  {
+    "event_id": 1077,
+    "issue_type": "facts",
+    "detail": "missing from phrase: States"
+  },
+  {
+    "event_id": 1079,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Soviet, Union"
+  },
+  {
+    "event_id": 1089,
+    "issue_type": "facts",
+    "detail": "missing from phrase: British"
+  },
+  {
+    "event_id": 1091,
+    "issue_type": "match",
+    "detail": "Francisco Franco was already dead; the event is Juan Carlos being declared king after his death."
+  },
+  {
+    "event_id": 1092,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Ministership"
+  },
+  {
+    "event_id": 1099,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; the event is his assassin's killing."
   }
 ]
