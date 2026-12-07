@@ -189,6 +189,8 @@ def resolve_event_update(
     event_phrase = clean_phrase(result["event_phrase"])
     if result.get("match_problem"):
         review_entries.append({"event_id": event["id"], "issue_type": "match", "detail": str(result["match_problem"])})
+    if result.get("source_problem"):
+        review_entries.append({"event_id": event["id"], "issue_type": "source", "detail": str(result["source_problem"])})
 
     if mode == "phrasing":
         suggested = result.get("suggested_subject")

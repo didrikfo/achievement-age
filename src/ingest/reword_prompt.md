@@ -42,6 +42,10 @@ object has exactly these fields:
 
   Still write your best `event_phrase` when you set `match_problem`, but never attribute to
   `name` an action that `text` gives to someone else.
+- `source_problem`: usually `null`. Set it to one short sentence when `text` itself looks wrong
+  or garbled in a way you should not silently fix: a dynasty or people called a person, a date
+  that contradicts itself, a sentence that is cut off. Still follow `text` in the phrase; this
+  flag only sends the source for human review.
 
 ## Writing `event_phrase`
 
@@ -60,10 +64,22 @@ leading or trailing spaces.
   person held at the time**: "General", "Admiral", "Pope", "Queen", "Sir", "President",
   "Prime Minister", "Future U.S. President". Never invent a title and never add one that `text`
   does not support.
-- Keep this part short. Long descriptions ("Sinn Féin Lord Mayor of Cork", "Soviet Foreign
-  Minister", "Brazilian modernist painter") and job labels ("Diarist", "Aviator") go *after* the
-  hinge, where they read naturally: "Terence MacSwiney was when, as the Sinn Féin Lord Mayor of
-  Cork, he died after 74 days on hunger strike in Brixton Prison, England."
+- Instead of a title, you may keep a short identifying label that `text` puts in front of the
+  name, if it is at most three words: "Dutch statesman Johan van Oldenbarnevelt", "Japanese
+  Prime Minister Hara Takashi", "Joseon commander Won Gyun". Use a title or a label, not both.
+- Longer labels ("South American independence leader", "French playwright, journalist and
+  feminist") are woven into the sentence after the hinge where they read naturally, or shortened
+  to their core ("French playwright Olympe de Gouges"). Never bolt a label on as a sentence of
+  its own ("He was a Czech writer.").
+- **"as …" is for capacity only.** Write "as Prime Minister, he introduced an income tax" when the
+  person acted *in that office*. Do not use "as" to attach an identity, nationality, profession,
+  family relation or earlier name: "as a Dutch statesman, he was executed", "as the son of
+  Charles the Bald, he was crowned", "as an outspoken schoolgirl, she survived" and "as Mutsuhito,
+  he married" all read as if the label caused the event. And never repeat an office before the
+  hinge and again after it ("Prime Minister Zoran Đinđić was when … while serving as Prime
+  Minister of Serbia").
+- Other names for the person themself (an "aka" list, a birth name, a regnal name) may be dropped
+  when they add nothing to the event.
 - If `name` is spelled differently in `text` (diacritics, transliteration), use `name`'s spelling.
 
 ### What happened, after the hinge
@@ -71,6 +87,11 @@ leading or trailing spaces.
 - Make the person the grammatical subject or the clear focus of the clause, in active voice where
   you can: "…was when he led Union forces into position against Confederate General Robert E.
   Lee at the Battle of Mine Run", not "…was when Meade's Union forces took up positions…".
+- After the hinge, the person is "he", "she" or "they", never an epithet: "…was when the
+  French playwright was guillotined" or "…was when Joseph Stalin's daughter defected" reads as
+  if it were someone else. A label that has to stay goes before the name (at most three words:
+  "Joseph Stalin's daughter Svetlana Alliluyeva") or as an appositive right after the pronoun
+  ("she, a French playwright, journalist and feminist, was guillotined").
 - Refer back to the person with a pronoun (he, she, they), not by repeating their name. For a
   well-known historical figure you can use the pronoun everyone uses for them. Use a short form
   of the name only when you genuinely cannot tell, or when a pronoun would be ambiguous because
@@ -87,7 +108,8 @@ leading or trailing spaces.
 - Fold a framing prefix before a colon ("American Civil War:", "Death of Queen Elizabeth II:")
   into the sentence ("during the American Civil War") rather than dropping it.
 - Strip Wikipedia artifacts: citation brackets ("[12]", "[citation needed]"), leaked template CSS
-  (".mw-parser-output …{…}"), and "(b. …)"/"(d. …)" asides.
+  (".mw-parser-output …{…}"), "(b. …)"/"(d. …)" asides and "(see …)" cross-references. Repair
+  what scraping garbled: "33+1⁄2" is "33½", "km2" is "km²", a stray space before a colon goes.
 
 ### Fidelity
 
@@ -139,5 +161,6 @@ Check every record:
 2. Nothing is attributed to `name` that `text` says someone else did.
 3. Every name, place, number and outcome in `text` is still there (artifacts aside).
 4. It reads like a sentence a person would write: no repeated name right after the hinge, no
-   stranded clauses, no Markdown, ends with a period.
+   stranded clauses, no "as a [label]" that isn't the office the person acted in, no label
+   bolted on as its own sentence, no Markdown, ends with a period.
 5. `text` and `name` are copied unchanged.

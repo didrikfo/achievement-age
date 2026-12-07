@@ -380,6 +380,37 @@ next to their source text. `posthumous` and `embedded_name` rows are matching er
 rephrase can't fix: the new matching guards in `ingest.match_events` stop them for future ingests,
 but existing rows need a manual decision (delete the row, or correct `name`/`person_id`/`age_days`).
 
+
+### Running the pass resumably (`ingest.phrasing_run`)
+
+A full pass is ~135 Opus subagents and can outlast a usage window. `ingest.phrasing_run` keeps it
+restartable: Supabase is the state (a row is done once its `reword_prompt_version` is current), and
+the local files only queue work.
+
+```bash
+python -m ingest.phrasing_run backup      # once: old phrases -> backups/event_phrases_before_v3.json.gz (commit it)
+python -m ingest.phrasing_run prepare 8   # up to 8 chunks of 25 pending rows in data/tmp/phrasing_run/
+# dispatch one opus subagent per chunk -> <chunk>_result.json
+python -m ingest.phrasing_run merge       # merges valid results, moves them to merged/
+python -m ingest.phrasing_run status
+```
+
+Repeat prepare/dispatch/merge until `pending_rows` is 0. After an interruption just run `merge`
+then `prepare` again: rows already waiting in a chunk are never queued twice, and a lost container
+only loses unmerged results. A row whose phrase is held back by the format check twice
+(`MAX_ATTEMPTS`) stops being queued and is listed under `given_up_rows` for a manual look.
+
+The review log is `data/tmp/phrasing_run/review.json`. Besides the issue types above it holds
+`source` entries: the model thinks `text` itself is wrong or cut off (e.g. "the Berber Muslim leader
+Almohad"); the phrase still follows the text. `match`, `subject` and `source` entries need a human
+decision, which the pass never makes. To roll back a row, restore its `event_phrase` and
+`reword_prompt_version` from the backup file.
+
+2026-12 sample test (200 varied rows) added to the v3 prompt: "as a …" only for an office the
+person acted in, no labels bolted on as sentences or used as epithets after the hinge, short
+labels allowed before the name, scraping repairs (½, km²), and `source_problem`. New advisory
+checks: `identity label attached with 'as a/an'` (style) and `numbers in phrase but not in text`
+(facts).
 ## 10. Tag filtering preferences
 
 Run this in the SQL editor **before** deploying the tag-filtering application code — the app's

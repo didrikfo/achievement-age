@@ -80,6 +80,10 @@ MAX_PHRASE_CHARS = 420
 MAX_PHRASE_SENTENCES = 3
 
 _PARENTHESISED = re.compile(r"\([^)]*\)")
+#: "was when, as a Dutch statesman, he was executed": an identity label tied
+#: on with "as", which reads as if being a statesman caused the execution.
+#: "as Prime Minister" (an office the person acted in) has no article and passes.
+_AS_LABEL = re.compile(r"\bwas when,? as (?:a|an) ", re.IGNORECASE)
 _PROPER_NOUN = re.compile(r"\b[A-Z][^\W\d_]*\b")
 _NUMERAL = re.compile(r"\b\d[\d,]*\b")
 _MARKDOWN = re.compile(r"\*\*|__|(?<!\w)\*(?=\w)|`")
@@ -177,6 +181,9 @@ def lint_phrase(event_phrase: str, name: str) -> List[str]:
         if surname and surname in after[:2]:
             problems.append("name repeated right after the hinge instead of a pronoun")
 
+    if _AS_LABEL.search(phrase):
+        problems.append("identity label attached with 'as a/an' (reads as if it caused the event)")
+
     if len(phrase) > MAX_PHRASE_CHARS:
         problems.append(f"phrase is {len(phrase)} characters (limit {MAX_PHRASE_CHARS})")
     sentences = len(_SENTENCE_END.findall(phrase))
@@ -213,6 +220,9 @@ def assess_phrase(text: str, event_phrase: str, name: str) -> Tuple[Optional[str
     missing = check_facts_preserved(text or "", event_phrase)
     if missing:
         findings.append(("facts", f"missing from phrase: {', '.join(missing)}"))
+    added = check_numbers_added(text or "", event_phrase)
+    if added:
+        findings.append(("facts", f"numbers in phrase but not in text: {', '.join(added)}"))
     return hard, findings
 
 
@@ -254,6 +264,24 @@ def check_facts_preserved(text: str, event_phrase: str) -> List[str]:
             missing.append(token)
             seen.add(token)
     return missing
+
+
+def check_numbers_added(text: str, event_phrase: str) -> List[str]:
+    """Numerals in `event_phrase` that `text` does not contain. Advisory.
+
+    The prompt forbids adding facts, and a number the source never gave (a
+    date, a count, a death toll) is the most checkable kind of added fact.
+    Digits are compared with thousands separators removed, so "2,000" and
+    "2000" match; a number the text spells out ("eighty-four") still gets
+    flagged if the phrase writes it as digits, which is rare and worth a look.
+    """
+    source_numbers = {token.replace(",", "") for token in _NUMERAL.findall(text or "")}
+    added: List[str] = []
+    for token in _NUMERAL.findall(event_phrase or ""):
+        bare = token.replace(",", "").rstrip(",")
+        if bare and bare not in source_numbers and token not in added:
+            added.append(token)
+    return added
 
 
 #: The "(d. 1975)" aside Wikipedia's births lists end a description with. A

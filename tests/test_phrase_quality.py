@@ -4,6 +4,7 @@ against posthumous and embedded-name matches, and the read-only event audit."""
 from core.matching import full_sentence, normalize_name
 from ingest.audit_events import audit_event
 from ingest.enrichment import (
+    assess_phrase,
     check_phrase_format,
     clean_phrase,
     death_year_from_text,
@@ -183,3 +184,31 @@ def test_audit_event_skips_match_checks_for_structured_sources():
     }
     lookup = {"some laureate": {"name": "Some Laureate", "year": 1900, "month": 1, "day": 1, "death_year": 1950}}
     assert audit_event(event, lookup) == []
+
+
+def test_lint_flags_an_identity_label_tied_on_with_as():
+    phrase = "Johan van Oldenbarnevelt was when, as a Dutch statesman, he was executed in The Hague."
+    assert any("'as a/an'" in problem for problem in lint_phrase(phrase, "Johan van Oldenbarnevelt"))
+
+
+def test_lint_accepts_as_for_an_office_the_person_acted_in():
+    phrase = "Robin Cook was when, as Leader of the House of Commons, he resigned from the Cabinet."
+    assert not any("'as a/an'" in problem for problem in lint_phrase(phrase, "Robin Cook"))
+
+
+def test_check_numbers_added_flags_a_number_the_text_never_gave():
+    from ingest.enrichment import check_numbers_added
+
+    text = "A riot involving around 2,000 people breaks out."
+    assert check_numbers_added(text, "X was when a riot of around 2000 people broke out.") == []
+    assert check_numbers_added(text, "X was when a riot of 2,000 people broke out, killing 12.") == ["12"]
+
+
+def test_assess_phrase_reports_added_numbers_as_a_facts_finding():
+    hard, findings = assess_phrase(
+        "Lech Wałęsa is elected President of Poland.",
+        "Lech Wałęsa was when he was elected President of Poland with 74 percent of the vote.",
+        "Lech Wałęsa",
+    )
+    assert hard is None
+    assert ("facts", "numbers in phrase but not in text: 74") in findings

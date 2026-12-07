@@ -196,15 +196,16 @@ def merge_reworded_chunk(
                 {"name": event.get("name"), "text": event.get("text"), "issue_type": "tags", "detail": tag_reason}
             )
 
-        if result.get("match_problem"):
-            review_entries.append(
-                {
-                    "name": event.get("name"),
-                    "text": event.get("text"),
-                    "issue_type": "match",
-                    "detail": str(result["match_problem"]),
-                }
-            )
+        for flag, issue_type in (("match_problem", "match"), ("source_problem", "source")):
+            if result.get(flag):
+                review_entries.append(
+                    {
+                        "name": event.get("name"),
+                        "text": event.get("text"),
+                        "issue_type": issue_type,
+                        "detail": str(result[flag]),
+                    }
+                )
 
         correction, subject_reason = resolve_subject(event, result.get("suggested_subject"), births_lookup)
         if correction:
