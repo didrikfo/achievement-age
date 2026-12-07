@@ -1,0 +1,352 @@
+[
+  {
+    "event_id": 2,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Boris Bazhanov' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 17,
+    "issue_type": "source",
+    "detail": "The governor of the Netherlands in 1579 was Alexander Farnese, not his father Ottavio Farnese."
+  },
+  {
+    "event_id": 30,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Egypt"
+  },
+  {
+    "event_id": 35,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Philip Berrigan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 36,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Henry Howard' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 46,
+    "issue_type": "match",
+    "detail": "Buffalo Bill appears only in the name of the dam."
+  },
+  {
+    "event_id": 55,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Robert Falcon Scott' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 64,
+    "issue_type": "match",
+    "detail": "The name appears only in the airport's name, and John F. Kennedy was already dead by 1970."
+  },
+  {
+    "event_id": 89,
+    "issue_type": "match",
+    "detail": "Cromwell had been dead for over two years; this is a posthumous execution, not something he did at that age."
+  },
+  {
+    "event_id": 103,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Germany"
+  },
+  {
+    "event_id": 112,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of an airport."
+  },
+  {
+    "event_id": 116,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of an airport, and Kennedy was already dead on this date."
+  },
+  {
+    "event_id": 117,
+    "issue_type": "match",
+    "detail": "Lincoln is mentioned only through the anniversary of his birth; the event is Delaware's action."
+  },
+  {
+    "event_id": 120,
+    "issue_type": "match",
+    "detail": "Bruckner was already dead on this date; the premiere was posthumous."
+  },
+  {
+    "event_id": 132,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Thomas Cranmer' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 138,
+    "issue_type": "match",
+    "detail": "George VI was already dead on this date; this is his burial."
+  },
+  {
+    "event_id": 147,
+    "issue_type": "match",
+    "detail": "Enver Hoxha was already dead on this date; the event is the toppling of his statue."
+  },
+  {
+    "event_id": 156,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Werner Heisenberg' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 181,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Vetranio' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 183,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Samuel de Champlain' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 184,
+    "issue_type": "match",
+    "detail": "Text is about the Egyptian ruler Muhammad Ali; check this is not matched to the boxer of the same name."
+  },
+  {
+    "event_id": 189,
+    "issue_type": "match",
+    "detail": "Andrea Palladio was already dead; the theatre he designed opened after his death."
+  },
+  {
+    "event_id": 199,
+    "issue_type": "match",
+    "detail": "Joseph Stalin had already died; the event is Georgy Malenkov succeeding him."
+  },
+  {
+    "event_id": 199,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Georgy Malenkov' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 200,
+    "issue_type": "match",
+    "detail": "Joseph Stalin was already dead; the event is about his daughter Svetlana Alliluyeva."
+  },
+  {
+    "event_id": 200,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Svetlana Alliluyeva' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 201,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; this is a posthumous broadcast of his assassination film."
+  },
+  {
+    "event_id": 214,
+    "issue_type": "match",
+    "detail": "Francis Xavier was already dead; canonization is a posthumous honour."
+  },
+  {
+    "event_id": 220,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; the event is Jack Ruby's conviction."
+  },
+  {
+    "event_id": 220,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Jack Ruby' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 221,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; this is the reburial of his body."
+  },
+  {
+    "event_id": 230,
+    "issue_type": "match",
+    "detail": "Valentinian III was already dead; the event concerns his successor and widow."
+  },
+  {
+    "event_id": 230,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Petronius Maximus' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 234,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Frank Nitti' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 240,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Henry Morton Stanley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 242,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Rudolf von Gersdorff' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 243,
+    "issue_type": "facts",
+    "detail": "missing from phrase: American"
+  },
+  {
+    "event_id": 259,
+    "issue_type": "match",
+    "detail": "John F. Kennedy appears only in the name of the John F. Kennedy Space Center and was already dead in 1979."
+  },
+  {
+    "event_id": 265,
+    "issue_type": "match",
+    "detail": "Louis Armstrong appears only in the name of the airport and was already dead in 1967."
+  },
+  {
+    "event_id": 269,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Germany"
+  },
+  {
+    "event_id": 279,
+    "issue_type": "facts",
+    "detail": "missing from phrase: States"
+  },
+  {
+    "event_id": 284,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Bruno Richard Hauptmann' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 300,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Italian"
+  },
+  {
+    "event_id": 317,
+    "issue_type": "source",
+    "detail": "The text dates Stalin's defense of Tsaritsyn to 1920; it is usually dated to 1918."
+  },
+  {
+    "event_id": 324,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Israeli Foreign Affairs Minister Shimon Peres'"
+  },
+  {
+    "event_id": 327,
+    "issue_type": "match",
+    "detail": "Thomas Jefferson was long dead; this is a posthumous honour on his 200th birth anniversary."
+  },
+  {
+    "event_id": 327,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 328,
+    "issue_type": "match",
+    "detail": "Thomas Jefferson was long dead; this is a posthumous commemoration on his 233rd birthday."
+  },
+  {
+    "event_id": 350,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Angelo Secchi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 355,
+    "issue_type": "match",
+    "detail": "The event is John Adams's swearing-in; George Washington is only mentioned for comparison."
+  },
+  {
+    "event_id": 355,
+    "issue_type": "subject",
+    "detail": "suggested subject 'John Adams' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 363,
+    "issue_type": "source",
+    "detail": "The text says Bormann and Goebbels advised Göring himself that his telegram was treasonous, which seems garbled (they likely advised Hitler)."
+  },
+  {
+    "event_id": 365,
+    "issue_type": "match",
+    "detail": "Buffalo Bill appears only in the name of his show; the event is Annie Oakley's hiring by Nate Salsbury."
+  },
+  {
+    "event_id": 365,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Annie Oakley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 372,
+    "issue_type": "match",
+    "detail": "Abraham Lincoln was already dead on this date; the event is the killing of his assassin."
+  },
+  {
+    "event_id": 372,
+    "issue_type": "subject",
+    "detail": "suggested subject 'John Wilkes Booth' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 382,
+    "issue_type": "match",
+    "detail": "Adolf Hitler was already dead in 1983; the event concerns forged diaries attributed to him."
+  },
+  {
+    "event_id": 389,
+    "issue_type": "match",
+    "detail": "Adolf Hitler was already dead on this date; the event is the broadcast of his death."
+  },
+  {
+    "event_id": 391,
+    "issue_type": "match",
+    "detail": "Pope John Paul II was already dead on this date; the beatification is a posthumous honour."
+  },
+  {
+    "event_id": 419,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Meanwhile"
+  },
+  {
+    "event_id": 443,
+    "issue_type": "match",
+    "detail": "Name appears only in the later name of the airport; the event does not involve John F. Kennedy."
+  },
+  {
+    "event_id": 446,
+    "issue_type": "match",
+    "detail": "Event is about Muhammad Ali of Egypt in 1805; check this is not matched to the 20th-century boxer of the same name."
+  },
+  {
+    "event_id": 456,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Anne Boleyn' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 459,
+    "issue_type": "source",
+    "detail": "Text is a fragment with no verb describing what happened."
+  },
+  {
+    "event_id": 466,
+    "issue_type": "facts",
+    "detail": "missing from phrase: 80, 0, 1, 2"
+  },
+  {
+    "event_id": 467,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 470,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Johnny Carson' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 492,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; he appears only as the name of the ship."
+  },
+  {
+    "event_id": 497,
+    "issue_type": "match",
+    "detail": "Saddam Hussein is only mentioned to describe Ayad Allawi; the event is not about him."
+  },
+  {
+    "event_id": 497,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Ayad Allawi' recorded but not applied (phrasing pass)"
+  }
+]

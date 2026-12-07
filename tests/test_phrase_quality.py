@@ -212,3 +212,9 @@ def test_assess_phrase_reports_added_numbers_as_a_facts_finding():
     )
     assert hard is None
     assert ("facts", "numbers in phrase but not in text: 74") in findings
+
+
+def test_check_phrase_format_accepts_a_closing_quote_after_the_full_stop():
+    phrase = 'President Lyndon B. Johnson was when he announced: "I shall not seek another term as your President."'
+    assert check_phrase_format(phrase, "Lyndon B. Johnson") is None
+    assert check_phrase_format('X was when he said "no"', "X") == "phrase does not end with terminal punctuation"

@@ -134,7 +134,8 @@ def check_phrase_format(event_phrase: str, name: str) -> Optional[str]:
     if normalize_name(name) not in normalize_name(subject_span):
         return f"opening names {subject_span!r}, expected it to contain {name!r}"
 
-    if phrase[-1] not in ".!?":
+    # A closing quote or bracket may follow the full stop: …as your President."
+    if phrase.rstrip("\"'\u2019\u201d)")[-1:] not in (".", "!", "?"):
         return "phrase does not end with terminal punctuation"
 
     return None
