@@ -1,7 +1,8 @@
 """LLM helpers used during data preparation.
 
 Rewording (adding event_phrase, tags, and subject corrections to matched events)
-is done by spawning Claude Haiku subagents from within a Claude Code session -
+is done by spawning Claude subagents (model: ingest.enrichment.REWORD_MODEL)
+from within a Claude Code session -
 see prepare_reword_chunks and merge_reworded_chunk. This module has no
 network/API-calling code itself; it only prepares chunk files for a subagent
 to process (using ingest.enrichment.build_prompt for instructions) and merges
@@ -17,16 +18,17 @@ from typing import Dict, List, Tuple
 from core.config import DATA_DIR
 from core.io import load_json, save_to_json
 from ingest.enrichment import (
+    REWORD_CHUNK_SIZE,
     REWORD_PROMPT_VERSION,
-    check_facts_preserved,
-    check_phrase_format,
+    assess_phrase,
+    clean_phrase,
     load_births_lookup,
     resolve_subject,
     validate_tags,
     write_review_entries,
 )
 
-CHUNK_SIZE = 100
+CHUNK_SIZE = REWORD_CHUNK_SIZE
 CHUNK_DIR = DATA_DIR / "tmp" / "reword_chunks"
 REVIEW_PATH = DATA_DIR / "tmp" / "enrichment_review.json"
 
@@ -48,13 +50,18 @@ def _event_key(event: Dict) -> Tuple[object, object]:
     return (event.get("name"), event.get("text"))
 
 
+_LOWERCASE_AT_JOIN = frozenset(
+    "The A An In On At After During Before Following His Her Their Its This These".split()
+)
+
+
 def _fallback_event_phrase(event: Dict) -> str:
     """Deterministic name-onward phrase used when a subagent can't produce usable output.
 
     Mirrors exactly what core.matching.full_sentence's normalizer reconstructs
     for the oldest suffix-only rows: the plain name (never a title - we have no
-    source for one without the LLM) plus the original text, lowercased at the
-    join. Degraded but well-formed, and already in the current shape - no
+    source for one without the LLM) plus the original text, its first word
+    lowercased at the join when it is a function word. Degraded but well-formed, and already in the current shape - no
     tensed opening, since that's computed at display time, not stored.
 
     Records built this way are deliberately NOT stamped with
@@ -62,8 +69,13 @@ def _fallback_event_phrase(event: Dict) -> str:
     them later.
     """
     text = event.get("text", "") or ""
-    lowered = text[:1].lower() + text[1:] if text else text
-    return f"{event.get('name', '')} was when {lowered}"
+    first_word = text.split(" ", 1)[0]
+    # Only a sentence-initial function word is lowercased at the join: "The
+    # treaty is signed" -> "was when the treaty is signed", but "Marie Curie
+    # wrote" keeps its capital.
+    if first_word in _LOWERCASE_AT_JOIN:
+        text = text[:1].lower() + text[1:]
+    return f"{event.get('name', '')} was when {text}"
 
 
 def get_pending_events(
@@ -138,12 +150,16 @@ def merge_reworded_chunk(
     asks for it back unchanged). Any record that doesn't come back with a usable
     event_phrase (missing result file, invalid JSON, or a blank field) gets
     the deterministic fallback template instead, with no tags and no subject
-    correction attempted.
+    correction attempted. A returned phrase is first cleaned
+    (enrichment.clean_phrase); one that still fails the hard format check
+    is also replaced by the fallback and left unstamped, so it is re-queued.
 
     Records that do come back get their tags validated against
     ingest.enrichment.TAG_TAXONOMY and any suggested_subject validated against
     the known births list (ingest.enrichment.resolve_subject) - anything that
-    fails either check is recorded in review_path instead of applied. Returns
+    fails either check is recorded in review_path instead of applied. Style
+    and fact findings and any `match_problem` the model raised are recorded
+    there too. Returns
     how many records were merged.
     """
     chunk = load_json(chunk_path)
@@ -169,7 +185,7 @@ def merge_reworded_chunk(
 
         merged_event = {
             **event,
-            "event_phrase": result["event_phrase"],
+            "event_phrase": clean_phrase(result["event_phrase"]),
             "reword_prompt_version": REWORD_PROMPT_VERSION,
         }
 
@@ -178,6 +194,16 @@ def merge_reworded_chunk(
         if tag_reason:
             review_entries.append(
                 {"name": event.get("name"), "text": event.get("text"), "issue_type": "tags", "detail": tag_reason}
+            )
+
+        if result.get("match_problem"):
+            review_entries.append(
+                {
+                    "name": event.get("name"),
+                    "text": event.get("text"),
+                    "issue_type": "match",
+                    "detail": str(result["match_problem"]),
+                }
             )
 
         correction, subject_reason = resolve_subject(event, result.get("suggested_subject"), births_lookup)
@@ -191,31 +217,28 @@ def merge_reworded_chunk(
                 {"name": event.get("name"), "text": event.get("text"), "issue_type": "subject", "detail": subject_reason}
             )
 
-        # Format-checked against the post-correction name (merged_event["name"]),
-        # not the pre-correction one. The reword subagent always writes
-        # event_phrase about the original `name` it was given, never a
-        # substituted subject, so when a correction is applied the stored
-        # phrase still names the original person while merged_event["name"]
-        # now holds the corrected one. Checking against the post-correction
-        # name is expected to flag a mismatch in that case - a real signal,
-        # since the notification title/body built from event["name"] would
-        # disagree with the phrase's subject too.
-        format_reason = check_phrase_format(merged_event["event_phrase"], merged_event.get("name") or "")
-        if format_reason:
+        # Checked against the post-correction name (merged_event["name"]), not
+        # the pre-correction one. The reword subagent writes event_phrase about
+        # the `name` it was given, so when a correction is applied the phrase
+        # still names the original person and the check fails - correctly,
+        # since the notification built from event["name"] would disagree with
+        # the phrase's subject. Such a phrase (or any other that can't display
+        # correctly) is replaced by the deterministic fallback, unstamped, so
+        # the record is re-queued for rewording under its corrected name.
+        hard_reason, findings = assess_phrase(
+            event.get("text", ""), merged_event["event_phrase"], merged_event.get("name") or ""
+        )
+        if hard_reason:
             review_entries.append(
-                {"name": merged_event.get("name"), "text": event.get("text"), "issue_type": "format", "detail": format_reason}
+                {"name": merged_event.get("name"), "text": event.get("text"), "issue_type": "format", "detail": hard_reason}
             )
-
-        missing = check_facts_preserved(event.get("text", ""), merged_event["event_phrase"])
-        if missing:
-            review_entries.append(
-                {
-                    "name": merged_event.get("name"),
-                    "text": event.get("text"),
-                    "issue_type": "facts",
-                    "detail": f"missing from phrase: {', '.join(missing)}",
-                }
-            )
+            merged_event["event_phrase"] = _fallback_event_phrase(merged_event)
+            merged_event.pop("reword_prompt_version", None)
+        else:
+            for issue_type, detail in findings:
+                review_entries.append(
+                    {"name": merged_event.get("name"), "text": event.get("text"), "issue_type": issue_type, "detail": detail}
+                )
 
         merged.append(merged_event)
 

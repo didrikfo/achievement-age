@@ -146,8 +146,8 @@ Then run the one-off backfill (same environment/credentials as the earlier migra
 python -c "from ingest.backfill_event_enrichment import prepare_chunks; print(prepare_chunks())"
 ```
 
-This writes chunk files under `data/tmp/enrichment_chunks/`. Dispatch a Claude Haiku subagent per
-chunk file, using `ingest.enrichment.build_prompt()` for instructions, and save each subagent's
+This writes chunk files under `data/tmp/enrichment_chunks/`. Dispatch a Claude Opus subagent
+(`ingest.enrichment.REWORD_MODEL`) per chunk file, using `ingest.enrichment.build_prompt()` for instructions, and save each subagent's
 JSON response next to its chunk as `<chunk>_result.json`. Then merge each chunk:
 
 ```bash
@@ -212,7 +212,11 @@ venv\Scripts\python.exe -m ingest.match_events
 
 Appends matches to `data/events_with_age.json`, queues the rest in
 `data/tmp/subject_pending.json`, and logs implausible ages to
-`data/tmp/matching_review.json`. Safe to rerun — matches are deduped by
+`data/tmp/matching_review.json`. Two guards keep wrong people out: a candidate dated after the
+"(d. YYYY)" death year in the births list is implausible (a posthumous honour, a building named
+after them, someone breaking their record), and a name found only inside a longer name ("Aung San"
+in "Aung San Suu Kyi", "Nelson Piquet" in "Nelson Piquet Jr.", "John F. Kennedy" in "John F.
+Kennedy International Airport") is dropped, sending the event to Stage 2 if nothing else matched. Safe to rerun — matches are deduped by
 `(name, text)`, so a second run appends nothing new.
 
 **Stage 2 — LLM subject extraction** (run from inside a Claude Code session):
@@ -255,8 +259,9 @@ venv\Scripts\python.exe -c "from ingest.llm_utils import prepare_reword_chunks; 
 ```
 
 This splits whatever in `data/events_with_age.json` isn't already in
-`data/displayable_events.json` into chunk files under `data/tmp/reword_chunks/`. Dispatch a
-Haiku subagent per chunk using `ingest.enrichment.build_prompt()` for instructions, then
+`data/displayable_events.json` into chunk files under `data/tmp/reword_chunks/`. Dispatch an
+Opus subagent (`ingest.enrichment.REWORD_MODEL`) per chunk using `ingest.enrichment.build_prompt()`
+for instructions, then
 merge each chunk:
 
 ```bash
@@ -318,9 +323,9 @@ Finally, re-phrase every event that predates the current prompt:
 ./venv/Scripts/python.exe -c "from ingest.backfill_event_enrichment import prepare_chunks; print(len(prepare_chunks(mode='phrasing')))"
 ```
 
-Dispatch a Claude Haiku subagent per chunk file under `data/tmp/enrichment_chunks/`, using
-`ingest.enrichment.build_prompt()` for instructions, and save each response next to its chunk as
-`<chunk>_result.json`. Then merge each one:
+Dispatch a Claude Opus subagent (`ingest.enrichment.REWORD_MODEL`) per chunk file under
+`data/tmp/enrichment_chunks/`, using `ingest.enrichment.build_prompt()` for instructions, and save
+each response next to its chunk as `<chunk>_result.json`. Then merge each one:
 
 ```bash
 ./venv/Scripts/python.exe -c "from ingest.backfill_event_enrichment import merge_chunk; merge_chunk('data/tmp/enrichment_chunks/chunk_0000.json', 'data/tmp/enrichment_chunks/chunk_0000_result.json', mode='phrasing')"
@@ -333,8 +338,47 @@ picks up rows still below the current `REWORD_PROMPT_VERSION`.
 
 Afterwards, read `data/tmp/enrichment_review.json`. Expect a large number of `facts` entries — the
 fact check is deliberately over-sensitive and flagged roughly one record in six when prototyped, so
-it's a triage queue rather than a defect count. `format` entries are rarer and mean the subagent
-ignored the sentence template.
+it's a triage queue rather than a defect count. Other issue types:
+
+- `format`: the phrase can't display correctly (no or doubled hinge, wrong person before the
+  hinge, Markdown). It was **not** written: the row keeps its old phrase and version and is picked
+  up again by the next pass.
+- `style`: written, but reads badly (name repeated after the hinge, a long title block, leftover
+  Wikipedia artifacts, more than three sentences or ~420 characters).
+- `match`: the model thinks `name` is the wrong person for this text — a longer name that
+  contains it ("Nelson Piquet Jr."), a place named after them, or an event after their death.
+  Nothing is changed automatically; these need a manual decision.
+
+### Prompt version 3: Opus rewrite (2026-12)
+
+Version 3 of `reword_prompt.md` replaced the Haiku-era prompt after an audit found:
+`**bold**` template markers copied into every phrase (literal asterisks in push notifications),
+the surname repeated straight after the hinge ("Mussolini was when Mussolini was rescued"), long
+title blocks before the name, clause-by-clause transcriptions of compound Wikipedia entries, and
+wrong-person matches written up as if they were right (Nelson Piquet credited with his son's
+crash). The new prompt asks for a real rewrite (restructure, split into short sentences, keep
+every fact), a short title only, pronouns, and a `match_problem` flag. It is meant for Opus
+(`REWORD_MODEL`), in chunks of 25 (`REWORD_CHUNK_SIZE`) so every record gets full attention.
+
+Dispatch each chunk with the model set explicitly, for example in Claude Code:
+
+> Spawn an `opus` subagent for each chunk file in `data/tmp/enrichment_chunks/`. Give it the text
+> of `ingest.enrichment.build_prompt()` and the chunk file's path, and have it write its JSON array
+> to `<chunk>_result.json`, writing every phrase itself rather than generating them with code.
+
+Because `REWORD_PROMPT_VERSION` is now 3, `prepare_chunks(mode='phrasing')` re-queues every
+non-Nobel, non-music row. Before and after the pass, run the read-only audit, which works with the
+read key too:
+
+```bash
+python -m ingest.audit_events --sample 50
+```
+
+It writes every finding to `data/tmp/event_audit.json` (`format`, `style`, `facts`, `posthumous`,
+`embedded_name`, plus a count of rows still `outdated`) and prints a random sample of stored phrases
+next to their source text. `posthumous` and `embedded_name` rows are matching errors that a
+rephrase can't fix: the new matching guards in `ingest.match_events` stop them for future ingests,
+but existing rows need a manual decision (delete the row, or correct `name`/`person_id`/`age_days`).
 
 ## 10. Tag filtering preferences
 

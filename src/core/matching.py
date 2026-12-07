@@ -97,6 +97,9 @@ def events_by_age_days(events: Iterable[Dict]) -> Dict[int, List[Dict]]:
 
 LEGACY_PHRASE_PREFIX = "The same age that "
 PHRASE_HINGE = " was when "
+#: The hinge as stored phrases may write it: followed by a space or a comma
+#: ("…was when, as Soviet Foreign Minister, he arrived…").
+_HINGE = re.compile(r"\swas when\b", re.IGNORECASE)
 
 TENSE_OPENERS = {"past": "You were", "today": "You're", "future": "You'll be"}
 
@@ -117,13 +120,15 @@ def _phrase_body(event: Dict) -> str:
        opening): reconstructed as "{name} was when {phrase}", the same
        fallback this module has always used for pre-2026-08-08 rows.
     """
-    phrase = event["event_phrase"]
-    stripped = phrase.lstrip()
+    # Markdown emphasis is never intended in a phrase (some early reword
+    # output copied the prompt template's **bold**); it would show as literal
+    # asterisks in a push notification.
+    stripped = event["event_phrase"].replace("**", "").strip()
     if stripped.lower().startswith(LEGACY_PHRASE_PREFIX.lower()):
         return stripped[len(LEGACY_PHRASE_PREFIX):]
 
-    hinge_at = stripped.lower().find(PHRASE_HINGE)
-    if hinge_at != -1 and normalize_name(event["name"]) in normalize_name(stripped[:hinge_at]):
+    hinge = _HINGE.search(stripped)
+    if hinge and normalize_name(event["name"]) in normalize_name(stripped[: hinge.start()]):
         return stripped
 
     return f"{event['name']}{PHRASE_HINGE}{stripped}"

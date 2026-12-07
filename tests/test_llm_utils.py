@@ -20,7 +20,7 @@ def test_merge_reworded_chunk_uses_result_and_falls_back(tmp_path):
 
     # Only the first record comes back reworded; the second is missing entirely.
     result = [
-        {**chunk[0], "event_phrase": "he hoisted the flag over Prospect Hill", "tags": ["military"]},
+        {**chunk[0], "event_phrase": "George Washington was when he hoisted the flag over Prospect Hill.", "tags": ["military"]},
     ]
     result_path = tmp_path / "chunk_0000_result.json"
     result_path.write_text(json.dumps(result), encoding="utf-8")
@@ -39,7 +39,7 @@ def test_merge_reworded_chunk_uses_result_and_falls_back(tmp_path):
     merged = json.loads(displayable_path.read_text(encoding="utf-8"))
     by_name = {event["name"]: event for event in merged}
 
-    assert by_name["George Washington"]["event_phrase"] == "he hoisted the flag over Prospect Hill"
+    assert by_name["George Washington"]["event_phrase"] == "George Washington was when he hoisted the flag over Prospect Hill."
     assert by_name["George Washington"]["tags"] == ["military"]
     assert by_name["Anton Chekhov"]["event_phrase"] == "Anton Chekhov was when wrote a play"
     assert by_name["Anton Chekhov"]["tags"] == []
@@ -185,10 +185,12 @@ def test_merge_reworded_chunk_flags_a_malformed_phrase(tmp_path):
     )
 
     review = json.loads(review_path.read_text(encoding="utf-8"))
-    assert [entry["issue_type"] for entry in review] == ["format"]
-    # Advisory only - the phrase is still written through unchanged.
+    assert "format" in [entry["issue_type"] for entry in review]
+    # A phrase that can't display correctly is replaced by the fallback and left
+    # unstamped, so the record is re-queued rather than stored as current.
     merged = json.loads(displayable_path.read_text(encoding="utf-8"))
-    assert merged[0]["event_phrase"] == "she published her notes"
+    assert merged[0]["event_phrase"] == "Ada Lovelace was when published notes"
+    assert "reword_prompt_version" not in merged[0]
 
 
 def test_merge_reworded_chunk_stamps_the_prompt_version_only_on_subagent_output(tmp_path):
@@ -240,8 +242,8 @@ def test_merge_reworded_chunk_gives_each_co_subject_its_own_event_phrase(tmp_pat
     chunk_path.write_text(json.dumps(chunk), encoding="utf-8")
 
     result = [
-        {**chunk[0], "event_phrase": "she wrote to Albert Einstein", "tags": ["science"]},
-        {**chunk[1], "event_phrase": "he received a letter from Marie Curie", "tags": ["science"]},
+        {**chunk[0], "event_phrase": "Marie Curie was when she wrote to Albert Einstein.", "tags": ["science"]},
+        {**chunk[1], "event_phrase": "Albert Einstein was when he received a letter from Marie Curie.", "tags": ["science"]},
     ]
     result_path = tmp_path / "chunk_0000_result.json"
     result_path.write_text(json.dumps(result), encoding="utf-8")
@@ -257,8 +259,8 @@ def test_merge_reworded_chunk_gives_each_co_subject_its_own_event_phrase(tmp_pat
 
     merged = json.loads(displayable_path.read_text(encoding="utf-8"))
     by_name = {event["name"]: event for event in merged}
-    assert by_name["Marie Curie"]["event_phrase"] == "she wrote to Albert Einstein"
-    assert by_name["Albert Einstein"]["event_phrase"] == "he received a letter from Marie Curie"
+    assert by_name["Marie Curie"]["event_phrase"] == "Marie Curie was when she wrote to Albert Einstein."
+    assert by_name["Albert Einstein"]["event_phrase"] == "Albert Einstein was when he received a letter from Marie Curie."
 
 
 def test_get_pending_events_treats_a_new_co_subject_of_a_processed_text_as_pending(tmp_path):
@@ -334,3 +336,40 @@ def test_get_pending_events_not_stuck_pending_after_subject_correction(tmp_path)
 
     assert pending == []
     assert len(processed) == 1
+
+
+def test_merge_reworded_chunk_strips_markdown_and_records_style_and_match_findings(tmp_path):
+    text = "Benito Mussolini is rescued from house arrest by German commando forces."
+    chunk = [{"name": "Benito Mussolini", "text": text, "year": "1943", "month": 9, "day": 12, "age": 1}]
+    chunk_path = tmp_path / "chunk_0000.json"
+    chunk_path.write_text(json.dumps(chunk), encoding="utf-8")
+
+    result = [
+        {
+            **chunk[0],
+            "event_phrase": "**Benito Mussolini** was when **Mussolini was rescued from house arrest by German commando forces**.  ",
+            "tags": ["military"],
+            "match_problem": "Possibly the wrong person.",
+        }
+    ]
+    result_path = tmp_path / "chunk_0000_result.json"
+    result_path.write_text(json.dumps(result), encoding="utf-8")
+
+    review_path = tmp_path / "review.json"
+    displayable_path = tmp_path / "displayable_events.json"
+    merge_reworded_chunk(
+        chunk_path,
+        result_path,
+        displayable_path=displayable_path,
+        births_path=_empty_births_path(tmp_path),
+        review_path=review_path,
+    )
+
+    merged = json.loads(displayable_path.read_text(encoding="utf-8"))
+    assert merged[0]["event_phrase"] == (
+        "Benito Mussolini was when Mussolini was rescued from house arrest by German commando forces."
+    )
+    review = json.loads(review_path.read_text(encoding="utf-8"))
+    issue_types = [entry["issue_type"] for entry in review]
+    assert "match" in issue_types
+    assert "style" in issue_types  # surname repeated right after the hinge

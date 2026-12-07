@@ -6,7 +6,8 @@ Two-phase, like ingest.llm_utils, because a Claude Code subagent has to run in
 between the two calls - see SUPABASE_SETUP.md section 4 for the full sequence:
 
     python -c "from ingest.backfill_event_enrichment import prepare_chunks; prepare_chunks()"
-    # ... dispatch a Haiku subagent per chunk file, using ingest.enrichment.build_prompt() ...
+    # ... dispatch a subagent per chunk file (model: ingest.enrichment.REWORD_MODEL),
+    #     using ingest.enrichment.build_prompt() ...
     python -c "from ingest.backfill_event_enrichment import merge_chunk; merge_chunk('data/tmp/enrichment_chunks/chunk_0000.json', 'data/tmp/enrichment_chunks/chunk_0000_result.json')"
 """
 
@@ -20,10 +21,12 @@ from core.config import DATA_DIR
 from core.db import get_client
 from core.io import load_json, save_to_json
 from ingest.enrichment import (
+    REWORD_CHUNK_SIZE,
+    REWORD_MODEL,
     REWORD_PROMPT_VERSION,
+    assess_phrase,
     build_tag_rows,
-    check_facts_preserved,
-    check_phrase_format,
+    clean_phrase,
     load_births_lookup,
     resolve_subject,
     validate_tags,
@@ -38,7 +41,7 @@ from ingest.sources.nobel import NOBEL_SOURCE
 #: corpus's prompt.
 STRUCTURED_SOURCES = frozenset({NOBEL_SOURCE, *MUSIC_SOURCES})
 
-CHUNK_SIZE = 100
+CHUNK_SIZE = REWORD_CHUNK_SIZE
 CHUNK_DIR = DATA_DIR / "tmp" / "enrichment_chunks"
 REVIEW_PATH = DATA_DIR / "tmp" / "enrichment_review.json"
 
@@ -153,28 +156,9 @@ def prepare_chunks(chunk_size: int = CHUNK_SIZE, mode: str = "tags") -> List[Pat
     return paths
 
 
-def _phrase_review_entries(event: Dict, event_phrase: str, name: str) -> List[Dict]:
-    """Advisory format/fact review entries for one phrase. Never blocks the write.
-
-    `name` is the event's name as given - its only caller is the mode="phrasing"
-    branch of resolve_event_update, which never applies a subject correction.
-    """
-    entries: List[Dict] = []
-
-    format_reason = check_phrase_format(event_phrase, name)
-    if format_reason:
-        entries.append({"event_id": event["id"], "issue_type": "format", "detail": format_reason})
-
-    missing = check_facts_preserved(event.get("text", ""), event_phrase)
-    if missing:
-        entries.append(
-            {
-                "event_id": event["id"],
-                "issue_type": "facts",
-                "detail": f"missing from phrase: {', '.join(missing)}",
-            }
-        )
-    return entries
+def _phrase_review_entries(event: Dict, findings: List[Tuple[str, str]]) -> List[Dict]:
+    """Review entries for one event's advisory phrase findings (see enrichment.assess_phrase)."""
+    return [{"event_id": event["id"], "issue_type": issue_type, "detail": detail} for issue_type, detail in findings]
 
 
 def resolve_event_update(
@@ -202,10 +186,11 @@ def resolve_event_update(
         )
         return None, [], review_entries
 
-    event_phrase = result["event_phrase"]
+    event_phrase = clean_phrase(result["event_phrase"])
+    if result.get("match_problem"):
+        review_entries.append({"event_id": event["id"], "issue_type": "match", "detail": str(result["match_problem"])})
 
     if mode == "phrasing":
-        update: Dict = {"event_phrase": event_phrase, "reword_prompt_version": REWORD_PROMPT_VERSION}
         suggested = result.get("suggested_subject")
         if suggested:
             review_entries.append(
@@ -215,8 +200,14 @@ def resolve_event_update(
                     "detail": f"suggested subject {suggested!r} recorded but not applied (phrasing pass)",
                 }
             )
-        review_entries.extend(_phrase_review_entries(event, event_phrase, event.get("name") or ""))
-        return update, [], review_entries
+        hard_reason, findings = assess_phrase(event.get("text", ""), event_phrase, event.get("name") or "")
+        if hard_reason:
+            # Keep the stored phrase and the old version: the row stays queued
+            # for the next phrasing pass instead of storing a broken phrase.
+            review_entries.append({"event_id": event["id"], "issue_type": "format", "detail": hard_reason})
+            return None, [], review_entries
+        review_entries.extend(_phrase_review_entries(event, findings))
+        return {"event_phrase": event_phrase, "reword_prompt_version": REWORD_PROMPT_VERSION}, [], review_entries
 
     tags, tag_reason = validate_tags(result.get("tags") or [])
     if tag_reason:
@@ -226,11 +217,25 @@ def resolve_event_update(
     if subject_reason:
         review_entries.append({"event_id": event["id"], "issue_type": "subject", "detail": subject_reason})
 
-    update = {"event_phrase": event_phrase}
+    update: Dict = {}
     if correction:
         update["name"] = correction["name"]
         update["age_days"] = correction["age_days"]
 
+    # The phrase is written about the original name, so with a correction it
+    # fails the name check below and is left out: tags and the corrected
+    # subject are still written, and the row stays below the current prompt
+    # version so the phrasing pass rewords it under its new name.
+    hard_reason, findings = assess_phrase(event.get("text", ""), event_phrase, update.get("name") or event.get("name") or "")
+    if hard_reason:
+        review_entries.append({"event_id": event["id"], "issue_type": "format", "detail": hard_reason})
+    else:
+        update["event_phrase"] = event_phrase
+        update["reword_prompt_version"] = REWORD_PROMPT_VERSION
+        review_entries.extend(_phrase_review_entries(event, findings))
+
+    if not update and not tags:
+        return None, [], review_entries
     return update, tags, review_entries
 
 
@@ -290,7 +295,8 @@ def merge_chunk(chunk_path, result_path, review_path: Path = REVIEW_PATH, mode: 
                     )
                     update["person_id"] = person_rows[0]["id"]
 
-                client.table("events").update(update).eq("id", event["id"]).execute()
+                if update:  # empty when only tags survived (phrase held back by the format check)
+                    client.table("events").update(update).eq("id", event["id"]).execute()
 
                 tag_rows = build_tag_rows(event["id"], tags, tag_name_to_id)
                 if tag_rows:
@@ -308,5 +314,5 @@ def merge_chunk(chunk_path, result_path, review_path: Path = REVIEW_PATH, mode: 
 if __name__ == "__main__":  # pragma: no cover - manual, requires a subagent in between
     paths = prepare_chunks()
     print(f"Wrote {len(paths)} chunk file(s) to {CHUNK_DIR}.")
-    print("Dispatch a Haiku subagent per chunk (prompt: ingest.enrichment.build_prompt()),")
+    print(f"Dispatch a {REWORD_MODEL} subagent per chunk (prompt: ingest.enrichment.build_prompt()),")
     print("write each result to <chunk>_result.json, then call merge_chunk() per chunk.")

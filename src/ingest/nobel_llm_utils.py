@@ -16,7 +16,7 @@ from typing import Dict, List, Tuple
 
 from core.config import DATA_DIR
 from core.io import load_json, save_to_json
-from ingest.enrichment import check_facts_preserved, check_phrase_format, write_review_entries
+from ingest.enrichment import check_facts_preserved, check_phrase_format, clean_phrase, write_review_entries
 from ingest.sources.nobel import NOBEL_CATEGORY_TAGS, build_event_text, category_display_name
 
 CHUNK_SIZE = 100
@@ -114,7 +114,7 @@ def merge_nobel_chunk(
             merged.append({**record, "event_phrase": _fallback_event_phrase(record), "tags": [tag]})
             continue
 
-        event_phrase = result["event_phrase"]
+        event_phrase = clean_phrase(result["event_phrase"])
         merged_record = {
             **record,
             "event_phrase": event_phrase,
