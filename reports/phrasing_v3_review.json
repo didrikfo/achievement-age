@@ -348,5 +348,165 @@
     "event_id": 497,
     "issue_type": "subject",
     "detail": "suggested subject 'Ayad Allawi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 501,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Michele Schirru' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 507,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 512,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Leslie Howard' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 520,
+    "issue_type": "match",
+    "detail": "Theodor Herzl was already dead; the event is Franz Rademacher's proposal."
+  },
+  {
+    "event_id": 520,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Franz Rademacher' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 534,
+    "issue_type": "match",
+    "detail": "Heydrich was already dead; the massacre was a reprisal for his assassination."
+  },
+  {
+    "event_id": 567,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Due"
+  },
+  {
+    "event_id": 569,
+    "issue_type": "match",
+    "detail": "Francisco Franco died in 1975, before this event."
+  },
+  {
+    "event_id": 587,
+    "issue_type": "match",
+    "detail": "Eva Perón had died by 1978; this is a posthumous work about her, not something she did."
+  },
+  {
+    "event_id": 588,
+    "issue_type": "subject",
+    "detail": "suggested subject 'John Hinckley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 597,
+    "issue_type": "match",
+    "detail": "Anne Frank had died by 1947; the diary was published posthumously."
+  },
+  {
+    "event_id": 600,
+    "issue_type": "facts",
+    "detail": "missing from phrase: United, States"
+  },
+  {
+    "event_id": 605,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Thomas Hickey' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 630,
+    "issue_type": "match",
+    "detail": "Text is about Muhammad Ali Jinnah, not Muhammad Ali."
+  },
+  {
+    "event_id": 630,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 635,
+    "issue_type": "facts",
+    "detail": "missing from phrase: English"
+  },
+  {
+    "event_id": 640,
+    "issue_type": "match",
+    "detail": "Abraham Lincoln was already dead on this date; the event is the hanging of his assassination conspirators."
+  },
+  {
+    "event_id": 666,
+    "issue_type": "source",
+    "detail": "Text misspells Montreal as \"Montereal\"."
+  },
+  {
+    "event_id": 669,
+    "issue_type": "match",
+    "detail": "Text is about John F. Kennedy Jr., not John F. Kennedy, who was already dead."
+  },
+  {
+    "event_id": 689,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Claus von Stauffenberg' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 717,
+    "issue_type": "match",
+    "detail": "Abraham Lincoln was already dead; the event is a posthumous statue commission to Vinnie Ream."
+  },
+  {
+    "event_id": 717,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Vinnie Ream' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 726,
+    "issue_type": "match",
+    "detail": "Name appears only in the later name of the airport; John F. Kennedy is not the actor of this event."
+  },
+  {
+    "event_id": 729,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Joseph Priestley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 732,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Empire"
+  },
+  {
+    "event_id": 736,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Lt"
+  },
+  {
+    "event_id": 744,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Deng Rong' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 752,
+    "issue_type": "facts",
+    "detail": "missing from phrase: U"
+  },
+  {
+    "event_id": 760,
+    "issue_type": "match",
+    "detail": "George Washington was already dead in 1835; the event is about P. T. Barnum."
+  },
+  {
+    "event_id": 760,
+    "issue_type": "subject",
+    "detail": "suggested subject 'P. T. Barnum' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 765,
+    "issue_type": "facts",
+    "detail": "missing from phrase: United, States"
+  },
+  {
+    "event_id": 795,
+    "issue_type": "facts",
+    "detail": "missing from phrase: British"
   }
 ]
