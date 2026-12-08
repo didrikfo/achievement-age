@@ -218,3 +218,12 @@ def test_check_phrase_format_accepts_a_closing_quote_after_the_full_stop():
     phrase = 'President Lyndon B. Johnson was when he announced: "I shall not seek another term as your President."'
     assert check_phrase_format(phrase, "Lyndon B. Johnson") is None
     assert check_phrase_format('X was when he said "no"', "X") == "phrase does not end with terminal punctuation"
+
+
+def test_check_numbers_added_accepts_spelled_out_numbers():
+    from ingest.enrichment import check_numbers_added
+
+    text = "Forty-nine civilians are killed and fifty eight injured; three gunmen."
+    phrase = "X was when 49 civilians were killed, 58 injured and 3 gunmen died."
+    assert check_numbers_added(text, phrase) == []
+    assert check_numbers_added("Forty-nine killed.", "X was when 50 were killed.") == ["50"]

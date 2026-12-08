@@ -267,16 +267,42 @@ def check_facts_preserved(text: str, event_phrase: str) -> List[str]:
     return missing
 
 
+_UNITS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight",
+          "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen",
+          "sixteen", "seventeen", "eighteen", "nineteen"]
+_TENS = ["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+_SPELLED = re.compile(
+    r"\b(" + "|".join(_TENS) + r")(?:[- ](" + "|".join(_UNITS[1:10]) + r"))?\b"
+    r"|\b(" + "|".join(_UNITS) + r")\b",
+    re.IGNORECASE,
+)
+
+
+def _spelled_numbers(text: str) -> set:
+    """Digit strings for the numbers 0-99 that `text` spells out in words."""
+    found = set()
+    for tens, unit, single in _SPELLED.findall(text):
+        if single:
+            found.add(str(_UNITS.index(single.lower())))
+        else:
+            value = 20 + 10 * _TENS.index(tens.lower())
+            if unit:
+                value += _UNITS.index(unit.lower())
+            found.add(str(value))
+    return found
+
+
 def check_numbers_added(text: str, event_phrase: str) -> List[str]:
     """Numerals in `event_phrase` that `text` does not contain. Advisory.
 
     The prompt forbids adding facts, and a number the source never gave (a
     date, a count, a death toll) is the most checkable kind of added fact.
     Digits are compared with thousands separators removed, so "2,000" and
-    "2000" match; a number the text spells out ("eighty-four") still gets
-    flagged if the phrase writes it as digits, which is rare and worth a look.
+    "2000" match, and a number from 0 to 99 that the text spells out
+    ("Forty-nine") matches its digits.
     """
     source_numbers = {token.replace(",", "") for token in _NUMERAL.findall(text or "")}
+    source_numbers |= _spelled_numbers(text or "")
     added: List[str] = []
     for token in _NUMERAL.findall(event_phrase or ""):
         bare = token.replace(",", "").rstrip(",")
