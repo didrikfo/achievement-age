@@ -1168,5 +1168,205 @@
     "event_id": 1767,
     "issue_type": "match",
     "detail": "Hu Yaobang was already dead on this date; the event is the protests that followed his death."
+  },
+  {
+    "event_id": 1776,
+    "issue_type": "match",
+    "detail": "Robert F. Kennedy was already dead; the event is Sirhan Sirhan's conviction."
+  },
+  {
+    "event_id": 1776,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Sirhan Sirhan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1778,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Patriation"
+  },
+  {
+    "event_id": 1779,
+    "issue_type": "match",
+    "detail": "Prince Philip was already dead; this is his funeral."
+  },
+  {
+    "event_id": 1796,
+    "issue_type": "match",
+    "detail": "George Floyd was already dead; the event is Derek Chauvin's conviction."
+  },
+  {
+    "event_id": 1796,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Derek Chauvin' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1799,
+    "issue_type": "match",
+    "detail": "Text is about Luis García Meza, not Luis García."
+  },
+  {
+    "event_id": 1800,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Sir"
+  },
+  {
+    "event_id": 1812,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Francisco Caamaño' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1828,
+    "issue_type": "style",
+    "detail": "long title before the name: 'South African medical researcher Max Theiler'"
+  },
+  {
+    "event_id": 1843,
+    "issue_type": "match",
+    "detail": "Faustina Kowalska was already dead; the canonization is a posthumous honour."
+  },
+  {
+    "event_id": 1852,
+    "issue_type": "match",
+    "detail": "George Mallory had been dead for 75 years; this is the discovery of his body."
+  },
+  {
+    "event_id": 1854,
+    "issue_type": "match",
+    "detail": "Pope Gregory XV had died in 1623, before this 1625 arrival; the event is not something he did at this age."
+  },
+  {
+    "event_id": 1871,
+    "issue_type": "match",
+    "detail": "Mangal Pandey had already been executed before this disbandment; the event is not something he did at this age."
+  },
+  {
+    "event_id": 1882,
+    "issue_type": "facts",
+    "detail": "missing from phrase: United, Kingdom"
+  },
+  {
+    "event_id": 1883,
+    "issue_type": "match",
+    "detail": "William Colby was already dead when his body was found, so this is not something he did at this age."
+  },
+  {
+    "event_id": 1884,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Kerry Wood' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1909,
+    "issue_type": "facts",
+    "detail": "missing from phrase: It"
+  },
+  {
+    "event_id": 1918,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Maria Theresa of Austria' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1928,
+    "issue_type": "facts",
+    "detail": "missing from phrase: 33"
+  },
+  {
+    "event_id": 1932,
+    "issue_type": "facts",
+    "detail": "missing from phrase: During, Confederates"
+  },
+  {
+    "event_id": 1942,
+    "issue_type": "facts",
+    "detail": "missing from phrase: During"
+  },
+  {
+    "event_id": 1947,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Kingdom"
+  },
+  {
+    "event_id": 1975,
+    "issue_type": "match",
+    "detail": "Harvey Milk was already dead; the event is about his killer's conviction."
+  },
+  {
+    "event_id": 1975,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Dan White' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1981,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 1984,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Villeroy"
+  },
+  {
+    "event_id": 1989,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Lambert Simnel' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1997,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Jesse Owens of Ohio State University'"
+  },
+  {
+    "event_id": 2004,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Alfonso VII of León and Castile'"
+  },
+  {
+    "event_id": 2008,
+    "issue_type": "match",
+    "detail": "George Floyd was already dead on this date; the protests followed his murder."
+  },
+  {
+    "event_id": 2011,
+    "issue_type": "match",
+    "detail": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+    "event_id": 2011,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 2018,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 2035,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 2035,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Aung San Suu Kyi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2042,
+    "issue_type": "facts",
+    "detail": "missing from phrase: France"
+  },
+  {
+    "event_id": 2060,
+    "issue_type": "match",
+    "detail": "Eddie Mabo died in January 1992, before this June 1992 ruling."
+  },
+  {
+    "event_id": 2067,
+    "issue_type": "match",
+    "detail": "Julia Ward Howe died in 1910, so this 1917 prize was posthumous."
+  },
+  {
+    "event_id": 2067,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Prizes"
   }
 ]
