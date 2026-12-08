@@ -1368,5 +1368,250 @@
     "event_id": 2067,
     "issue_type": "facts",
     "detail": "missing from phrase: Prizes"
+  },
+  {
+    "event_id": 2078,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Elvis Presley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2082,
+    "issue_type": "match",
+    "detail": "Leo VI the Wise was already dead; the event is his son Constantine VII's accession."
+  },
+  {
+    "event_id": 2082,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Constantine VII' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2099,
+    "issue_type": "match",
+    "detail": "Martin Luther King Jr. was already dead; the event is his assassin's arrest."
+  },
+  {
+    "event_id": 2099,
+    "issue_type": "subject",
+    "detail": "suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2106,
+    "issue_type": "match",
+    "detail": "Robert F. Kennedy was already dead; this is a day of mourning after his assassination."
+  },
+  {
+    "event_id": 2125,
+    "issue_type": "facts",
+    "detail": "missing from phrase: There"
+  },
+  {
+    "event_id": 2127,
+    "issue_type": "match",
+    "detail": "Dominic Savio was long dead by this date; the canonisation is posthumous."
+  },
+  {
+    "event_id": 2133,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Forty"
+  },
+  {
+    "event_id": 2133,
+    "issue_type": "facts",
+    "detail": "numbers in phrase but not in text: 49"
+  },
+  {
+    "event_id": 2137,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Marquis, Lafayette"
+  },
+  {
+    "event_id": 2141,
+    "issue_type": "match",
+    "detail": "Martin Luther King Jr. was already dead; the event is about his assassin's recapture."
+  },
+  {
+    "event_id": 2141,
+    "issue_type": "subject",
+    "detail": "suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2149,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Edwin M. Stanton' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2154,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Red Army Faction co-founder Ulrike Meinhof'"
+  },
+  {
+    "event_id": 2157,
+    "issue_type": "facts",
+    "detail": "missing from phrase: England"
+  },
+  {
+    "event_id": 2161,
+    "issue_type": "match",
+    "detail": "Padre Pio was already dead; the canonization is a posthumous honour."
+  },
+  {
+    "event_id": 2172,
+    "issue_type": "match",
+    "detail": "Martin Luther King Jr. was already dead and appears only in the name of a holiday."
+  },
+  {
+    "event_id": 2188,
+    "issue_type": "match",
+    "detail": "Gustavo Díaz Ordaz appears only in the name of the airport."
+  },
+  {
+    "event_id": 2195,
+    "issue_type": "match",
+    "detail": "James Chaney was already dead; this is the 2005 conviction of his killer."
+  },
+  {
+    "event_id": 2203,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Ernie Shore' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2206,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Convicted Manhattan Project spy Klaus Fuchs'"
+  },
+  {
+    "event_id": 2215,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Jiang Zemin' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2222,
+    "issue_type": "match",
+    "detail": "George Herriman was already dead when this was published."
+  },
+  {
+    "event_id": 2227,
+    "issue_type": "facts",
+    "detail": "missing from phrase: American"
+  },
+  {
+    "event_id": 2248,
+    "issue_type": "match",
+    "detail": "Text is about Charles Evans Hughes, not Charles Evans."
+  },
+  {
+    "event_id": 2254,
+    "issue_type": "match",
+    "detail": "Text is about Prince Louis of Hesse; check that name refers to him."
+  },
+  {
+    "event_id": 2263,
+    "issue_type": "style",
+    "detail": "long title before the name: 'U.S. Secretary of State Madeleine Albright'"
+  },
+  {
+    "event_id": 2280,
+    "issue_type": "match",
+    "detail": "Text names Samuel Francis Smith, which may be a different person from Francis Smith."
+  },
+  {
+    "event_id": 2295,
+    "issue_type": "facts",
+    "detail": "missing from phrase: English"
+  },
+  {
+    "event_id": 2297,
+    "issue_type": "source",
+    "detail": "\"Auda ibu Tayi\" looks like a misspelling of Auda abu Tayi."
+  },
+  {
+    "event_id": 2301,
+    "issue_type": "match",
+    "detail": "Joan of Arc was already dead; this is a posthumous retrial verdict."
+  },
+  {
+    "event_id": 2309,
+    "issue_type": "match",
+    "detail": "Text is about Prince Charles Ndizi of Burundi, not Prince Charles."
+  },
+  {
+    "event_id": 2309,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Prince Charles Ndizi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2311,
+    "issue_type": "match",
+    "detail": "The event is Kim Jong Il's succession after Kim Il Sung's death, not an act of Kim Il Sung."
+  },
+  {
+    "event_id": 2311,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Kim Jong Il' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2326,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 2328,
+    "issue_type": "match",
+    "detail": "Event is Bashar al-Assad's succession; Hafez al-Assad appears to have already died by this date."
+  },
+  {
+    "event_id": 2328,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Bashar al-Assad' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2339,
+    "issue_type": "match",
+    "detail": "Aga Khan III had already died; the event is his successor's accession."
+  },
+  {
+    "event_id": 2339,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Karim Husseini Aga Khan IV' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2343,
+    "issue_type": "match",
+    "detail": "Martin Luther King Jr. was already dead; this is a posthumous honour."
+  },
+  {
+    "event_id": 2346,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Camille Desmoulins' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2354,
+    "issue_type": "match",
+    "detail": "Naya Rivera had already died; the event is the recovery of her body."
+  },
+  {
+    "event_id": 2370,
+    "issue_type": "match",
+    "detail": "Daniel Pearl had already been murdered; the event is the sentencing of his suspected killers."
+  },
+  {
+    "event_id": 2371,
+    "issue_type": "source",
+    "detail": "Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader."
+  },
+  {
+    "event_id": 2371,
+    "issue_type": "facts",
+    "detail": "missing from phrase: After"
+  },
+  {
+    "event_id": 2372,
+    "issue_type": "source",
+    "detail": "Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader."
+  },
+  {
+    "event_id": 2372,
+    "issue_type": "facts",
+    "detail": "missing from phrase: After"
   }
 ]
