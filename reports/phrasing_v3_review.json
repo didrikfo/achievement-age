@@ -1818,5 +1818,175 @@
     "event_id": 2669,
     "issue_type": "subject",
     "detail": "suggested subject 'Louis XV' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2681,
+    "issue_type": "match",
+    "detail": "Satish Dhawan appears only in the name of the launch site, the Satish Dhawan space centre."
+  },
+  {
+    "event_id": 2690,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Nicolas Fouquet' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2700,
+    "issue_type": "style",
+    "detail": "long title before the name: 'United States Secretary of State James F. Byrnes'"
+  },
+  {
+    "event_id": 2703,
+    "issue_type": "facts",
+    "detail": "missing from phrase: United, Kingdom, Their"
+  },
+  {
+    "event_id": 2719,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Elvis Presley' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2726,
+    "issue_type": "match",
+    "detail": "Elizabeth II was already dead on this date; the proclamation is Charles III's, not hers."
+  },
+  {
+    "event_id": 2727,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Sweden"
+  },
+  {
+    "event_id": 2729,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 2743,
+    "issue_type": "facts",
+    "detail": "missing from phrase: It"
+  },
+  {
+    "event_id": 2749,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Birth"
+  },
+  {
+    "event_id": 2756,
+    "issue_type": "match",
+    "detail": "Elizabeth II was already dead; this is her coffin's procession."
+  },
+  {
+    "event_id": 2758,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Muhammad Ali' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2761,
+    "issue_type": "style",
+    "detail": "long title before the name: 'National Hockey League commissioner Gary Bettman'"
+  },
+  {
+    "event_id": 2763,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Augustin-Jean Fresnel' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2764,
+    "issue_type": "match",
+    "detail": "J. P. Morgan appears only in the name of a building and was already dead by this date."
+  },
+  {
+    "event_id": 2772,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 2778,
+    "issue_type": "subject",
+    "detail": "suggested subject 'John Bell Hood' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2787,
+    "issue_type": "match",
+    "detail": "Elizabeth II was already dead on this date; this is her state funeral."
+  },
+  {
+    "event_id": 2805,
+    "issue_type": "match",
+    "detail": "Emmett Till was already dead on this date; the event is the acquittal of his killers."
+  },
+  {
+    "event_id": 2822,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 2827,
+    "issue_type": "match",
+    "detail": "Text is about Nelson Piquet Jr., not Nelson Piquet."
+  },
+  {
+    "event_id": 2851,
+    "issue_type": "style",
+    "detail": "long title before the name: 'King Alfonso VII of León and Castile'"
+  },
+  {
+    "event_id": 2852,
+    "issue_type": "match",
+    "detail": "Text is about Louis IX, Duke of Bavaria, who may not be the matched Louis IX (e.g. Louis IX of France)."
+  },
+  {
+    "event_id": 2855,
+    "issue_type": "match",
+    "detail": "James Bond appears only in the name of the film series; the event is not about a person named James Bond."
+  },
+  {
+    "event_id": 2878,
+    "issue_type": "match",
+    "detail": "Seretse Khama appears only in the name of the airport; he was already dead by 1999."
+  },
+  {
+    "event_id": 2901,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San, who was already dead by 1991."
+  },
+  {
+    "event_id": 2903,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Catalonia"
+  },
+  {
+    "event_id": 2908,
+    "issue_type": "facts",
+    "detail": "missing from phrase: States"
+  },
+  {
+    "event_id": 2909,
+    "issue_type": "facts",
+    "detail": "missing from phrase: States"
+  },
+  {
+    "event_id": 2914,
+    "issue_type": "match",
+    "detail": "Brigham Young appears only in the name of the university; the text does not say what he did."
+  },
+  {
+    "event_id": 2935,
+    "issue_type": "match",
+    "detail": "Mother Teresa died in 1997, so this beatification was posthumous."
+  },
+  {
+    "event_id": 2952,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Under"
+  },
+  {
+    "event_id": 2961,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Korean"
+  },
+  {
+    "event_id": 2971,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Wallis Simpson' recorded but not applied (phrasing pass)"
   }
 ]
