@@ -1013,5 +1013,160 @@
     "event_id": 1474,
     "issue_type": "facts",
     "detail": "missing from phrase: England"
+  },
+  {
+    "event_id": 1489,
+    "issue_type": "facts",
+    "detail": "missing from phrase: While"
+  },
+  {
+    "event_id": 1493,
+    "issue_type": "style",
+    "detail": "long title before the name: \"Grand Duke of Tuscany Ferdinando II de' Medici\""
+  },
+  {
+    "event_id": 1497,
+    "issue_type": "match",
+    "detail": "Eugene O'Neill appears only in the theatre's name, and he was already dead by 1983."
+  },
+  {
+    "event_id": 1518,
+    "issue_type": "match",
+    "detail": "Rafael Trujillo was already dead; the event is Juan Bosch's inauguration."
+  },
+  {
+    "event_id": 1518,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Juan Bosch' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1544,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Margaret Wilson' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1558,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Nation of Islam leader Elijah Muhammad'"
+  },
+  {
+    "event_id": 1569,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Sayyed"
+  },
+  {
+    "event_id": 1570,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 1580,
+    "issue_type": "match",
+    "detail": "Martin Luther King Jr. was already dead; the event is James Earl Ray's guilty plea."
+  },
+  {
+    "event_id": 1580,
+    "issue_type": "subject",
+    "detail": "suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1584,
+    "issue_type": "match",
+    "detail": "Text is about General Frederick Stanley Maude, not Frederick Stanley."
+  },
+  {
+    "event_id": 1589,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Serbia"
+  },
+  {
+    "event_id": 1599,
+    "issue_type": "match",
+    "detail": "Lee Harvey Oswald was already dead; the event is Jack Ruby's conviction."
+  },
+  {
+    "event_id": 1599,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Jack Ruby' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1603,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Former Italian Prime Minister Aldo Moro'"
+  },
+  {
+    "event_id": 1624,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Kassym-Jomart Tokayev' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1627,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Pahlavi"
+  },
+  {
+    "event_id": 1649,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Salvadorian"
+  },
+  {
+    "event_id": 1654,
+    "issue_type": "facts",
+    "detail": "missing from phrase: 4"
+  },
+  {
+    "event_id": 1657,
+    "issue_type": "match",
+    "detail": "Al-Hakim bi-Amr Allah was already dead; this is the announcement of his death."
+  },
+  {
+    "event_id": 1666,
+    "issue_type": "source",
+    "detail": "Text is garbled (\"diverted it to the occupy\") and mixes tenses."
+  },
+  {
+    "event_id": 1668,
+    "issue_type": "match",
+    "detail": "Jesse Owens was already dead; the medal was awarded posthumously."
+  },
+  {
+    "event_id": 1669,
+    "issue_type": "facts",
+    "detail": "missing from phrase: York"
+  },
+  {
+    "event_id": 1687,
+    "issue_type": "match",
+    "detail": "Jim Corbett appears only in the name of the national park, not as a participant."
+  },
+  {
+    "event_id": 1728,
+    "issue_type": "match",
+    "detail": "Babe Ruth was already dead in 1974; the event is Hank Aaron breaking his record."
+  },
+  {
+    "event_id": 1728,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Hank Aaron' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1747,
+    "issue_type": "facts",
+    "detail": "missing from phrase: NF"
+  },
+  {
+    "event_id": 1754,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Awards"
+  },
+  {
+    "event_id": 1759,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Meanwhile"
+  },
+  {
+    "event_id": 1767,
+    "issue_type": "match",
+    "detail": "Hu Yaobang was already dead on this date; the event is the protests that followed his death."
   }
 ]
