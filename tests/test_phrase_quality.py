@@ -227,3 +227,11 @@ def test_check_numbers_added_accepts_spelled_out_numbers():
     phrase = "X was when 49 civilians were killed, 58 injured and 3 gunmen died."
     assert check_numbers_added(text, phrase) == []
     assert check_numbers_added("Forty-nine killed.", "X was when 50 were killed.") == ["50"]
+
+
+def test_check_numbers_added_accepts_spelled_out_hundreds():
+    from ingest.enrichment import check_numbers_added
+
+    text = "One hundred sixty-eight airmen and two thousand and five others arrive."
+    assert check_numbers_added(text, "X was when 168 airmen and 2005 others arrived.") == []
+    assert check_numbers_added(text, "X was when 167 airmen arrived.") == ["167"]

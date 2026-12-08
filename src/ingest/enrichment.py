@@ -271,25 +271,32 @@ _UNITS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight"
           "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen",
           "sixteen", "seventeen", "eighteen", "nineteen"]
 _TENS = ["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+_NUMBER_WORD = r"(?:" + "|".join(_TENS + _UNITS + ["hundred", "thousand"]) + r")"
 _SPELLED = re.compile(
-    r"\b(" + "|".join(_TENS) + r")(?:[- ](" + "|".join(_UNITS[1:10]) + r"))?\b"
-    r"|\b(" + "|".join(_UNITS) + r")\b",
+    r"\b" + _NUMBER_WORD + r"(?:(?:[- ]|\s+and\s+)" + _NUMBER_WORD + r")*\b",
     re.IGNORECASE,
 )
 
 
+def _spelled_value(phrase: str) -> int:
+    """The value of a run of number words ("one hundred sixty-eight" -> 168)."""
+    total = current = 0
+    for word in re.split(r"[- ]+", phrase.lower()):
+        if word in _UNITS:
+            current += _UNITS.index(word)
+        elif word in _TENS:
+            current += 20 + 10 * _TENS.index(word)
+        elif word == "hundred":
+            current = max(current, 1) * 100
+        elif word == "thousand":
+            total += max(current, 1) * 1000
+            current = 0
+    return total + current
+
+
 def _spelled_numbers(text: str) -> set:
-    """Digit strings for the numbers 0-99 that `text` spells out in words."""
-    found = set()
-    for tens, unit, single in _SPELLED.findall(text):
-        if single:
-            found.add(str(_UNITS.index(single.lower())))
-        else:
-            value = 20 + 10 * _TENS.index(tens.lower())
-            if unit:
-                value += _UNITS.index(unit.lower())
-            found.add(str(value))
-    return found
+    """Digit strings for the numbers that `text` spells out in words."""
+    return {str(_spelled_value(match)) for match in _SPELLED.findall(text)}
 
 
 def check_numbers_added(text: str, event_phrase: str) -> List[str]:
@@ -298,8 +305,8 @@ def check_numbers_added(text: str, event_phrase: str) -> List[str]:
     The prompt forbids adding facts, and a number the source never gave (a
     date, a count, a death toll) is the most checkable kind of added fact.
     Digits are compared with thousands separators removed, so "2,000" and
-    "2000" match, and a number from 0 to 99 that the text spells out
-    ("Forty-nine") matches its digits.
+    "2000" match, and a number the text spells out ("Forty-nine",
+    "one hundred sixty-eight") matches its digits.
     """
     source_numbers = {token.replace(",", "") for token in _NUMERAL.findall(text or "")}
     source_numbers |= _spelled_numbers(text or "")
