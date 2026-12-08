@@ -94,6 +94,8 @@ _ARTIFACT = re.compile(r"\[(?:\d+|citation needed|[a-z])\]|mw-parser-output|\{[^
 #: word or the end of the phrase.
 _SENTENCE_END = re.compile(
     r"(?<!\bMr)(?<!\bDr)(?<!\bSt)(?<!\bJr)(?<!\bSr)(?<!\bGen)(?<!\bLt)(?<!\bCol)(?<!\bNo)"
+    r"(?<!\bMrs)(?<!\bMs)(?<!\bRev)(?<!\bFr)(?<!\bProf)(?<!\bGov)(?<!\bSen)(?<!\bRep)"
+    r"(?<!\bCapt)(?<!\bSgt)(?<!\bAdm)(?<!\bMt)(?<!\bFt)(?<!\bHon)"
     r"(?<=[a-z0-9)\"'\u2019\u201d])[.!?](?=\s+[A-Z\"'\u2018\u201c]|\s*$)"
 )
 

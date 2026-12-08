@@ -235,3 +235,13 @@ def test_check_numbers_added_accepts_spelled_out_hundreds():
     text = "One hundred sixty-eight airmen and two thousand and five others arrive."
     assert check_numbers_added(text, "X was when 168 airmen and 2005 others arrived.") == []
     assert check_numbers_added(text, "X was when 167 airmen arrived.") == ["167"]
+
+
+def test_title_abbreviations_do_not_count_as_sentence_ends():
+    from ingest.enrichment import lint_phrase
+
+    phrase = (
+        "Bishop John Carroll was when he, Rev. Robert Molyneux and Rev. John Ashton "
+        "founded Georgetown College in Washington, D.C. It was the first Catholic university."
+    )
+    assert not any("sentences" in problem for problem in lint_phrase(phrase, "John Carroll"))

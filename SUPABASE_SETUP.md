@@ -411,6 +411,12 @@ person acted in, no labels bolted on as sentences or used as epithets after the 
 labels allowed before the name, scraping repairs (½, km²), and `source_problem`. New advisory
 checks: `identity label attached with 'as a/an'` (style) and `numbers in phrase but not in text`
 (facts).
+
+Full pass completed 2026-12-08: all 3341 `initial_migration` rows are at version 3, none given up,
+all pass `check_phrase_format`. The review log is copied to `reports/phrasing_v3_review.json`, and
+the rows that need a decision are listed in `reports/phrasing_v3_data_issues.md`. Nobel and music
+rows were not in this pass (they are built from templates).
+
 ## 10. Tag filtering preferences
 
 Run this in the SQL editor **before** deploying the tag-filtering application code — the app's

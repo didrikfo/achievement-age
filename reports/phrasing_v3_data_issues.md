@@ -1,0 +1,567 @@
+# Phrasing v3: data problems found during the rephrasing pass
+
+The phrasing pass did not change who an event is linked to or when it happened. The phrasing model flagged these rows; each needs a decision: delete it, re-link it to the right person, or fix the source text. The indented lines are the model's notes.
+
+## Wrong person, or not really about this person (55)
+
+- **#46 Buffalo Bill (1910)**: Construction ends on the Buffalo Bill Dam in Wyoming, United States, which was the highest dam in the world at the time, at 99 m (325 ft).
+  - match: Buffalo Bill appears only in the name of the dam.
+- **#112 Ronald Reagan (1998)**: Washington National Airport is renamed Ronald Reagan National Airport.
+  - match: Name appears only in the name of an airport.
+- **#117 Abraham Lincoln (1865)**: Delaware refuses to ratify the Thirteenth Amendment to the U.S. Constitution, delaying the criminalization of slavery until the amendment's national adoption on December 6, 1865. The amendment is ultimately ratified by Delaware on February 12, 1901, the 92nd anniversary of Abraham Lincoln's birth.
+  - match: Lincoln is mentioned only through the anniversary of his birth; the event is Delaware's action.
+- **#184 Muhammad Ali (1811)**: Leaders of the Mamluk dynasty are killed by Egyptian ruler Muhammad Ali.
+  - match: Text is about the Egyptian ruler Muhammad Ali; check this is not matched to the boxer of the same name.
+- **#355 George Washington (1789)**: John Adams sworn in as first US Vice President (nine days before George Washington).
+  - match: The event is John Adams's swearing-in; George Washington is only mentioned for comparison.
+  - subject: suggested subject 'John Adams' recorded but not applied (phrasing pass)
+- **#365 Buffalo Bill (1885)**: American sharpshooter Annie Oakley is hired by Nate Salsbury to be a part of Buffalo Bill's Wild West.
+  - match: Buffalo Bill appears only in the name of his show; the event is Annie Oakley's hiring by Nate Salsbury.
+  - subject: suggested subject 'Annie Oakley' recorded but not applied (phrasing pass)
+- **#443 John F. Kennedy (1951)**: The first regularly scheduled transatlantic flights begin between Idlewild Airport (now John F Kennedy International Airport) in New York City and Heathrow Airport in London, operated by El Al Israel Airlines.
+  - match: Name appears only in the later name of the airport; the event does not involve John F. Kennedy.
+- **#446 Muhammad Ali (1805)**: Muhammad Ali becomes Wāli of Egypt.
+  - match: Event is about Muhammad Ali of Egypt in 1805; check this is not matched to the 20th-century boxer of the same name.
+- **#497 Saddam Hussein (2004)**: The Iraqi Governing Council chooses Ayad Allawi, a longtime anti-Saddam Hussein exile, as prime minister of Iraq's interim government.
+  - match: Saddam Hussein is only mentioned to describe Ayad Allawi; the event is not about him.
+  - subject: suggested subject 'Ayad Allawi' recorded but not applied (phrasing pass)
+- **#630 Muhammad Ali (1887)**: The founder of Pakistan, Quaid-i-Azam Muhammad Ali Jinnah, joins Sindh-Madrasa-tul-Islam, Karachi.
+  - match: Text is about Muhammad Ali Jinnah, not Muhammad Ali.
+- **#726 John F. Kennedy (1948)**: At Idlewild Field in New York, New York International Airport (later renamed John F. Kennedy International Airport) is dedicated.
+  - match: Name appears only in the later name of the airport; John F. Kennedy is not the actor of this event.
+- **#944 Anwar Sadat (1981)**: Vice President Hosni Mubarak is elected as the President of Egypt, one week after the assassination of Anwar Sadat.
+  - match: Anwar Sadat had already been assassinated; the event is Hosni Mubarak's election.
+- **#1132 Napoleon Bonaparte (1851)**: French President Louis-Napoléon Bonaparte overthrows the Second Republic.
+  - match: Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte.
+- **#1133 Napoleon Bonaparte (1852)**: Louis-Napoléon Bonaparte becomes Emperor of the French as Napoleon III.
+  - match: Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte.
+- **#1238 Mary Wollstonecraft (1818)**: Mary Wollstonecraft Shelley (anonymously) publishes the pioneering work of science fiction, Frankenstein; or, The Modern Prometheus, in London.
+  - match: Text is about Mary Wollstonecraft Shelley, not Mary Wollstonecraft.
+- **#1282 William Pitt (1799)**: British Prime Minister William Pitt the Younger introduces an income tax of two shillings to the pound to raise funds for Great Britain's war effort in the Napoleonic Wars.
+  - match: Text is about William Pitt the Younger, not William Pitt.
+- **#1294 Ted Stevens (1977)**: Japan Air Lines Cargo Flight 1045, a Douglas DC-8 jet, crashes onto the runway during takeoff from Ted Stevens Anchorage International Airport, killing five.
+  - match: Ted Stevens appears only in the name of an airport.
+- **#1314 Astor Piazzolla (1959)**: Austral Líneas Aéreas Flight 205 crashes into the Atlantic Ocean near Astor Piazzolla International Airport in Mar del Plata, Argentina, killing 51.
+  - match: Name appears only in the name of an airport; the event is a plane crash unrelated to Astor Piazzolla.
+- **#1398 Aung San (2021)**: A coup d'état in Myanmar removes Aung San Suu Kyi from power and restores military rule.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+- **#1414 Henry Moore (1901)**: J. P. Morgan incorporates U.S. Steel in the state of New Jersey, although the company would not start doing business until February 25 and the assets of Andrew Carnegie's Carnegie Steel Company, Elbert H. Gary's Federal Steel Company, and William Henry Moore's National Steel Company were not acquired until April 1.
+  - match: Text is about William Henry Moore, not Henry Moore.
+- **#1440 John Reed (1933)**: LAPD Red Squad raid on John Reed Club art show in the U.S. results in the destruction of a dozen political artworks.
+  - match: John Reed appears only in the name of the John Reed Club, not as an actor in the event.
+- **#1459 Saud of Saudi Arabia (1945)**: President Franklin D. Roosevelt meets King Ibn Saud of Saudi Arabia aboard the USS Quincy, officially beginning U.S.-Saudi diplomatic relations.
+  - match: Text is about King Ibn Saud, not Saud of Saudi Arabia.
+- **#1584 Frederick Stanley (1917)**: World War I: Mesopotamian campaign: Baghdad falls to Anglo-Indian forces commanded by General Frederick Stanley Maude.
+  - match: Text is about General Frederick Stanley Maude, not Frederick Stanley.
+- **#1687 Jim Corbett (1973)**: Project Tiger, a tiger conservation project, is launched in the Jim Corbett National Park, India.
+  - match: Jim Corbett appears only in the name of the national park, not as a participant.
+- **#1799 Luis García (1993)**: The Supreme Court in La Paz, Bolivia, sentences former dictator Luis García Meza to 30 years in jail without parole for murder, theft, fraud and violating the constitution.
+  - match: Text is about Luis García Meza, not Luis García.
+- **#1871 Mangal Pandey (1857)**: The East India Company disbands the 34th Regiment of Bengal Native Infantry whose sepoy Mangal Pandey had earlier revolted against the British in the lead up to the War of Indian Independence.
+  - match: Mangal Pandey had already been executed before this disbandment; the event is not something he did at this age.
+- **#1981 Aung San (1996)**: The Burmese military regime jails 71 supporters of Aung San Suu Kyi in a bid to block a pro-democracy meeting.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+- **#2011 William Pitt (1798)**: The Pitt-Tierney duel takes place on Putney Heath outside London. A bloodless duel between the Prime Minister of Great Britain William Pitt the Younger and his political opponent George Tierney.
+  - match: Text is about William Pitt the Younger, not William Pitt.
+- **#2035 Aung San (2003)**: Depayin massacre: At least 70 people associated with the National League for Democracy are killed by government-sponsored mob in Burma. Aung San Suu Kyi flees the scene, but is arrested soon afterwards.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+  - subject: suggested subject 'Aung San Suu Kyi' recorded but not applied (phrasing pass)
+- **#2188 Gustavo Díaz Ordaz (1973)**: Aeroméxico Flight 229 crashes on approach to Licenciado Gustavo Díaz Ordaz International Airport, killing all 27 people on board.
+  - match: Gustavo Díaz Ordaz appears only in the name of the airport.
+- **#2248 Charles Evans (1922)**: In Washington D.C., U.S. Secretary of State Charles Evans Hughes and Dominican Ambassador Francisco J. Peynado sign the Hughes-Peynado agreement, which ends the United States occupation of the Dominican Republic.
+  - match: Text is about Charles Evans Hughes, not Charles Evans.
+- **#2254 Prince Louis (1862)**: Princess Alice of the United Kingdom, second daughter of Queen Victoria, marries Prince Louis of Hesse, the future Louis IV, Grand Duke of Hesse.
+  - match: Text is about Prince Louis of Hesse; check that name refers to him.
+- **#2280 Francis Smith (1831)**: Samuel Francis Smith writes "My Country, 'Tis of Thee" for the Boston, Massachusetts July 4 festivities.
+  - match: Text names Samuel Francis Smith, which may be a different person from Francis Smith.
+- **#2309 Prince Charles (1966)**: King Mwambutsa IV Bangiriceng of Burundi is deposed by his son Prince Charles Ndizi.
+  - match: Text is about Prince Charles Ndizi of Burundi, not Prince Charles.
+  - subject: suggested subject 'Prince Charles Ndizi' recorded but not applied (phrasing pass)
+- **#2326 Aung San (1995)**: Burmese politician Aung San Suu Kyi is released from house arrest.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+- **#2370 Daniel Pearl (2002)**: The Anti-Terrorism Court of Pakistan sentences British born Ahmed Omar Saeed Sheikh to death, and three others suspected of murdering The Wall Street Journal reporter Daniel Pearl to life.
+  - match: Daniel Pearl had already been murdered; the event is the sentencing of his suspected killers.
+- **#2402 Aung San (1989)**: Burma's ruling junta puts opposition leader Aung San Suu Kyi under house arrest.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+  - subject: suggested subject 'Aung San Suu Kyi' recorded but not applied (phrasing pass)
+- **#2421 Floyd Bennett (1933)**: Aviator Wiley Post returns to Floyd Bennett Field in New York City, completing the first solo flight around the world in seven days, 18 hours and 49 minutes.
+  - match: Floyd Bennett appears only in the name of the airfield; the event is Wiley Post's.
+  - subject: suggested subject 'Wiley Post' recorded but not applied (phrasing pass)
+- **#2424 Satish Dhawan (2019)**: Chandrayaan-2, the second lunar exploration mission developed by Indian Space Research Organisation after Chandrayaan-1 is launched from Satish Dhawan Space Centre in a GSLV Mark III M1. It consists of a lunar orbiter, and also included the Vikram lander, and the Pragyan lunar rover.
+  - match: Satish Dhawan appears only in the name of the launch site, the Satish Dhawan Space Centre.
+- **#2453 Howard Pyle (1953)**: Arizona Governor John Howard Pyle orders an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona, which becomes known as the Short Creek raid.
+  - match: Text is about Arizona Governor John Howard Pyle, not Howard Pyle.
+- **#2454 John Howard (1953)**: Arizona Governor John Howard Pyle orders an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona, which becomes known as the Short Creek raid.
+  - match: Text is about John Howard Pyle, not John Howard.
+- **#2568 Gustavo Rojas Pinilla (2010)**: AIRES Flight 8250 crashes at Gustavo Rojas Pinilla International Airport in San Andrés, San Andrés y Providencia, Colombia, killing two people.
+  - match: Name appears only in the airport's name; the person was not involved in this crash.
+- **#2569 Jean II (1424)**: Hundred Years' War: Battle of Verneuil: An English force under John, Duke of Bedford defeats a larger French army under Jean II, Duke of Alençon, John Stewart, and Earl Archibald of Douglas.
+  - match: Text is about Jean II, Duke of Alençon; check that this is the matched Jean II.
+- **#2651 Satish Dhawan (2016)**: The first experimental mission of ISRO's Scramjet Engine towards the realisation of an Air Breathing Propulsion System is successfully conducted from Satish Dhawan Space Centre SHAR, Sriharikota.
+  - match: Satish Dhawan appears only in the name of the launch site, and he was not alive in 2016.
+- **#2681 Satish Dhawan (2023)**: India's first solar observation mission: The Indian Space Research Organisation (ISRO) successfully launches Aditya-L1 from Satish Dhawan space centre.
+  - match: Satish Dhawan appears only in the name of the launch site, the Satish Dhawan space centre.
+- **#2822 Aung San (1988)**: The National League for Democracy is formed by Aung San Suu Kyi and others to fight dictatorship in Myanmar.
+  - match: Text is about Aung San Suu Kyi, not Aung San.
+- **#2827 Nelson Piquet (2008)**: The Singapore Grand Prix is held as Formula One's inaugural night race, with Fernando Alonso winning the event. Almost a year later it was revealed that Alonso's team-mate Nelson Piquet Jr. had been ordered to crash his car to help bring out the safety car and give Alonso the advantage and win.
+  - match: Text is about Nelson Piquet Jr., not Nelson Piquet.
+- **#2852 Louis IX (1450)**: Louis IX, Duke of Bavaria expels Jews from his jurisdiction.
+  - match: Text is about Louis IX, Duke of Bavaria, who may not be the matched Louis IX (e.g. Louis IX of France).
+- **#2855 James Bond (1962)**: The first of the James Bond film series, based on the novels by Ian Fleming, Dr. No, is released in Britain.
+  - match: James Bond appears only in the name of the film series; the event is not about a person named James Bond.
+- **#2914 Brigham Young (1875)**: Brigham Young University is founded in Provo, Utah.
+  - match: Brigham Young appears only in the name of the university; the text does not say what he did.
+- **#2986 Nnamdi Azikiwe (2006)**: ADC Airlines Flight 053 crashes after takeoff from Nnamdi Azikiwe International Airport in Abuja, Nigeria killing 96 people and injuring nine.
+  - match: Name appears only in the name of the airport; the event does not involve the person.
+- **#3002 Massimo d'Azeglio (1897)**: Italian Sport-Club Juventus is founded by a group of students of Liceo Classico Massimo d'Azeglio.
+  - match: Name appears only in the name of a school; Massimo d'Azeglio himself took no part.
+- **#3056 Stephen Whitney (1847)**: The passenger ship Stephen Whitney is wrecked in thick fog off the southern coast of Ireland, killing 92 of the 110 on board. The disaster results in the construction of the Fastnet Rock lighthouse.
+  - match: Text is about a passenger ship named Stephen Whitney, not the person.
+- **#3275 William Pitt (1783)**: William Pitt the Younger becomes the youngest Prime Minister of the United Kingdom at 24.
+  - match: Text is about William Pitt the Younger, not William Pitt.
+- **#3310 William Smith (1811)**: A theater fire in Richmond, Virginia kills 72 people, including the Governor of Virginia George William Smith and the president of the First National Bank of Virginia Abraham B. Venable.
+  - match: Text is about Governor George William Smith, who may not be the same person as William Smith.
+
+## Event after the person's death (124)
+
+- **#64 John F. Kennedy (1970)**: The Boeing 747, the world's first "jumbo jet", enters commercial service for launch customer Pan American Airways with its maiden voyage from New York's John F. Kennedy International Airport to London Heathrow Airport.
+  - match: The name appears only in the airport's name, and John F. Kennedy was already dead by 1970.
+- **#89 Oliver Cromwell (1661)**: Oliver Cromwell, Lord Protector of the Commonwealth of England, is ritually executed more than two years after his death, on the 12th anniversary of the execution of the monarch he himself deposed.
+  - match: Cromwell had been dead for over two years; this is a posthumous execution, not something he did at that age.
+- **#116 John F. Kennedy (1964)**: The Beatles land in the United States for the first time, at the newly renamed John F. Kennedy International Airport.
+  - match: Name appears only in the name of an airport, and Kennedy was already dead on this date.
+- **#120 Anton Bruckner (1903)**: Anton Bruckner's 9th Symphony receives its first performance in Vienna, Austria.
+  - match: Bruckner was already dead on this date; the premiere was posthumous.
+- **#138 George VI of the United Kingdom (1952)**: King George VI of the United Kingdom is buried in St George's Chapel, Windsor Castle.
+  - match: George VI was already dead on this date; this is his burial.
+- **#147 Enver Hoxha (1991)**: In the Albanian capital Tirana, a gigantic statue of Albania's long-time leader, Enver Hoxha, is brought down by mobs of angry protesters.
+  - match: Enver Hoxha was already dead on this date; the event is the toppling of his statue.
+- **#189 Andrea Palladio (1585)**: The Olympic Theatre, designed by Andrea Palladio, is inaugurated in Vicenza.
+  - match: Andrea Palladio was already dead; the theatre he designed opened after his death.
+- **#199 Joseph Stalin (1953)**: Georgy Malenkov succeeds Joseph Stalin as Premier of the Soviet Union and First Secretary of the Communist Party of the Soviet Union.
+  - match: Joseph Stalin had already died; the event is Georgy Malenkov succeeding him.
+  - subject: suggested subject 'Georgy Malenkov' recorded but not applied (phrasing pass)
+- **#200 Joseph Stalin (1967)**: Cold War: Joseph Stalin's daughter Svetlana Alliluyeva defects to the United States.
+  - match: Joseph Stalin was already dead; the event is about his daughter Svetlana Alliluyeva.
+  - subject: suggested subject 'Svetlana Alliluyeva' recorded but not applied (phrasing pass)
+- **#201 John F. Kennedy (1975)**: The Zapruder film of the assassination of John F. Kennedy is shown in motion to a national TV audience for the first time by Robert J. Groden and Dick Gregory.
+  - match: John F. Kennedy was already dead; this is a posthumous broadcast of his assassination film.
+- **#214 Francis Xavier (1622)**: Ignatius of Loyola and Francis Xavier, founders of the Society of Jesus, are canonized by the Roman Catholic Church.
+  - match: Francis Xavier was already dead; canonization is a posthumous honour.
+- **#220 John F. Kennedy (1964)**: Jack Ruby is convicted of killing Lee Harvey Oswald, the assassin who had shot and killed John F. Kennedy in the previous year.
+  - match: John F. Kennedy was already dead; the event is Jack Ruby's conviction.
+  - subject: suggested subject 'Jack Ruby' recorded but not applied (phrasing pass)
+- **#221 John F. Kennedy (1967)**: The body of U.S. President John F. Kennedy is moved to a permanent burial place at Arlington National Cemetery.
+  - match: John F. Kennedy was already dead; this is the reburial of his body.
+- **#230 Valentinian III (455)**: Petronius Maximus becomes, with support of the Roman Senate, emperor of the Western Roman Empire; he forces Licinia Eudoxia, the widow of his predecessor, Valentinian III, to marry him.
+  - match: Valentinian III was already dead; the event concerns his successor and widow.
+  - subject: suggested subject 'Petronius Maximus' recorded but not applied (phrasing pass)
+- **#259 John F. Kennedy (1979)**: The first fully functional Space Shuttle orbiter, Columbia, is delivered to the John F. Kennedy Space Center to be prepared for its first launch.
+  - match: John F. Kennedy appears only in the name of the John F. Kennedy Space Center and was already dead in 1979.
+- **#265 Louis Armstrong (1967)**: Delta Air Lines Flight 9877 crashes at Louis Armstrong New Orleans International Airport, killing 19.
+  - match: Louis Armstrong appears only in the name of the airport and was already dead in 1967.
+- **#327 Thomas Jefferson (1943)**: The Jefferson Memorial is dedicated in Washington, D.C., on the 200th anniversary of President Thomas Jefferson's birth.
+  - match: Thomas Jefferson was long dead; this is a posthumous honour on his 200th birth anniversary.
+- **#328 Thomas Jefferson (1976)**: The United States Treasury Department reintroduces the two-dollar bill as a Federal Reserve Note on Thomas Jefferson's 233rd birthday as part of the United States Bicentennial celebration.
+  - match: Thomas Jefferson was long dead; this is a posthumous commemoration on his 233rd birthday.
+- **#372 Abraham Lincoln (1865)**: Union cavalry troopers corner and shoot dead John Wilkes Booth, assassin of President Abraham Lincoln, in Virginia.
+  - match: Abraham Lincoln was already dead on this date; the event is the killing of his assassin.
+  - subject: suggested subject 'John Wilkes Booth' recorded but not applied (phrasing pass)
+- **#382 Adolf Hitler (1983)**: The West German news magazine Stern begins publishing excerpts from the purported diaries of Adolf Hitler, later revealed to be forgeries.
+  - match: Adolf Hitler was already dead in 1983; the event concerns forged diaries attributed to him.
+- **#389 Adolf Hitler (1945)**: World War II: German radio broadcasts news of Adolf Hitler's death, falsely stating that he has "fallen at his command post in the Reich Chancellery fighting to the last breath against Bolshevism and for Germany". The Soviet flag is raised over the Reich Chancellery, by order of Stalin.
+  - match: Adolf Hitler was already dead on this date; the event is the broadcast of his death.
+- **#391 Pope John Paul II (2011)**: Pope John Paul II is beatified by his successor, Pope Benedict XVI.
+  - match: Pope John Paul II was already dead on this date; the beatification is a posthumous honour.
+- **#492 John F. Kennedy (1967)**: The U.S. Navy aircraft carrier USS John F. Kennedy is launched by Jacqueline Kennedy and her daughter Caroline.
+  - match: John F. Kennedy was already dead; he appears only as the name of the ship.
+- **#520 Theodor Herzl (1940)**: Franz Rademacher proposes plans to make Madagascar the "Jewish homeland", an idea that had first been considered by 19th century journalist Theodor Herzl.
+  - match: Theodor Herzl was already dead; the event is Franz Rademacher's proposal.
+  - subject: suggested subject 'Franz Rademacher' recorded but not applied (phrasing pass)
+- **#534 Reinhard Heydrich (1942)**: World War II: The Lidice massacre is perpetrated as a reprisal for the assassination of Obergruppenführer Reinhard Heydrich.
+  - match: Heydrich was already dead; the massacre was a reprisal for his assassination.
+- **#569 Francisco Franco (1977)**: After the death of dictator Francisco Franco in 1975, the first democratic elections take place in Spain.
+  - match: Francisco Franco died in 1975, before this event.
+- **#587 Eva Perón (1978)**: The original production of Tim Rice and Andrew Lloyd Webber's musical, Evita, based on the life of Eva Perón, opens at the Prince Edward Theatre, London.
+  - match: Eva Perón had died by 1978; this is a posthumous work about her, not something she did.
+- **#597 Anne Frank (1947)**: The Diary of a Young Girl (better known as The Diary of Anne Frank) is published.
+  - match: Anne Frank had died by 1947; the diary was published posthumously.
+- **#640 Abraham Lincoln (1865)**: Four conspirators in the assassination of Abraham Lincoln are hanged.
+  - match: Abraham Lincoln was already dead on this date; the event is the hanging of his assassination conspirators.
+- **#669 John F. Kennedy (1999)**: John F. Kennedy Jr., his wife, Carolyn Bessette-Kennedy, and her sister, Lauren Bessette, die when the aircraft he is piloting crashes into the Atlantic Ocean off the coast of Martha's Vineyard.
+  - match: Text is about John F. Kennedy Jr., not John F. Kennedy, who was already dead.
+- **#717 Abraham Lincoln (1866)**: At the age of 18, Vinnie Ream becomes the first and youngest female artist to receive a commission from the United States government for a statue (of Abraham Lincoln).
+  - match: Abraham Lincoln was already dead; the event is a posthumous statue commission to Vinnie Ream.
+  - subject: suggested subject 'Vinnie Ream' recorded but not applied (phrasing pass)
+- **#760 George Washington (1835)**: P. T. Barnum begins his career as a showman and circus entrepreneur by exhibiting Joice Heth, an octogenerian African slave whom he claims was George Washington's nursemaid.
+  - match: George Washington was already dead in 1835; the event is about P. T. Barnum.
+  - subject: suggested subject 'P. T. Barnum' recorded but not applied (phrasing pass)
+- **#802 James Cook (1780)**: James Cook's ship HMS Resolution returns to England (Cook having been killed on Hawaii during the voyage).
+  - match: James Cook was already dead on this date; the ship's return is not something he did at this age.
+- **#819 Pope Sixtus IV (1484)**: Pope Innocent VIII succeeds Pope Sixtus IV.
+  - match: Pope Sixtus IV was already dead when his successor was chosen; this is not something he did at this age.
+- **#825 Pope Pius II (1464)**: Pope Paul II succeeds Pope Pius II as the 211th pope.
+  - match: Pope Pius II was already dead when his successor was chosen; this is not something he did at this age.
+- **#859 John F. Kennedy (1970)**: Trans International Airlines Flight 863 crashes during takeoff from John F. Kennedy International Airport in New York City, killing all 11 aboard.
+  - match: Name appears only in the airport's name, and John F. Kennedy was already dead by 1970.
+- **#860 John F. Kennedy (1971)**: In Washington, D.C., the John F. Kennedy Center for the Performing Arts is inaugurated, with the opening feature being the premiere of Leonard Bernstein's Mass.
+  - match: Name appears only in the arts center's name, and John F. Kennedy was already dead by 1971.
+- **#929 Enrico Fermi (1966)**: A reactor at the Enrico Fermi Nuclear Generating Station near Detroit suffers a partial meltdown.
+  - match: Name appears only in the name of a power station; Enrico Fermi had already died by 1966.
+- **#961 Huldrych Zwingli (1534)**: Anti-Catholic posters appear in Paris and other cities supporting Huldrych Zwingli's position on the Mass.
+  - match: Huldrych Zwingli died in 1531, so this 1534 event happened after his death.
+- **#962 Charles I of England (1660)**: The nine regicides who signed the death warrant of Charles I of England are hanged, drawn and quartered.
+  - match: Charles I was executed in 1649, so this 1660 event happened after his death.
+- **#970 Erwin Rommel (1944)**: World War II: The state funeral of Field Marshal Erwin Rommel takes place in Ulm, Germany.
+  - match: Erwin Rommel was already dead; this is his funeral, not something he did.
+- **#1002 Louis IX of France (1270)**: The Eighth Crusade ends by an agreement between Charles I of Anjou (replacing his deceased brother King Louis IX of France) and the Hafsid dynasty of Tunis, Tunisia.
+  - match: Louis IX was already dead; the agreement was made by his brother Charles I of Anjou.
+- **#1004 Joseph Stalin (1961)**: Due to "violations of Vladimir Lenin's precepts", it is decreed that Joseph Stalin's body be removed from its place of honour inside Lenin's tomb and buried near the Kremlin Wall with a plain granite marker.
+  - match: Joseph Stalin was already dead; the event concerns his body.
+- **#1009 Joseph Stalin (1961)**: In the Soviet Union, Joseph Stalin's body is removed from Lenin's Mausoleum, also known as the Lenin Tomb.
+  - match: Joseph Stalin was already dead; the event concerns his body.
+- **#1062 John F. Kennedy (2001)**: In New York City, American Airlines Flight 587, an Airbus A300 en route to the Dominican Republic, crashes minutes after takeoff from John F. Kennedy International Airport, killing all 260 on board and five on the ground.
+  - match: Name appears only in the airport name; John F. Kennedy was long dead by 2001.
+- **#1091 Francisco Franco (1975)**: Juan Carlos is declared King of Spain following the death of Francisco Franco.
+  - match: Francisco Franco was already dead; the event is Juan Carlos being declared king after his death.
+- **#1099 John F. Kennedy (1963)**: Lee Harvey Oswald, the assassin of President John F. Kennedy, is killed by Jack Ruby on live television. Robert H. Jackson takes a photograph of the shooting that will win the 1964 Pulitzer Prize in Photography.
+  - match: John F. Kennedy was already dead; the event is his assassin's killing.
+- **#1102 John F. Kennedy (1963)**: State funeral of John F. Kennedy; after lying in state at the United States Capitol, a Requiem Mass takes place at Cathedral of St. Matthew the Apostle and the President is buried at Arlington National Cemetery.
+  - match: Kennedy was already dead; this is his state funeral, not something he did at that age.
+- **#1129 John F. Kennedy (1974)**: Northwest Orient Airlines Flight 6231, another Boeing 727, crashes northwest of John F. Kennedy International Airport.
+  - match: Name appears only in the airport's name, and John F. Kennedy was already dead in 1974.
+- **#1145 John F. Kennedy (1983)**: US Navy aircraft from USS John F. Kennedy and USS Independence attack Syrian missile sites in Lebanon in response to an F-14 being fired on by an SA-7. One A-6 Intruder and A-7 Corsair are shot down. One American pilot is killed, one is rescued, and one is captured.
+  - match: Name appears only in the ship's name, and John F. Kennedy was already dead in 1983.
+- **#1158 Alfred Nobel (1901)**: The first Nobel Prize ceremony is held in Stockholm on the fifth anniversary of Alfred Nobel's death.
+  - match: Alfred Nobel was already dead; the ceremony marked the fifth anniversary of his death.
+- **#1182 Franz Schubert (1865)**: First performance of the Unfinished Symphony by Franz Schubert.
+  - match: Franz Schubert died in 1828, so this 1865 premiere is posthumous.
+- **#1192 Napoleon Bonaparte (1848)**: French presidential election: Having won the popular vote in a landslide, Louis Napoleon Bonaparte is inaugurated in the chamber of the National Assembly as the first (and only) president of the French Second Republic.
+  - match: Text is about Louis Napoleon Bonaparte, not Napoleon Bonaparte, who had died in 1821.
+- **#1220 George Washington (1799)**: Henry Lee III's eulogy to George Washington in congress declares him as "first in war, first in peace and first in the hearts of his countrymen".
+  - match: George Washington was already dead; this is a posthumous eulogy.
+- **#1234 Louis XII (1515)**: Twenty-year-old Francis, Duke of Brittany, succeeds to the French throne following the death of his father-in-law, Louis XII.
+  - match: Event is the succession following Louis XII's death, not something he did at this age.
+- **#1248 Félix Houphouët-Boigny (2013)**: At least 60 people are killed and 200 injured in a stampede after celebrations at Félix Houphouët-Boigny Stadium in Abidjan, Ivory Coast.
+  - match: Name appears only in the stadium's name; he was already dead on this date.
+- **#1269 François Duvalier (1991)**: Roger Lafontant, former leader of the Tonton Macoute in Haiti under François Duvalier, attempts a coup d'état, which ends in his arrest.
+  - match: François Duvalier was already dead by 1991; the coup attempt was Roger Lafontant's.
+  - subject: suggested subject 'Roger Lafontant' recorded but not applied (phrasing pass)
+- **#1325 Edward IV (1486)**: King Henry VII of England marries Elizabeth of York, daughter of Edward IV, uniting the House of Lancaster and the House of York.
+  - match: Edward IV was already dead in 1486; this is his daughter's marriage, not something he did.
+- **#1329 Jim Thorpe (1983)**: The International Olympic Committee restores Jim Thorpe's Olympic medals to his family.
+  - match: Jim Thorpe was already dead; the medals were restored posthumously to his family.
+- **#1330 Martin Luther King Jr. (1993)**: Martin Luther King, Jr. Day is officially observed for the first time in all 50 US states.
+  - match: Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date.
+- **#1336 Martin Luther King Jr. (1986)**: In the United States, Martin Luther King Jr. Day is celebrated as a federal holiday for the first time.
+  - match: Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date.
+- **#1359 Felix Mendelssohn (1858)**: The Wedding March by Felix Mendelssohn is played at the marriage of Queen Victoria's daughter, Victoria, and Friedrich of Prussia, and becomes a popular wedding processional.
+  - match: Felix Mendelssohn was already dead on this date; the event is a posthumous use of his music.
+- **#1371 Ahmed II (1695)**: Mustafa II becomes the Ottoman sultan and Caliph of Islam in Istanbul on the death of Ahmed II. Mustafa rules until his abdication in 1703.
+  - match: The event is Mustafa II's accession; Ahmed II only appears through his death.
+  - subject: suggested subject 'Mustafa II' recorded but not applied (phrasing pass)
+- **#1420 Medgar Evers (1994)**: Byron De La Beckwith is convicted of the 1963 murder of civil rights leader Medgar Evers.
+  - match: Medgar Evers died in 1963, so this 1994 conviction is not something he did at that age.
+  - subject: suggested subject 'Byron De La Beckwith' recorded but not applied (phrasing pass)
+- **#1451 Yuri Andropov (1984)**: Konstantin Chernenko succeeds the late Yuri Andropov as general secretary of the Communist Party of the Soviet Union.
+  - match: Yuri Andropov was already dead; the event is his succession by Konstantin Chernenko.
+- **#1497 Eugene O'Neill (1983)**: The notorious Broadway flop Moose Murders opens and closes on the same night at the Eugene O'Neill Theatre.
+  - match: Eugene O'Neill appears only in the theatre's name, and he was already dead by 1983.
+- **#1518 Rafael Trujillo (1963)**: The Dominican Republic receives its first democratically elected president, Juan Bosch, since the end of the dictatorship led by Rafael Trujillo.
+  - match: Rafael Trujillo was already dead; the event is Juan Bosch's inauguration.
+  - subject: suggested subject 'Juan Bosch' recorded but not applied (phrasing pass)
+- **#1580 Martin Luther King Jr. (1969)**: In Memphis, Tennessee, James Earl Ray pleads guilty to assassinating Martin Luther King Jr. He later unsuccessfully attempts to recant.
+  - match: Martin Luther King Jr. was already dead; the event is James Earl Ray's guilty plea.
+  - subject: suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)
+- **#1599 Lee Harvey Oswald (1964)**: Jack Ruby is convicted of killing Lee Harvey Oswald, the assassin who had shot and killed John F. Kennedy in the previous year.
+  - match: Lee Harvey Oswald was already dead; the event is Jack Ruby's conviction.
+  - subject: suggested subject 'Jack Ruby' recorded but not applied (phrasing pass)
+- **#1657 Al-Hakim bi-Amr Allah (1021)**: The death of the Fatimid caliph al-Hakim bi-Amr Allah, kept secret for six weeks, is announced, along with the succession of his son, al-Zahir li-i'zaz Din Allah.
+  - match: Al-Hakim bi-Amr Allah was already dead; this is the announcement of his death.
+- **#1668 Jesse Owens (1990)**: United States President George H. W. Bush posthumously awards Jesse Owens the Congressional Gold Medal.
+  - match: Jesse Owens was already dead; the medal was awarded posthumously.
+- **#1728 Babe Ruth (1974)**: Hank Aaron passes Babe Ruth as the all-time leader in career home runs by hitting his 715th home run off of Al Downing at Atlanta-Fulton County Stadium.
+  - match: Babe Ruth was already dead in 1974; the event is Hank Aaron breaking his record.
+  - subject: suggested subject 'Hank Aaron' recorded but not applied (phrasing pass)
+- **#1767 Hu Yaobang (1989)**: Upon Hu Yaobang's death, the Tiananmen Square protests of 1989 begin in China.
+  - match: Hu Yaobang was already dead on this date; the event is the protests that followed his death.
+- **#1776 Robert F. Kennedy (1969)**: Sirhan Sirhan is convicted of assassinating Robert F. Kennedy.
+  - match: Robert F. Kennedy was already dead; the event is Sirhan Sirhan's conviction.
+  - subject: suggested subject 'Sirhan Sirhan' recorded but not applied (phrasing pass)
+- **#1779 Prince Philip (2021)**: The funeral of Prince Philip, Duke of Edinburgh, takes place at St George's Chapel, Windsor Castle.
+  - match: Prince Philip was already dead; this is his funeral.
+- **#1796 George Floyd (2021)**: State of Minnesota v. Derek Michael Chauvin: Derek Chauvin is found guilty of all charges in the murder of George Floyd by the Fourth Judicial District Court of Minnesota.
+  - match: George Floyd was already dead; the event is Derek Chauvin's conviction.
+  - subject: suggested subject 'Derek Chauvin' recorded but not applied (phrasing pass)
+- **#1843 Faustina Kowalska (2000)**: Canonization of Faustina Kowalska in the presence of 200,000 people and the first Divine Mercy Sunday celebrated worldwide.
+  - match: Faustina Kowalska was already dead; the canonization is a posthumous honour.
+- **#1852 George Mallory (1999)**: The body of British climber George Mallory is found on Mount Everest, 75 years after his disappearance in 1924.
+  - match: George Mallory had been dead for 75 years; this is the discovery of his body.
+- **#1854 Pope Gregory XV (1625)**: Afonso Mendes, appointed by Pope Gregory XV as Latin Patriarch of Ethiopia, arrives at Beilul from Goa.
+  - match: Pope Gregory XV had died in 1623, before this 1625 arrival; the event is not something he did at this age.
+- **#1883 William Colby (1996)**: The body of former CIA director William Colby is found washed up on a riverbank in southern Maryland, eight days after he disappeared.
+  - match: William Colby was already dead when his body was found, so this is not something he did at this age.
+- **#1975 Harvey Milk (1979)**: White Night riots in San Francisco following the manslaughter conviction of Dan White for the assassinations of George Moscone and Harvey Milk.
+  - match: Harvey Milk was already dead; the event is about his killer's conviction.
+  - subject: suggested subject 'Dan White' recorded but not applied (phrasing pass)
+- **#2008 George Floyd (2020)**: Protests triggered by the murder of George Floyd erupt in Minneapolis-Saint Paul, later becoming widespread across the United States and around the world.
+  - match: George Floyd was already dead on this date; the protests followed his murder.
+- **#2060 Eddie Mabo (1992)**: Australian Aboriginal land rights are recognised in Mabo v Queensland (No 2), a case brought by Torres Strait Islander Eddie Mabo which led to the Native Title Act 1993  overturning the long-held colonial assumption of terra nullius.
+  - match: Eddie Mabo died in January 1992, before this June 1992 ruling.
+- **#2067 Julia Ward Howe (1917)**: The first Pulitzer Prizes are awarded: Laura E. Richards, Maude H. Elliott, and Florence Hall receive the first Pulitzer for biography (for Julia Ward Howe). Jean Jules Jusserand receives the first Pulitzer for history for his work With Americans of Past and Present Days. Herbert B. Swope receives the first Pulitzer for journalism for his work for the New York World.
+  - match: Julia Ward Howe died in 1910, so this 1917 prize was posthumous.
+- **#2082 Leo VI the Wise (913)**: Constantine VII, the eight-year-old illegitimate son of Leo VI the Wise, becomes nominal ruler of the Byzantine Empire under the regency of a seven-man council headed by Patriarch Nicholas Mystikos, appointed by Constantine's uncle Alexander on his deathbed.
+  - match: Leo VI the Wise was already dead; the event is his son Constantine VII's accession.
+  - subject: suggested subject 'Constantine VII' recorded but not applied (phrasing pass)
+- **#2099 Martin Luther King Jr. (1968)**: James Earl Ray, the man who assassinated Martin Luther King Jr. is arrested at London Heathrow Airport.
+  - match: Martin Luther King Jr. was already dead; the event is his assassin's arrest.
+  - subject: suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)
+- **#2106 Robert F. Kennedy (1968)**: U.S. President Lyndon B. Johnson declares a national day of mourning following the assassination of Senator Robert F. Kennedy.
+  - match: Robert F. Kennedy was already dead; this is a day of mourning after his assassination.
+- **#2127 Dominic Savio (1954)**: Pope Pius XII canonises Dominic Savio, who was 14 years old at the time of his death, as a saint, making him at the time the youngest unmartyred saint in the Roman Catholic Church. In 2017, Francisco and Jacinta Marto, aged ten and nine at the time of their deaths, are declared as saints.
+  - match: Dominic Savio was long dead by this date; the canonisation is posthumous.
+- **#2141 Martin Luther King Jr. (1977)**: Convicted Martin Luther King Jr. assassin James Earl Ray is recaptured after escaping from prison three days before.
+  - match: Martin Luther King Jr. was already dead; the event is about his assassin's recapture.
+  - subject: suggested subject 'James Earl Ray' recorded but not applied (phrasing pass)
+- **#2161 Padre Pio (2002)**: Padre Pio is canonized by the Roman Catholic Church.
+  - match: Padre Pio was already dead; the canonization is a posthumous honour.
+- **#2172 Martin Luther King Jr. (2021)**: Juneteenth National Independence Day, was signed into law by President Joe Biden, to become the first federal holiday established since Martin Luther King Jr. Day in 1983.
+  - match: Martin Luther King Jr. was already dead and appears only in the name of a holiday.
+- **#2195 James Chaney (2005)**: Edgar Ray Killen, who had previously been unsuccessfully tried for the murders of James Chaney, Andrew Goodman, and Mickey Schwerner, is convicted of manslaughter 41 years afterwards (the case had been reopened in 2004).
+  - match: James Chaney was already dead; this is the 2005 conviction of his killer.
+- **#2222 George Herriman (1944)**: The final page of the comic Krazy Kat is published, exactly two months after its author George Herriman died.
+  - match: George Herriman was already dead when this was published.
+- **#2301 Joan of Arc (1456)**: A retrial verdict acquits Joan of Arc of heresy 25 years after her execution.
+  - match: Joan of Arc was already dead; this is a posthumous retrial verdict.
+- **#2311 Kim Il Sung (1994)**: Kim Jong Il begins to assume supreme leadership of North Korea upon the death of his father, Kim Il Sung.
+  - match: The event is Kim Jong Il's succession after Kim Il Sung's death, not an act of Kim Il Sung.
+  - subject: suggested subject 'Kim Jong Il' recorded but not applied (phrasing pass)
+- **#2328 Hafez al-Assad (2000)**: Bashar al-Assad succeeds his father Hafez al-Assad as President of Syria.
+  - match: Event is Bashar al-Assad's succession; Hafez al-Assad appears to have already died by this date.
+  - subject: suggested subject 'Bashar al-Assad' recorded but not applied (phrasing pass)
+- **#2339 Aga Khan III (1957)**: Prince Karim Husseini Aga Khan IV inherits the office of Imamat as the 49th Imam of Shia Imami Ismai'li worldwide, after the death of Sir Sultan Mahommed Shah Aga Khan III.
+  - match: Aga Khan III had already died; the event is his successor's accession.
+  - subject: suggested subject 'Karim Husseini Aga Khan IV' recorded but not applied (phrasing pass)
+- **#2343 Martin Luther King Jr. (1977)**: Martin Luther King Jr., assassinated in 1968, is awarded the Presidential Medal of Freedom.
+  - match: Martin Luther King Jr. was already dead; this is a posthumous honour.
+- **#2354 Naya Rivera (2020)**: After a five-day search, the body of American actress and singer Naya Rivera is recovered from Lake Piru, where she drowned in California.
+  - match: Naya Rivera had already died; the event is the recovery of her body.
+- **#2498 James Chaney (1964)**: Civil rights movement: Civil rights workers Michael Schwerner, Andrew Goodman and James Chaney are found dead in Mississippi after disappearing on June 21.
+  - match: Posthumous: Chaney was already dead when the bodies were found after his June 21 disappearance.
+- **#2499 Michael Schwerner (1964)**: Civil rights movement: Civil rights workers Michael Schwerner, Andrew Goodman and James Chaney are found dead in Mississippi after disappearing on June 21.
+  - match: Posthumous: Schwerner was already dead when the bodies were found after his June 21 disappearance.
+- **#2606 Ben Hogan (2000)**: American golfer Tiger Woods wins the 82nd PGA Championship and becomes the first golfer since Ben Hogan in 1953 to win three majors in a calendar year.
+  - match: The event is Tiger Woods matching a record of Ben Hogan, who had already died by 2000.
+  - subject: suggested subject 'Tiger Woods' recorded but not applied (phrasing pass)
+- **#2620 Eugene Bullard (1994)**: Eugene Bullard, the only African American pilot in World War I, is posthumously commissioned as Second Lieutenant in the United States Air Force.
+  - match: Eugene Bullard was already dead; this is a posthumous commission.
+- **#2621 Alexei Nikolaevich (2007)**: The skeletal remains of Russia's last royal family members Alexei Nikolaevich, Tsarevich of Russia, and his sister Grand Duchess Anastasia are discovered near Yekaterinburg, Russia.
+  - match: Alexei Nikolaevich was long dead; this is the discovery of his remains.
+- **#2669 Louis XIV (1715)**: At the age of five, Louis XV becomes king of France in succession to his great-grandfather, King Louis XIV.
+  - match: The event is Louis XV's accession, which followed Louis XIV's death.
+  - subject: suggested subject 'Louis XV' recorded but not applied (phrasing pass)
+- **#2726 Elizabeth II (2022)**: Death of Queen Elizabeth II: King Charles III is formally proclaimed as monarch at a meeting of the Accession Council in St James's Palace.
+  - match: Elizabeth II was already dead on this date; the proclamation is Charles III's, not hers.
+- **#2756 Elizabeth II (2022)**: Death of Queen Elizabeth II: The Queen's coffin is taken from Buckingham Palace, placed on a gun carriage of The King's Troop Royal Horse Artillery and moved in a procession to Westminster Hall for her lying in state over the next four days with the queue of mourners stretching for miles along the River Thames.
+  - match: Elizabeth II was already dead; this is her coffin's procession.
+- **#2764 J. P. Morgan (1920)**: The Wall Street bombing: A bomb in a horse wagon explodes in front of the J. P. Morgan building in New York City killing 38 and injuring 400.
+  - match: J. P. Morgan appears only in the name of a building and was already dead by this date.
+- **#2787 Elizabeth II (2022)**: The state funeral of Queen Elizabeth II of the United Kingdom is held at Westminster Abbey, London.
+  - match: Elizabeth II was already dead on this date; this is her state funeral.
+- **#2805 Emmett Till (1955)**: An all-white jury in Mississippi finds Roy Bryant and J. W. Milam not guilty in the torture-murder of 14-year-old African American boy Emmett Till.
+  - match: Emmett Till was already dead on this date; the event is the acquittal of his killers.
+- **#2878 Seretse Khama (1999)**: Air Botswana pilot Chris Phatswe steals an ATR 42 from Sir Seretse Khama International Airport and later crashes it into two other aircraft at the airport, killing himself.
+  - match: Seretse Khama appears only in the name of the airport; he was already dead by 1999.
+- **#2901 Aung San (1991)**: Burmese opposition leader Aung San Suu Kyi is awarded the Nobel Peace Prize.
+  - match: Text is about Aung San Suu Kyi, not Aung San, who was already dead by 1991.
+- **#2935 Mother Teresa (2003)**: Mother Teresa is beatified by Pope John Paul II.
+  - match: Mother Teresa died in 1997, so this beatification was posthumous.
+- **#2977 Matthew Shepard (2009)**: US President Barack Obama signs the Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act.
+  - match: Name appears only in the title of an act signed after the person's death.
+- **#2992 Joseph Stalin (1961)**: Due to "violations of Vladimir Lenin's precepts", it is decreed that Joseph Stalin's body be removed from its place of honour inside Lenin's tomb and buried near the Kremlin Wall with a plain granite marker.
+  - match: Person was already dead; the event concerns the removal of his body.
+- **#3013 Martin Luther King Jr. (1983)**: U.S. President Ronald Reagan signs a bill creating Martin Luther King Jr. Day.
+  - match: Name appears only in the name of a holiday; Martin Luther King Jr. was already dead on this date.
+  - subject: suggested subject 'Ronald Reagan' recorded but not applied (phrasing pass)
+- **#3033 Ngô Đình Diệm (1963)**: Nguyễn Ngọc Thơ is appointed to head the South Vietnamese government by General Dương Văn Minh's junta, five days after the latter deposed and assassinated President Ngô Đình Diệm.
+  - match: Ngô Đình Diệm was already dead on this date; the event is Nguyễn Ngọc Thơ's appointment.
+  - subject: suggested subject 'Nguyễn Ngọc Thơ' recorded but not applied (phrasing pass)
+- **#3116 Dale Earnhardt (2016)**: Jimmie Johnson wins his seventh NASCAR Cup Series championship to tie Richard Petty and Dale Earnhardt for the most all-time.
+  - match: Dale Earnhardt was already dead; the event is Jimmie Johnson tying his record.
+  - subject: suggested subject 'Jimmie Johnson' recorded but not applied (phrasing pass)
+- **#3173 John F. Kennedy (1963)**: U.S. President Lyndon B. Johnson establishes the Warren Commission to investigate the assassination of President John F. Kennedy.
+  - match: John F. Kennedy was already dead; the event is the investigation of his assassination.
+  - subject: suggested subject 'Lyndon B. Johnson' recorded but not applied (phrasing pass)
+- **#3255 Alexander Pushkin (1905)**: The Pushkin House is established in Saint Petersburg, Russia, to preserve the cultural heritage of Alexander Pushkin.
+  - match: Alexander Pushkin was already dead; this is a posthumous institution in his honour.
+- **#3269 Lala Lajpat Rai (1928)**: Indian revolutionaries Bhagat Singh, Sukhdev Thapar and Shivaram Rajguru assassinate British police officer James Saunders in Lahore, Punjab, to avenge the death of Lala Lajpat Rai at the hands of the police. The three were executed in 1931.
+  - match: Lala Lajpat Rai was already dead; the event avenges his death.
+- **#3277 Alexander of Greece (1920)**: King Constantine I is restored as King of the Hellenes after the death of his son Alexander of Greece and a plebiscite.
+  - match: Alexander of Greece was already dead; the event is his father's restoration.
+  - subject: suggested subject 'Constantine I' recorded but not applied (phrasing pass)
+- **#3285 Candido Portinari (2007)**: The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later.
+  - match: Candido Portinari was already dead; the theft of his painting is not something he did at this age.
+- **#3300 Houari Boumediene (1994)**: Air France Flight 8969 is hijacked on the ground at Houari Boumediene Airport, Algiers, Algeria. Over the course of three days three passengers are killed, as are all four terrorists.
+  - match: Houari Boumediene appears only in the airport's name and was already dead.
+
+## Source text looks wrong or garbled (16)
+
+- **#17 Philip II of Spain (1579)**: The Union of Arras unites the southern Netherlands under the Duke of Parma (Ottavio Farnese), governor in the name of King Philip II of Spain.
+  - source: The governor of the Netherlands in 1579 was Alexander Farnese, not his father Ottavio Farnese.
+- **#317 Joseph Stalin (1925)**: The Russian city of Tsaritsyn was renamed Stalingrad to honor the Soviet leader Joseph Stalin, Soviet Communist Party General Secretary, who had guided the defense of Tsaritsyn during the Russian Civil War in 1920.
+  - source: The text dates Stalin's defense of Tsaritsyn to 1920; it is usually dated to 1918.
+- **#363 Hermann Göring (1945)**: World War II: Adolf Hitler's designated successor, Hermann Göring, sends him a telegram asking permission to take leadership of Nazi Germany. Martin Bormann and Joseph Goebbels advise Göring that the telegram is treasonous.
+  - source: The text says Bormann and Goebbels advised Göring himself that his telegram was treasonous, which seems garbled (they likely advised Hitler).
+- **#459 Winston Churchill (1943)**: Winston Churchill's second wartime address to the U.S. Congress
+  - source: Text is a fragment with no verb describing what happened.
+- **#666 Jacques Cartier (1536)**: Jacques Cartier, navigator and explorer, returns home to St. Malo after claiming Stadacona (Quebec), Hochelaga (Montereal) and the River of Canada (St. Lawrence River) region for France.
+  - source: Text misspells Montreal as "Montereal".
+- **#871 Charles Lindbergh (1941)**: Charles Lindbergh's Des Moines speech accusing the British, Jews and FDR's administration of conspiring for war with Germany.
+  - source: Text is a sentence fragment with no main verb.
+- **#898 Winston Churchill (1946)**: The Council of Europe is founded following a speech by Winston Churchill at the University of Zurich.
+  - source: Text implies the Council of Europe was founded on the date of Churchill's Zurich speech; worth checking the date.
+- **#998 Sigismund III Vasa (1611)**: Russian homage to the King of Poland, Sigismund III Vasa.
+  - source: Text is a sentence fragment with no verb and gives little detail of the event.
+- **#1125 Joseph Stalin (1934)**: Sergei Kirov is assassinated, paving way for the repressive Great Purge, and Vinnytsia massacre by General Secretary of the Communist Party of the Soviet Union, Joseph Stalin.
+  - source: Sentence is garbled, running Kirov's assassination together with the Great Purge and the Vinnytsia massacre.
+- **#1400 Empress Matilda (1141)**: The Battle of Lincoln, at which Stephen, King of England is defeated and captured by the allies of Empress Matilda.
+  - source: Text is a sentence fragment with no main verb.
+- **#1666 John J. Pershing (1918)**: General John J. Pershing, during World War I, cancels 42nd 'Rainbow' Division's orders to Rolampont for further training and diverted it to the occupy the Baccarat sector. Rainbow Division becomes "the first American division to take over an entire sector on its own, which it held longer than any other American division-occupied sector alone for a period of three months".
+  - source: Text is garbled ("diverted it to the occupy") and mixes tenses.
+- **#2297 T. E. Lawrence (1917)**: World War I: Arabian troops led by T. E. Lawrence ("Lawrence of Arabia") and Auda ibu Tayi capture Aqaba from the Ottoman Empire during the Arab Revolt.
+  - source: "Auda ibu Tayi" looks like a misspelling of Auda abu Tayi.
+- **#2371 Afonso II of Portugal (1212)**: Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Berber Muslim leader Almohad, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.
+  - source: Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader.
+- **#2372 Alfonso VIII of Castile (1212)**: Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Berber Muslim leader Almohad, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.
+  - source: Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader.
+- **#2649 Ong Teng Cheong (1993)**: Singaporean presidential election: Former Deputy Prime Minister Ong Teng Cheong is elected President of Singapore. Although it is the first presidential election to be determined by popular vote, the allowed candidates consist only of Ong and a reluctant whom the government had asked to run to confer upon the election the semblance of an opposition.
+  - source: The text appears to be missing the name of the second candidate ("a reluctant whom").
+- **#2987 Jeremy Corbyn (2020)**: Jeremy Corbyn, Leader of the Labour Party and of the Opposition in the United Kingdom is suspended from the Labour Party following his response to findings from the EHRC on the issue of antisemitism within the party.
+  - source: Text calls him Leader of the Labour Party and of the Opposition, which may not match the 2020 date.
+
+## Model suggested a different main subject only (62)
+
+- **#2 Joseph Stalin (1928)**: Boris Bazhanov defects through Iran to seek asylum in France. He is the only member of Joseph Stalin's secretariat to have defected from the Soviet Union.
+  - subject: suggested subject 'Boris Bazhanov' recorded but not applied (phrasing pass)
+- **#35 Henry Kissinger (1971)**: The Harrisburg Seven: Rev. Philip Berrigan and five other activists are indicted on charges of conspiring to kidnap Henry Kissinger and of plotting to blow up the heating tunnels of federal buildings in Washington, D.C.
+  - subject: suggested subject 'Philip Berrigan' recorded but not applied (phrasing pass)
+- **#36 Henry VIII of England (1547)**: Henry Howard, Earl of Surrey, is sentenced to death for treason, on the grounds of having quartered his arms to make them similar to those of the King, Henry VIII of England.
+  - subject: suggested subject 'Henry Howard' recorded but not applied (phrasing pass)
+- **#55 Roald Amundsen (1912)**: British polar explorer Captain Robert Falcon Scott reaches the South Pole, one month after Roald Amundsen.
+  - subject: suggested subject 'Robert Falcon Scott' recorded but not applied (phrasing pass)
+- **#132 Pope Paul IV (1556)**: Having been declared a heretic and laicized by Pope Paul IV on 4 December 1555, Archbishop of Canterbury Thomas Cranmer is publicly defrocked at Christ Church Cathedral.
+  - subject: suggested subject 'Thomas Cranmer' recorded but not applied (phrasing pass)
+- **#156 Wolfgang Pauli (1927)**: German theoretical physicist Werner Heisenberg writes a letter to fellow physicist Wolfgang Pauli, in which he describes his uncertainty principle for the first time.
+  - subject: suggested subject 'Werner Heisenberg' recorded but not applied (phrasing pass)
+- **#181 Constantius II (350)**: Vetranio proclaims himself Caesar after being encouraged to do so by Constantina, sister of Constantius II.
+  - subject: suggested subject 'Vetranio' recorded but not applied (phrasing pass)
+- **#183 Cardinal Richelieu (1633)**: Samuel de Champlain reclaims his role as commander of New France on behalf of Cardinal Richelieu.
+  - subject: suggested subject 'Samuel de Champlain' recorded but not applied (phrasing pass)
+- **#234 Al Capone (1943)**: Frank Nitti, the Chicago Outfit Boss after Al Capone, commits suicide at the Chicago Central Railyard.
+  - subject: suggested subject 'Frank Nitti' recorded but not applied (phrasing pass)
+- **#240 David Livingstone (1871)**: Journalist Henry Morton Stanley begins his trek to find the missionary and explorer David Livingstone.
+  - subject: suggested subject 'Henry Morton Stanley' recorded but not applied (phrasing pass)
+- **#242 Adolf Hitler (1943)**: Wehrmacht officer Rudolf von Gersdorff plots to assassinate Adolf Hitler by using a suicide bomb, but the plan falls through; von Gersdorff is able to defuse the bomb in time and avoid suspicion.
+  - subject: suggested subject 'Rudolf von Gersdorff' recorded but not applied (phrasing pass)
+- **#284 Charles Lindbergh (1936)**: Bruno Richard Hauptmann is executed for the kidnapping and death of Charles Augustus Lindbergh Jr., the infant son of pilot Charles Lindbergh.
+  - subject: suggested subject 'Bruno Richard Hauptmann' recorded but not applied (phrasing pass)
+- **#350 Pope Pius IX (1865)**: Astronomer Angelo Secchi demonstrates the Secchi disk, which measures water clarity, aboard Pope Pius IX's yacht, the L'Immaculata Concezion.
+  - subject: suggested subject 'Angelo Secchi' recorded but not applied (phrasing pass)
+- **#456 Henry VIII of England (1536)**: Anne Boleyn, the second wife of Henry VIII of England, is beheaded for adultery, treason, and incest.
+  - subject: suggested subject 'Anne Boleyn' recorded but not applied (phrasing pass)
+- **#470 Robin Williams (1992)**: After 30 seasons Johnny Carson hosted his penultimate episode and last featuring guests (Robin Williams and Bette Midler) of The Tonight Show.
+  - subject: suggested subject 'Johnny Carson' recorded but not applied (phrasing pass)
+- **#501 Benito Mussolini (1931)**: Michele Schirru, a citizen of the United States, is executed by a Royal Italian Army firing squad for intent to kill Benito Mussolini.
+  - subject: suggested subject 'Michele Schirru' recorded but not applied (phrasing pass)
+- **#512 Winston Churchill (1943)**: BOAC Flight 777 is shot down over the Bay of Biscay by German Junkers Ju 88s, killing British actor Leslie Howard and leading to speculation that it was actually an attempt to kill British Prime Minister Winston Churchill.
+  - subject: suggested subject 'Leslie Howard' recorded but not applied (phrasing pass)
+- **#588 Ronald Reagan (1982)**: John Hinckley is found not guilty by reason of insanity for the attempted assassination of U.S. President Ronald Reagan.
+  - subject: suggested subject 'John Hinckley' recorded but not applied (phrasing pass)
+- **#605 George Washington (1776)**: American Revolutionary War: Thomas Hickey, Continental Army private and bodyguard to General George Washington, is hanged for mutiny and sedition.
+  - subject: suggested subject 'Thomas Hickey' recorded but not applied (phrasing pass)
+- **#689 Adolf Hitler (1944)**: World War II: Claus von Stauffenberg and four fellow conspirators are executed for the July 20 plot to assassinate Adolf Hitler.
+  - subject: suggested subject 'Claus von Stauffenberg' recorded but not applied (phrasing pass)
+- **#729 Carl Wilhelm Scheele (1774)**: British scientist Joseph Priestley discovers oxygen gas, corroborating the prior discovery of this element by German-Swedish chemist Carl Wilhelm Scheele.
+  - subject: suggested subject 'Joseph Priestley' recorded but not applied (phrasing pass)
+- **#744 Deng Xiaoping (1966)**: A group of red guards at Experimental High in Beijing, including Deng Rong and Liu Pingping, daughters of Deng Xiaoping and Liu Shaoqi respectively, beat the deputy vice principal, Bian Zhongyun, to death with sticks after accusing her of counter-revolutionary revisionism, producing one of the first fatalities of the Cultural Revolution.
+  - subject: suggested subject 'Deng Rong' recorded but not applied (phrasing pass)
+- **#824 Gamal Abdel Nasser (1966)**: Leading Egyptian thinker Sayyid Qutb is executed for plotting the assassination of President Gamal Abdel Nasser.
+  - subject: suggested subject 'Sayyid Qutb' recorded but not applied (phrasing pass)
+- **#978 Menachem Begin (1979)**: Moshe Dayan resigns from the Israeli government because of strong disagreements with Prime Minister Menachem Begin over policy towards the Arabs.
+  - subject: suggested subject 'Moshe Dayan' recorded but not applied (phrasing pass)
+- **#983 Charles I of England (1641)**: Felim O'Neill of Kinard, the leader of the Irish Rebellion, issues his Proclamation of Dungannon, justifying the uprising and declaring continued loyalty to King Charles I of England.
+  - subject: suggested subject "Felim O'Neill of Kinard" recorded but not applied (phrasing pass)
+- **#1030 Adolf Hitler (1942)**: World War II: Disobeying a direct order by Adolf Hitler, General Field Marshal Erwin Rommel begins a retreat of his forces after a costly defeat during the Second Battle of El Alamein. The retreat would ultimately last five months.
+  - subject: suggested subject 'Erwin Rommel' recorded but not applied (phrasing pass)
+- **#1033 James II of England (1688)**: Prince William III of Orange lands with a Dutch fleet at Brixham to challenge the rule of King James II of England (James VII of Scotland).
+  - subject: suggested subject 'William III of Orange' recorded but not applied (phrasing pass)
+- **#1052 John F. Kennedy (1960)**: Robert McNamara is named president of the Ford Motor Company, becoming the first non-Ford family member to serve in that post. He resigns a month later to join the newly elected John F. Kennedy administration.
+  - subject: suggested subject 'Robert McNamara' recorded but not applied (phrasing pass)
+- **#1138 John F. Kennedy (1962)**: Vietnam War: After a trip to Vietnam at the request of U.S. President John F. Kennedy, U.S. Senate Majority Leader Mike Mansfield becomes the first American official to comment adversely on the war's progress.
+  - subject: suggested subject 'Mike Mansfield' recorded but not applied (phrasing pass)
+- **#1140 Napoleon Bonaparte (1800)**: War of the Second Coalition: Battle of Hohenlinden: French General Jean Victor Marie Moreau decisively defeats the Archduke John of Austria near Munich. Coupled with First Consul Napoleon Bonaparte's earlier victory at Marengo, this will force the Austrians to sign an armistice and end the war.
+  - subject: suggested subject 'Jean Victor Marie Moreau' recorded but not applied (phrasing pass)
+- **#1403 Milton Obote (1971)**: Idi Amin replaces President Milton Obote as leader of Uganda.
+  - subject: suggested subject 'Idi Amin' recorded but not applied (phrasing pass)
+- **#1413 Andrew Carnegie (1901)**: J. P. Morgan incorporates U.S. Steel in the state of New Jersey, although the company would not start doing business until February 25 and the assets of Andrew Carnegie's Carnegie Steel Company, Elbert H. Gary's Federal Steel Company, and William Henry Moore's National Steel Company were not acquired until April 1.
+  - subject: suggested subject 'J. P. Morgan' recorded but not applied (phrasing pass)
+- **#1474 Edward IV (1478)**: George, Duke of Clarence, convicted of treason against his older brother Edward IV of England, is executed in private at the Tower of London.
+  - subject: suggested subject 'George, Duke of Clarence' recorded but not applied (phrasing pass)
+- **#1544 Elizabeth II (2005)**: Margaret Wilson is elected as Speaker of the New Zealand House of Representatives, beginning a period lasting until August 23, 2006, where all the highest political offices (including Elizabeth II as Head of State), were occupied by women, making New Zealand the first country for this to occur.
+  - subject: suggested subject 'Margaret Wilson' recorded but not applied (phrasing pass)
+- **#1624 Nursultan Nazarbayev (2019)**: Kassym-Jomart Tokayev is sworn in as acting president of Kazakhstan, following the resignation of long-time president Nursultan Nazarbayev.
+  - subject: suggested subject 'Kassym-Jomart Tokayev' recorded but not applied (phrasing pass)
+- **#1812 Juan Bosch (1965)**: Civil war breaks out in the Dominican Republic when Colonel Francisco Caamaño overthrows the triumvirate that had been in power since the coup d'état against Juan Bosch.
+  - subject: suggested subject 'Francisco Caamaño' recorded but not applied (phrasing pass)
+- **#1884 Roger Clemens (1998)**: Kerry Wood strikes out 20 Houston Astros to tie the major league record held by Roger Clemens. He threw a one-hitter and did not walk a batter in his fifth career start.
+  - subject: suggested subject 'Kerry Wood' recorded but not applied (phrasing pass)
+- **#1918 Charles VII (1743)**: Maria Theresa of Austria is crowned Queen of Bohemia after defeating her rival, Charles VII, Holy Roman Emperor.
+  - subject: suggested subject 'Maria Theresa of Austria' recorded but not applied (phrasing pass)
+- **#1989 Henry VII (1487)**: The ten-year-old Lambert Simnel is crowned in Christ Church Cathedral, Dublin, Ireland, with the name of Edward VI in a bid to threaten King Henry VII's reign.
+  - subject: suggested subject 'Lambert Simnel' recorded but not applied (phrasing pass)
+- **#2078 Milton Berle (1956)**: Elvis Presley introduces his new single, "Hound Dog", on The Milton Berle Show, scandalizing the audience with his suggestive hip movements.
+  - subject: suggested subject 'Elvis Presley' recorded but not applied (phrasing pass)
+- **#2149 Robert E. Lee (1864)**: Arlington National Cemetery is established when 200 acres (0.81 km2) of the Arlington estate (formerly owned by the family of Confederate General Robert E. Lee) are officially set aside as a military cemetery by U.S. Secretary of War Edwin M. Stanton.
+  - subject: suggested subject 'Edwin M. Stanton' recorded but not applied (phrasing pass)
+- **#2203 Babe Ruth (1917)**: In a game against the Washington Senators, Boston Red Sox pitcher Ernie Shore retires 26 batters in a row after replacing Babe Ruth, who had been ejected for punching the umpire.
+  - subject: suggested subject 'Ernie Shore' recorded but not applied (phrasing pass)
+- **#2215 Zhao Ziyang (1989)**: Jiang Zemin succeeds Zhao Ziyang to become the General Secretary of the Chinese Communist Party after the 1989 Tiananmen Square protests and massacre.
+  - subject: suggested subject 'Jiang Zemin' recorded but not applied (phrasing pass)
+- **#2346 Jacques Necker (1789)**: In response to the dismissal of the French finance minister Jacques Necker, the radical journalist Camille Desmoulins gives a speech which results in the storming of the Bastille two days later.
+  - subject: suggested subject 'Camille Desmoulins' recorded but not applied (phrasing pass)
+- **#2400 Klaus Fuchs (1950)**: Cold War: In Philadelphia, Harry Gold pleads guilty to spying for the Soviet Union by passing secrets from atomic scientist Klaus Fuchs.
+  - subject: suggested subject 'Harry Gold' recorded but not applied (phrasing pass)
+- **#2474 Elizabeth II (2011)**: Marriage of Queen Elizabeth II's eldest granddaughter Zara Phillips to former rugby union footballer Mike Tindall.
+  - subject: suggested subject 'Zara Phillips' recorded but not applied (phrasing pass)
+- **#2478 Larisa Latynina (2012)**: Michael Phelps breaks the record set in 1964 by Larisa Latynina for the most medals won at the Olympics.
+  - subject: suggested subject 'Michael Phelps' recorded but not applied (phrasing pass)
+- **#2531 Roman Polanski (1969)**: Tate-LaBianca murders: Followers of Charles Manson murder pregnant actress Sharon Tate (wife of Roman Polanski), coffee heiress Abigail Folger, Polish actor Wojciech Frykowski, men's hairstylist Jay Sebring and recent high-school graduate Steven Parent.
+  - subject: suggested subject 'Sharon Tate' recorded but not applied (phrasing pass)
+- **#2656 George II of Great Britain (1727)**: Anne, eldest daughter of King George II of Great Britain, is given the title Princess Royal.
+  - subject: suggested subject 'Anne' recorded but not applied (phrasing pass)
+- **#2663 Ngô Đình Diệm (1959)**: A parcel bomb sent by Ngô Đình Nhu, younger brother and chief adviser of South Vietnamese President Ngô Đình Diệm, fails to kill King Norodom Sihanouk of Cambodia.
+  - subject: suggested subject 'Ngô Đình Nhu' recorded but not applied (phrasing pass)
+- **#2690 Louis XIV (1661)**: Fall of Nicolas Fouquet: Louis XIV's Superintendent of Finances is arrested in Nantes by D'Artagnan, captain of the king's musketeers.
+  - subject: suggested subject 'Nicolas Fouquet' recorded but not applied (phrasing pass)
+- **#2719 Ed Sullivan (1956)**: Elvis Presley appears on The Ed Sullivan Show for the first time.
+  - subject: suggested subject 'Elvis Presley' recorded but not applied (phrasing pass)
+- **#2758 Leon Spinks (1978)**: At the Superdome in New Orleans, Muhammad Ali outpoints Leon Spinks in a rematch to become the first boxer to win the world heavyweight title three times.
+  - subject: suggested subject 'Muhammad Ali' recorded but not applied (phrasing pass)
+- **#2763 David Brewster (1822)**: French physicist Augustin-Jean Fresnel, in a "note" read to the Academy of Sciences, reports a direct refraction experiment verifying David Brewster's hypothesis that photoelasticity (as it is now known) is stress-induced birefringence.
+  - subject: suggested subject 'Augustin-Jean Fresnel' recorded but not applied (phrasing pass)
+- **#2778 William Tecumseh Sherman (1864)**: American Civil War: John Bell Hood begins the Franklin-Nashville Campaign in an unsuccessful attempt to draw William Tecumseh Sherman back out of Georgia.
+  - subject: suggested subject 'John Bell Hood' recorded but not applied (phrasing pass)
+- **#2971 Edward VIII (1936)**: Mrs. Wallis Simpson obtains her divorce, which would eventually allow her to marry King Edward VIII of the United Kingdom, thus forcing his abdication from the throne.
+  - subject: suggested subject 'Wallis Simpson' recorded but not applied (phrasing pass)
+- **#3007 Jean-Claude Trichet (2011)**: Mario Draghi succeeds Jean-Claude Trichet and becomes the third president of the European Central Bank.
+  - subject: suggested subject 'Mario Draghi' recorded but not applied (phrasing pass)
+- **#3028 Jimmy Carter (1980)**: Ronald Reagan is elected as the 40th President of the United States, defeating incumbent Jimmy Carter.
+  - subject: suggested subject 'Ronald Reagan' recorded but not applied (phrasing pass)
+- **#3052 Anatoly Karpov (1985)**: Garry Kasparov, 22, of the Soviet Union, becomes the youngest World Chess Champion by beating fellow Soviet Anatoly Karpov.
+  - subject: suggested subject 'Garry Kasparov' recorded but not applied (phrasing pass)
+- **#3223 Ethel Rosenberg (1950)**: Cold War: Harry Gold is sentenced to 30 years in jail for helping Klaus Fuchs pass information about the Manhattan Project to the Soviet Union. His testimony is later instrumental in the prosecution of Julius and Ethel Rosenberg.
+  - subject: suggested subject 'Harry Gold' recorded but not applied (phrasing pass)
+- **#3224 Klaus Fuchs (1950)**: Cold War: Harry Gold is sentenced to 30 years in jail for helping Klaus Fuchs pass information about the Manhattan Project to the Soviet Union. His testimony is later instrumental in the prosecution of Julius and Ethel Rosenberg.
+  - subject: suggested subject 'Harry Gold' recorded but not applied (phrasing pass)
+- **#3256 J. Paul Getty (1973)**: John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10.
+  - subject: suggested subject 'John Paul Getty III' recorded but not applied (phrasing pass)
