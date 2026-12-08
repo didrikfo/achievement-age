@@ -1988,5 +1988,255 @@
     "event_id": 2971,
     "issue_type": "subject",
     "detail": "suggested subject 'Wallis Simpson' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2977,
+    "issue_type": "match",
+    "detail": "Name appears only in the title of an act signed after the person's death."
+  },
+  {
+    "event_id": 2986,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of the airport; the event does not involve the person."
+  },
+  {
+    "event_id": 2987,
+    "issue_type": "source",
+    "detail": "Text calls him Leader of the Labour Party and of the Opposition, which may not match the 2020 date."
+  },
+  {
+    "event_id": 2992,
+    "issue_type": "match",
+    "detail": "Person was already dead; the event concerns the removal of his body."
+  },
+  {
+    "event_id": 3002,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of a school; Massimo d'Azeglio himself took no part."
+  },
+  {
+    "event_id": 3007,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Mario Draghi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3013,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of a holiday; Martin Luther King Jr. was already dead on this date."
+  },
+  {
+    "event_id": 3013,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Ronald Reagan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3028,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Ronald Reagan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3033,
+    "issue_type": "match",
+    "detail": "Ngô Đình Diệm was already dead on this date; the event is Nguyễn Ngọc Thơ's appointment."
+  },
+  {
+    "event_id": 3033,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Nguyễn Ngọc Thơ' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3042,
+    "issue_type": "style",
+    "detail": "long title before the name: 'East German Prime Minister Willi Stoph'"
+  },
+  {
+    "event_id": 3052,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Garry Kasparov' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3052,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Union"
+  },
+  {
+    "event_id": 3056,
+    "issue_type": "match",
+    "detail": "Text is about a passenger ship named Stephen Whitney, not the person."
+  },
+  {
+    "event_id": 3100,
+    "issue_type": "style",
+    "detail": "long title before the name: 'British Expeditionary Force commander Douglas Haig'"
+  },
+  {
+    "event_id": 3108,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Union"
+  },
+  {
+    "event_id": 3116,
+    "issue_type": "match",
+    "detail": "Dale Earnhardt was already dead; the event is Jimmie Johnson tying his record."
+  },
+  {
+    "event_id": 3116,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Jimmie Johnson' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3119,
+    "issue_type": "facts",
+    "detail": "missing from phrase: American"
+  },
+  {
+    "event_id": 3121,
+    "issue_type": "style",
+    "detail": "identity label attached with 'as a/an' (reads as if it caused the event)"
+  },
+  {
+    "event_id": 3156,
+    "issue_type": "facts",
+    "detail": "missing from phrase: King"
+  },
+  {
+    "event_id": 3173,
+    "issue_type": "match",
+    "detail": "John F. Kennedy was already dead; the event is the investigation of his assassination."
+  },
+  {
+    "event_id": 3173,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Lyndon B. Johnson' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3176,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Signing, This"
+  },
+  {
+    "event_id": 3187,
+    "issue_type": "facts",
+    "detail": "missing from phrase: French, Coupled"
+  },
+  {
+    "event_id": 3188,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Jovian"
+  },
+  {
+    "event_id": 3201,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Black Panther Party member Fred Hampton'"
+  },
+  {
+    "event_id": 3206,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Lorraine"
+  },
+  {
+    "event_id": 3223,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Harry Gold' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3223,
+    "issue_type": "facts",
+    "detail": "missing from phrase: His"
+  },
+  {
+    "event_id": 3224,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Harry Gold' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3224,
+    "issue_type": "facts",
+    "detail": "missing from phrase: His"
+  },
+  {
+    "event_id": 3247,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Scotland"
+  },
+  {
+    "event_id": 3255,
+    "issue_type": "match",
+    "detail": "Alexander Pushkin was already dead; this is a posthumous institution in his honour."
+  },
+  {
+    "event_id": 3255,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 3256,
+    "issue_type": "subject",
+    "detail": "suggested subject 'John Paul Getty III' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3256,
+    "issue_type": "facts",
+    "detail": "missing from phrase: American"
+  },
+  {
+    "event_id": 3269,
+    "issue_type": "match",
+    "detail": "Lala Lajpat Rai was already dead; the event avenges his death."
+  },
+  {
+    "event_id": 3275,
+    "issue_type": "match",
+    "detail": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+    "event_id": 3275,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 3277,
+    "issue_type": "match",
+    "detail": "Alexander of Greece was already dead; the event is his father's restoration."
+  },
+  {
+    "event_id": 3277,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Constantine I' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 3285,
+    "issue_type": "match",
+    "detail": "Candido Portinari was already dead; the theft of his painting is not something he did at this age."
+  },
+  {
+    "event_id": 3285,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Spanish, Brazilian"
+  },
+  {
+    "event_id": 3292,
+    "issue_type": "facts",
+    "detail": "missing from phrase: British"
+  },
+  {
+    "event_id": 3300,
+    "issue_type": "match",
+    "detail": "Houari Boumediene appears only in the airport's name and was already dead."
+  },
+  {
+    "event_id": 3304,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 3310,
+    "issue_type": "match",
+    "detail": "Text is about Governor George William Smith, who may not be the same person as William Smith."
+  },
+  {
+    "event_id": 3334,
+    "issue_type": "facts",
+    "detail": "missing from phrase: France"
   }
 ]
