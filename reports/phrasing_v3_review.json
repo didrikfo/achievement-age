@@ -703,5 +703,315 @@
     "event_id": 1099,
     "issue_type": "match",
     "detail": "John F. Kennedy was already dead; the event is his assassin's killing."
+  },
+  {
+    "event_id": 1220,
+    "issue_type": "match",
+    "detail": "George Washington was already dead; this is a posthumous eulogy."
+  },
+  {
+    "event_id": 1231,
+    "issue_type": "facts",
+    "detail": "missing from phrase: This"
+  },
+  {
+    "event_id": 1234,
+    "issue_type": "match",
+    "detail": "Event is the succession following Louis XII's death, not something he did at this age."
+  },
+  {
+    "event_id": 1237,
+    "issue_type": "facts",
+    "detail": "missing from phrase: One"
+  },
+  {
+    "event_id": 1237,
+    "issue_type": "facts",
+    "detail": "numbers in phrase but not in text: 1,500"
+  },
+  {
+    "event_id": 1238,
+    "issue_type": "match",
+    "detail": "Text is about Mary Wollstonecraft Shelley, not Mary Wollstonecraft."
+  },
+  {
+    "event_id": 1238,
+    "issue_type": "style",
+    "detail": "name repeated right after the hinge instead of a pronoun"
+  },
+  {
+    "event_id": 1248,
+    "issue_type": "match",
+    "detail": "Name appears only in the stadium's name; he was already dead on this date."
+  },
+  {
+    "event_id": 1314,
+    "issue_type": "match",
+    "detail": "Name appears only in the name of an airport; the event is a plane crash unrelated to Astor Piazzolla."
+  },
+  {
+    "event_id": 1325,
+    "issue_type": "match",
+    "detail": "Edward IV was already dead in 1486; this is his daughter's marriage, not something he did."
+  },
+  {
+    "event_id": 1102,
+    "issue_type": "match",
+    "detail": "Kennedy was already dead; this is his state funeral, not something he did at that age."
+  },
+  {
+    "event_id": 1102,
+    "issue_type": "facts",
+    "detail": "missing from phrase: President"
+  },
+  {
+    "event_id": 1106,
+    "issue_type": "facts",
+    "detail": "missing from phrase: States"
+  },
+  {
+    "event_id": 1116,
+    "issue_type": "facts",
+    "detail": "missing from phrase: British"
+  },
+  {
+    "event_id": 1120,
+    "issue_type": "facts",
+    "detail": "missing from phrase: U"
+  },
+  {
+    "event_id": 1125,
+    "issue_type": "source",
+    "detail": "Sentence is garbled, running Kirov's assassination together with the Great Purge and the Vinnytsia massacre."
+  },
+  {
+    "event_id": 1129,
+    "issue_type": "match",
+    "detail": "Name appears only in the airport's name, and John F. Kennedy was already dead in 1974."
+  },
+  {
+    "event_id": 1132,
+    "issue_type": "match",
+    "detail": "Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte."
+  },
+  {
+    "event_id": 1133,
+    "issue_type": "match",
+    "detail": "Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte."
+  },
+  {
+    "event_id": 1138,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Mike Mansfield' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1138,
+    "issue_type": "facts",
+    "detail": "missing from phrase: After"
+  },
+  {
+    "event_id": 1140,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Jean Victor Marie Moreau' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1145,
+    "issue_type": "match",
+    "detail": "Name appears only in the ship's name, and John F. Kennedy was already dead in 1983."
+  },
+  {
+    "event_id": 1158,
+    "issue_type": "match",
+    "detail": "Alfred Nobel was already dead; the ceremony marked the fifth anniversary of his death."
+  },
+  {
+    "event_id": 1182,
+    "issue_type": "match",
+    "detail": "Franz Schubert died in 1828, so this 1865 premiere is posthumous."
+  },
+  {
+    "event_id": 1190,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Union"
+  },
+  {
+    "event_id": 1192,
+    "issue_type": "match",
+    "detail": "Text is about Louis Napoleon Bonaparte, not Napoleon Bonaparte, who had died in 1821."
+  },
+  {
+    "event_id": 1251,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Panamanian"
+  },
+  {
+    "event_id": 1255,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Greg"
+  },
+  {
+    "event_id": 1269,
+    "issue_type": "match",
+    "detail": "François Duvalier was already dead by 1991; the coup attempt was Roger Lafontant's."
+  },
+  {
+    "event_id": 1269,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Roger Lafontant' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1272,
+    "issue_type": "facts",
+    "detail": "missing from phrase: France"
+  },
+  {
+    "event_id": 1282,
+    "issue_type": "match",
+    "detail": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+    "event_id": 1294,
+    "issue_type": "match",
+    "detail": "Ted Stevens appears only in the name of an airport."
+  },
+  {
+    "event_id": 1329,
+    "issue_type": "match",
+    "detail": "Jim Thorpe was already dead; the medals were restored posthumously to his family."
+  },
+  {
+    "event_id": 1330,
+    "issue_type": "match",
+    "detail": "Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date."
+  },
+  {
+    "event_id": 1336,
+    "issue_type": "match",
+    "detail": "Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date."
+  },
+  {
+    "event_id": 1341,
+    "issue_type": "facts",
+    "detail": "missing from phrase: After"
+  },
+  {
+    "event_id": 1349,
+    "issue_type": "style",
+    "detail": "phrase has 4 sentences (limit 3)"
+  },
+  {
+    "event_id": 1359,
+    "issue_type": "match",
+    "detail": "Felix Mendelssohn was already dead on this date; the event is a posthumous use of his music."
+  },
+  {
+    "event_id": 1371,
+    "issue_type": "match",
+    "detail": "The event is Mustafa II's accession; Ahmed II only appears through his death."
+  },
+  {
+    "event_id": 1371,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Mustafa II' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1375,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Astronauts"
+  },
+  {
+    "event_id": 1382,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Khan"
+  },
+  {
+    "event_id": 1385,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Movement"
+  },
+  {
+    "event_id": 1390,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Astronauts"
+  },
+  {
+    "event_id": 1398,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 1400,
+    "issue_type": "source",
+    "detail": "Text is a sentence fragment with no main verb."
+  },
+  {
+    "event_id": 1403,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Idi Amin' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1406,
+    "issue_type": "style",
+    "detail": "identity label attached with 'as a/an' (reads as if it caused the event)"
+  },
+  {
+    "event_id": 1413,
+    "issue_type": "subject",
+    "detail": "suggested subject 'J. P. Morgan' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1414,
+    "issue_type": "match",
+    "detail": "Text is about William Henry Moore, not Henry Moore."
+  },
+  {
+    "event_id": 1420,
+    "issue_type": "match",
+    "detail": "Medgar Evers died in 1963, so this 1994 conviction is not something he did at that age."
+  },
+  {
+    "event_id": 1420,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Byron De La Beckwith' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1440,
+    "issue_type": "match",
+    "detail": "John Reed appears only in the name of the John Reed Club, not as an actor in the event."
+  },
+  {
+    "event_id": 1448,
+    "issue_type": "facts",
+    "detail": "missing from phrase: England"
+  },
+  {
+    "event_id": 1451,
+    "issue_type": "match",
+    "detail": "Yuri Andropov was already dead; the event is his succession by Konstantin Chernenko."
+  },
+  {
+    "event_id": 1454,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Palatinate"
+  },
+  {
+    "event_id": 1459,
+    "issue_type": "match",
+    "detail": "Text is about King Ibn Saud, not Saud of Saudi Arabia."
+  },
+  {
+    "event_id": 1466,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Fall, Following"
+  },
+  {
+    "event_id": 1474,
+    "issue_type": "subject",
+    "detail": "suggested subject 'George, Duke of Clarence' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 1474,
+    "issue_type": "facts",
+    "detail": "missing from phrase: England"
   }
 ]
