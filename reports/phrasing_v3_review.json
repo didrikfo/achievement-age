@@ -1613,5 +1613,210 @@
     "event_id": 2372,
     "issue_type": "facts",
     "detail": "missing from phrase: After"
+  },
+  {
+    "event_id": 2398,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Vérendrye"
+  },
+  {
+    "event_id": 2400,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Harry Gold' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2402,
+    "issue_type": "match",
+    "detail": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+    "event_id": 2402,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Aung San Suu Kyi' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2413,
+    "issue_type": "facts",
+    "detail": "missing from phrase: England"
+  },
+  {
+    "event_id": 2417,
+    "issue_type": "facts",
+    "detail": "missing from phrase: France"
+  },
+  {
+    "event_id": 2421,
+    "issue_type": "match",
+    "detail": "Floyd Bennett appears only in the name of the airfield; the event is Wiley Post's."
+  },
+  {
+    "event_id": 2421,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Wiley Post' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2424,
+    "issue_type": "match",
+    "detail": "Satish Dhawan appears only in the name of the launch site, the Satish Dhawan Space Centre."
+  },
+  {
+    "event_id": 2453,
+    "issue_type": "match",
+    "detail": "Text is about Arizona Governor John Howard Pyle, not Howard Pyle."
+  },
+  {
+    "event_id": 2454,
+    "issue_type": "match",
+    "detail": "Text is about John Howard Pyle, not John Howard."
+  },
+  {
+    "event_id": 2457,
+    "issue_type": "facts",
+    "detail": "missing from phrase: South"
+  },
+  {
+    "event_id": 2474,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Zara Phillips' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2478,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Michael Phelps' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2489,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Major League Baseball Commissioner Kenesaw Mountain Landis'"
+  },
+  {
+    "event_id": 2498,
+    "issue_type": "match",
+    "detail": "Posthumous: Chaney was already dead when the bodies were found after his June 21 disappearance."
+  },
+  {
+    "event_id": 2499,
+    "issue_type": "match",
+    "detail": "Posthumous: Schwerner was already dead when the bodies were found after his June 21 disappearance."
+  },
+  {
+    "event_id": 2519,
+    "issue_type": "facts",
+    "detail": "missing from phrase: England"
+  },
+  {
+    "event_id": 2523,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Following"
+  },
+  {
+    "event_id": 2531,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Sharon Tate' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2537,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Lord Mayor of Cork Terence MacSwiney'"
+  },
+  {
+    "event_id": 2568,
+    "issue_type": "match",
+    "detail": "Name appears only in the airport's name; the person was not involved in this crash."
+  },
+  {
+    "event_id": 2569,
+    "issue_type": "match",
+    "detail": "Text is about Jean II, Duke of Alençon; check that this is the matched Jean II."
+  },
+  {
+    "event_id": 2569,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Alençon"
+  },
+  {
+    "event_id": 2599,
+    "issue_type": "facts",
+    "detail": "numbers in phrase but not in text: 168"
+  },
+  {
+    "event_id": 2606,
+    "issue_type": "match",
+    "detail": "The event is Tiger Woods matching a record of Ben Hogan, who had already died by 2000."
+  },
+  {
+    "event_id": 2606,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Tiger Woods' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2620,
+    "issue_type": "match",
+    "detail": "Eugene Bullard was already dead; this is a posthumous commission."
+  },
+  {
+    "event_id": 2621,
+    "issue_type": "match",
+    "detail": "Alexei Nikolaevich was long dead; this is the discovery of his remains."
+  },
+  {
+    "event_id": 2625,
+    "issue_type": "facts",
+    "detail": "missing from phrase: João"
+  },
+  {
+    "event_id": 2648,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Rev"
+  },
+  {
+    "event_id": 2649,
+    "issue_type": "source",
+    "detail": "The text appears to be missing the name of the second candidate (\"a reluctant whom\")."
+  },
+  {
+    "event_id": 2649,
+    "issue_type": "style",
+    "detail": "long title before the name: 'Former Deputy Prime Minister Ong Teng Cheong'"
+  },
+  {
+    "event_id": 2649,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Although"
+  },
+  {
+    "event_id": 2651,
+    "issue_type": "match",
+    "detail": "Satish Dhawan appears only in the name of the launch site, and he was not alive in 2016."
+  },
+  {
+    "event_id": 2656,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Anne' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2663,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Ngô Đình Nhu' recorded but not applied (phrasing pass)"
+  },
+  {
+    "event_id": 2663,
+    "issue_type": "facts",
+    "detail": "missing from phrase: South, Vietnamese"
+  },
+  {
+    "event_id": 2664,
+    "issue_type": "facts",
+    "detail": "missing from phrase: Cambodia"
+  },
+  {
+    "event_id": 2669,
+    "issue_type": "match",
+    "detail": "The event is Louis XV's accession, which followed Louis XIV's death."
+  },
+  {
+    "event_id": 2669,
+    "issue_type": "subject",
+    "detail": "suggested subject 'Louis XV' recorded but not applied (phrasing pass)"
   }
 ]
