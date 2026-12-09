@@ -417,6 +417,29 @@ all pass `check_phrase_format`. The review log is copied to `reports/phrasing_v3
 the rows that need a decision are listed in `reports/phrasing_v3_data_issues.md`. Nobel and music
 rows were not in this pass (they are built from templates).
 
+### Applying the reviewed corrections
+
+Every row in `reports/phrasing_v3_data_issues.md` was reviewed by hand, along with a namesake
+check of stored ages (events whose age had been computed from someone else's birth date: the
+American novelist Winston Churchill, b. 1871, for the Prime Minister, a baseball player for John
+Glenn). The decisions are in `reports/event_corrections.json`, one per row, each with its reason:
+
+- **delete**: posthumous events, names that only appear in a building's, ship's or holiday's
+  name, incidental mentions, and relinks whose real subject has no day-precise birth date.
+- **relink**: the event is about another named person. The row gets their name, persons row
+  (created with its Wikipedia URL if missing), age from their Wikidata birth date, and a phrase
+  written about them. If that person already has the same event, the row is deleted instead.
+- **fix_text**: a factual or scraping error in the text, corrected, with a new phrase.
+- **fix_age**: right person, age recomputed from their own birth date.
+
+```bash
+python -m ingest.apply_event_corrections            # dry run: counts and notes, no writes
+python -m ingest.apply_event_corrections --apply    # needs the secret key
+```
+
+Before writing, it saves every touched row and its tag ids to
+`reports/event_corrections_backup.json`. It is safe to rerun.
+
 ## 10. Tag filtering preferences
 
 Run this in the SQL editor **before** deploying the tag-filtering application code — the app's

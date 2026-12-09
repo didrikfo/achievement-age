@@ -173,6 +173,27 @@ def test_audit_event_reports_format_posthumous_and_embedded_findings():
     assert "posthumous" in issue_types
 
 
+def test_audit_event_ignores_a_namesakes_death_year():
+    # Stored age fits the Prime Minister (b. 1874); the births file's entry is the
+    # American novelist (1871-1947), whose death says nothing about this row.
+    event = {
+        "id": 149,
+        "name": "Winston Churchill",
+        "text": "The British government, under Winston Churchill, abolishes identity cards in the UK.",
+        "year": 1952,
+        "month": 2,
+        "day": 21,
+        "age_days": 28206,
+        "event_phrase": "Winston Churchill was when his government abolished identity cards in the UK.",
+        "source": "initial_migration",
+    }
+    lookup = {"winston churchill": {"name": "Winston Churchill", "year": 1871, "month": 11, "day": 10, "death_year": 1947}}
+
+    issue_types = {finding["issue_type"] for finding in audit_event(event, lookup)}
+
+    assert "posthumous" not in issue_types
+
+
 def test_audit_event_skips_match_checks_for_structured_sources():
     event = {
         "id": 8,

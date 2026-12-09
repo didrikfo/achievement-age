@@ -14,7 +14,8 @@ Findings, by issue_type:
 - style: displays, but reads badly (enrichment.lint_phrase).
 - facts: a proper noun or number in `text` missing from the phrase (advisory,
   over-sensitive by design - see enrichment.check_facts_preserved).
-- posthumous: the event is dated after the person's recorded death year.
+- posthumous: the event is dated after the person's recorded death year (ignoring a
+  births record whose birth year the row's age contradicts: that is a namesake).
 - embedded_name: the person's name only appears inside a longer name in `text`
   ("Aung San" in "Aung San Suu Kyi") - probably the wrong person.
 - outdated: written under an older reword prompt version (re-queued by the next
@@ -26,6 +27,7 @@ from __future__ import annotations
 import argparse
 import random
 from collections import Counter
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Dict, List
 
@@ -44,6 +46,25 @@ from ingest.match_events import WIDENED_BIRTHS_PATH, is_embedded_in_longer_name
 
 AUDIT_PATH = DATA_DIR / "tmp" / "event_audit.json"
 FALLBACK_BIRTHS_PATH = DATA_DIR / "top_1000_births.json"
+
+
+#: A Julian/Gregorian or New Year's edge can move a birth date across a year boundary.
+BIRTH_YEAR_TOLERANCE = 1
+
+
+def born_in_year_of_stored_age(event: Dict, birth_year: int) -> bool:
+    """Whether the row's own age implies this birth year (within the tolerance).
+
+    The births file is looked up by name, so it can hold a namesake: the
+    American novelist Winston Churchill (1871-1947) for the Prime Minister. A
+    record whose birth year disagrees with the stored age is not this row's
+    person. Rows without a usable date or age are given the benefit of the doubt.
+    """
+    try:
+        implied = date(int(event["year"]), int(event["month"]), int(event["day"])) - timedelta(days=int(event["age_days"]))
+    except (KeyError, TypeError, ValueError, OverflowError):
+        return True
+    return abs(implied.year - birth_year) <= BIRTH_YEAR_TOLERANCE
 
 
 def audit_event(event: Dict, births_lookup: Dict[str, Dict]) -> List[Dict]:
@@ -71,11 +92,13 @@ def audit_event(event: Dict, births_lookup: Dict[str, Dict]) -> List[Dict]:
         add("facts", f"missing from phrase: {', '.join(missing)}")
 
     birth = births_lookup.get(normalize_name(name))
-    death_year = (birth or {}).get("death_year")
     try:
         event_year = int(event.get("year"))
     except (TypeError, ValueError):
         event_year = None
+    if birth is not None and not born_in_year_of_stored_age(event, birth["year"]):
+        birth = None  # the births record is a namesake: its death year says nothing about this row
+    death_year = (birth or {}).get("death_year")
     if death_year is not None and event_year is not None and event_year > death_year:
         add("posthumous", f"{name} died in {death_year}; event dated {event_year}")
 
@@ -91,7 +114,7 @@ def _fetch_events(client) -> List[Dict]:
     while True:
         page = (
             client.table("events")
-            .select("id, name, text, year, month, day, event_phrase, reword_prompt_version, source")
+            .select("id, name, text, year, month, day, age_days, event_phrase, reword_prompt_version, source")
             .order("id")
             .range(start, start + EVENTS_PAGE_SIZE - 1)
             .execute()

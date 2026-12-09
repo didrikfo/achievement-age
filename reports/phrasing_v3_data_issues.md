@@ -2,6 +2,8 @@
 
 The phrasing pass did not change who an event is linked to or when it happened. The phrasing model flagged these rows; each needs a decision: delete it, re-link it to the right person, or fix the source text. The indented lines are the model's notes.
 
+**Resolved 2026-12-09.** Every row below has a decision in `reports/event_corrections.json` (or was kept as is), applied with `python -m ingest.apply_event_corrections`; see SUPABASE_SETUP.md section 9.
+
 ## Wrong person, or not really about this person (55)
 
 - **#46 Buffalo Bill (1910)**: Construction ends on the Buffalo Bill Dam in Wyoming, United States, which was the highest dam in the world at the time, at 99 m (325 ft).
