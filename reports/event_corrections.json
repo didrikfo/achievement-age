@@ -1,0 +1,2683 @@
+{
+ "about": "Reviewed corrections from the phrasing v3 full pass and a namesake age check. Applied by python -m ingest.apply_event_corrections.",
+ "corrections": [
+  {
+   "id": 2,
+   "action": "relink",
+   "expect_name": "Joseph Stalin",
+   "name": "Boris Bazhanov",
+   "birth": "1900-08-09",
+   "death_year": 1982,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Boris_Bazhanov",
+   "wikidata": "Q893660",
+   "event_phrase": "Boris Bazhanov was when he defected through Iran to seek asylum in France. He was the only member of Joseph Stalin's secretariat to defect from the Soviet Union.",
+   "reason": "Event is about Boris Bazhanov, not Joseph Stalin."
+  },
+  {
+   "id": 4,
+   "action": "relink",
+   "expect_name": "Maria Theresa",
+   "name": "Maria Theresa",
+   "birth": "1717-05-13",
+   "death_year": 1780,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Maria_Theresa",
+   "wikidata": "Q131706",
+   "event_phrase": "Empress Maria Theresa was when she amended the Constitutio Criminalis Theresiana to abolish torture throughout the Habsburg-ruled countries of Austria and Bohemia.",
+   "reason": "Event is about Empress Maria Theresa (b. 1717); age had been computed from a namesake born 1767."
+  },
+  {
+   "id": 10,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 17,
+   "action": "fix_text",
+   "expect_name": "Philip II of Spain",
+   "text": "The Union of Arras unites the southern Netherlands under Alexander Farnese (later Duke of Parma), governor in the name of King Philip II of Spain.",
+   "event_phrase": "King Philip II of Spain was when the Union of Arras united the southern Netherlands under Alexander Farnese, later Duke of Parma, who governed in his name.",
+   "reason": "The governor of the Netherlands in 1579 was Alexander Farnese, not his father Ottavio Farnese."
+  },
+  {
+   "id": 35,
+   "action": "relink",
+   "expect_name": "Henry Kissinger",
+   "name": "Philip Berrigan",
+   "birth": "1923-10-05",
+   "death_year": 2002,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Philip_Berrigan",
+   "wikidata": "Q1934260",
+   "event_phrase": "Rev. Philip Berrigan was when he and five other activists, the Harrisburg Seven, were indicted on charges of conspiring to kidnap Henry Kissinger and of plotting to blow up the heating tunnels of federal buildings in Washington, D.C.",
+   "reason": "Event is about Philip Berrigan, not Henry Kissinger."
+  },
+  {
+   "id": 36,
+   "action": "delete",
+   "expect_name": "Henry VIII of England",
+   "reason": "Event is about Henry Howard, Earl of Surrey, not Henry VIII of England. Henry Howard, Earl of Surrey's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 42,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 46,
+   "action": "delete",
+   "expect_name": "Buffalo Bill",
+   "reason": "Buffalo Bill appears only in the name of the dam."
+  },
+  {
+   "id": 55,
+   "action": "relink",
+   "expect_name": "Roald Amundsen",
+   "name": "Robert Falcon Scott",
+   "birth": "1868-06-06",
+   "death_year": 1912,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+   "wikidata": "Q102527",
+   "event_phrase": "Captain Robert Falcon Scott was when he, a British polar explorer, reached the South Pole, one month after Roald Amundsen.",
+   "reason": "Event is about Robert Falcon Scott, not Roald Amundsen."
+  },
+  {
+   "id": 64,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "The name appears only in the airport's name, and John F. Kennedy was already dead by 1970."
+  },
+  {
+   "id": 89,
+   "action": "delete",
+   "expect_name": "Oliver Cromwell",
+   "reason": "Cromwell had been dead for over two years; this is a posthumous execution, not something he did at that age."
+  },
+  {
+   "id": 112,
+   "action": "delete",
+   "expect_name": "Ronald Reagan",
+   "reason": "Name appears only in the name of an airport."
+  },
+  {
+   "id": 116,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the name of an airport, and Kennedy was already dead on this date."
+  },
+  {
+   "id": 117,
+   "action": "delete",
+   "expect_name": "Abraham Lincoln",
+   "reason": "Lincoln is mentioned only through the anniversary of his birth; the event is Delaware's action."
+  },
+  {
+   "id": 120,
+   "action": "delete",
+   "expect_name": "Anton Bruckner",
+   "reason": "Bruckner was already dead on this date; the premiere was posthumous."
+  },
+  {
+   "id": 132,
+   "action": "relink",
+   "expect_name": "Pope Paul IV",
+   "name": "Thomas Cranmer",
+   "birth": "1489-07-02",
+   "death_year": 1556,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Cranmer",
+   "wikidata": "Q199894",
+   "event_phrase": "Archbishop of Canterbury Thomas Cranmer was when he was publicly defrocked at Christ Church Cathedral, having been declared a heretic and laicized by Pope Paul IV on 4 December 1555.",
+   "reason": "Event is about Thomas Cranmer, not Pope Paul IV."
+  },
+  {
+   "id": 138,
+   "action": "delete",
+   "expect_name": "George VI of the United Kingdom",
+   "reason": "George VI was already dead on this date; this is his burial."
+  },
+  {
+   "id": 147,
+   "action": "delete",
+   "expect_name": "Enver Hoxha",
+   "reason": "Enver Hoxha was already dead on this date; the event is the toppling of his statue."
+  },
+  {
+   "id": 149,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 156,
+   "action": "relink",
+   "expect_name": "Wolfgang Pauli",
+   "name": "Werner Heisenberg",
+   "birth": "1901-12-05",
+   "death_year": 1976,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+   "wikidata": "Q40904",
+   "event_phrase": "Physicist Werner Heisenberg was when he wrote a letter to fellow physicist Wolfgang Pauli describing his uncertainty principle for the first time.",
+   "reason": "Event is about Werner Heisenberg, not Wolfgang Pauli."
+  },
+  {
+   "id": 181,
+   "action": "delete",
+   "expect_name": "Constantius II",
+   "reason": "Event is about Vetranio, not Constantius II. Vetranio's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 184,
+   "action": "relink",
+   "expect_name": "Muhammad Ali",
+   "name": "Muhammad Ali of Egypt",
+   "birth": "1769-03-04",
+   "death_year": 1849,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt",
+   "wikidata": "Q182781",
+   "event_phrase": "Egyptian ruler Muhammad Ali of Egypt was when he had the leaders of the Mamluk dynasty killed.",
+   "reason": "Text is about the Egyptian ruler Muhammad Ali; check this is not matched to the boxer of the same name."
+  },
+  {
+   "id": 189,
+   "action": "delete",
+   "expect_name": "Andrea Palladio",
+   "reason": "Andrea Palladio was already dead; the theatre he designed opened after his death."
+  },
+  {
+   "id": 194,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 199,
+   "action": "relink",
+   "expect_name": "Joseph Stalin",
+   "name": "Georgy Malenkov",
+   "birth": "1902-01-08",
+   "death_year": 1988,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Georgy_Malenkov",
+   "wikidata": "Q180588",
+   "event_phrase": "Georgy Malenkov was when he succeeded Joseph Stalin as Premier of the Soviet Union and First Secretary of the Communist Party of the Soviet Union.",
+   "reason": "Joseph Stalin had already died; the event is Georgy Malenkov succeeding him."
+  },
+  {
+   "id": 200,
+   "action": "relink",
+   "expect_name": "Joseph Stalin",
+   "name": "Svetlana Alliluyeva",
+   "birth": "1926-02-28",
+   "death_year": 2011,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Svetlana_Alliluyeva",
+   "wikidata": "Q228584",
+   "event_phrase": "Joseph Stalin's daughter Svetlana Alliluyeva was when she defected to the United States during the Cold War.",
+   "reason": "Joseph Stalin was already dead; the event is about his daughter Svetlana Alliluyeva."
+  },
+  {
+   "id": 201,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "John F. Kennedy was already dead; this is a posthumous broadcast of his assassination film."
+  },
+  {
+   "id": 214,
+   "action": "delete",
+   "expect_name": "Francis Xavier",
+   "reason": "Francis Xavier was already dead; canonization is a posthumous honour."
+  },
+  {
+   "id": 220,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "Jack Ruby",
+   "birth": "1911-03-25",
+   "death_year": 1967,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Ruby",
+   "wikidata": "Q192519",
+   "event_phrase": "Jack Ruby was when he was convicted of killing Lee Harvey Oswald, the assassin who had shot and killed John F. Kennedy the previous year.",
+   "reason": "John F. Kennedy was already dead; the event is Jack Ruby's conviction."
+  },
+  {
+   "id": 221,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "John F. Kennedy was already dead; this is the reburial of his body."
+  },
+  {
+   "id": 230,
+   "action": "delete",
+   "expect_name": "Valentinian III",
+   "reason": "Valentinian III was already dead; the event concerns his successor and widow. Petronius Maximus's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 234,
+   "action": "relink",
+   "expect_name": "Al Capone",
+   "name": "Frank Nitti",
+   "birth": "1886-01-27",
+   "death_year": 1943,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Nitti",
+   "wikidata": "Q443076",
+   "event_phrase": "Frank Nitti was when he, the Chicago Outfit boss who had succeeded Al Capone, committed suicide at the Chicago Central Railyard.",
+   "reason": "Event is about Frank Nitti, not Al Capone."
+  },
+  {
+   "id": 240,
+   "action": "relink",
+   "expect_name": "David Livingstone",
+   "name": "Henry Morton Stanley",
+   "birth": "1841-01-28",
+   "death_year": 1904,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+   "wikidata": "Q171421",
+   "event_phrase": "Journalist Henry Morton Stanley was when he began his trek to find the missionary and explorer David Livingstone.",
+   "reason": "Event is about Henry Morton Stanley, not David Livingstone."
+  },
+  {
+   "id": 242,
+   "action": "relink",
+   "expect_name": "Adolf Hitler",
+   "name": "Rudolf Christoph Freiherr von Gersdorff",
+   "birth": "1905-03-27",
+   "death_year": 1980,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf-Christoph_von_Gersdorff",
+   "wikidata": "Q62355",
+   "event_phrase": "Rudolf Christoph Freiherr von Gersdorff was when the Wehrmacht officer plotted to assassinate Adolf Hitler with a suicide bomb. The plan fell through, and he defused the bomb in time to avoid suspicion.",
+   "reason": "Event is about Rudolf Christoph Freiherr von Gersdorff, not Adolf Hitler."
+  },
+  {
+   "id": 259,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "John F. Kennedy appears only in the name of the John F. Kennedy Space Center and was already dead in 1979."
+  },
+  {
+   "id": 265,
+   "action": "delete",
+   "expect_name": "Louis Armstrong",
+   "reason": "Louis Armstrong appears only in the name of the airport and was already dead in 1967."
+  },
+  {
+   "id": 284,
+   "action": "relink",
+   "expect_name": "Charles Lindbergh",
+   "name": "Bruno Richard Hauptmann",
+   "birth": "1899-11-26",
+   "death_year": 1936,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bruno_Richard_Hauptmann",
+   "wikidata": "Q63731",
+   "event_phrase": "Bruno Richard Hauptmann was when he was executed for the kidnapping and death of Charles Augustus Lindbergh Jr., the infant son of pilot Charles Lindbergh.",
+   "reason": "Event is about Bruno Richard Hauptmann, not Charles Lindbergh."
+  },
+  {
+   "id": 303,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 317,
+   "action": "fix_text",
+   "expect_name": "Joseph Stalin",
+   "text": "The Russian city of Tsaritsyn is renamed Stalingrad to honor the Soviet leader Joseph Stalin, General Secretary of the Soviet Communist Party, who had guided the defense of Tsaritsyn during the Russian Civil War in 1918.",
+   "event_phrase": "Soviet leader Joseph Stalin was when the Russian city of Tsaritsyn was renamed Stalingrad in his honor. As General Secretary of the Soviet Communist Party, he had guided the defense of Tsaritsyn during the Russian Civil War in 1918.",
+   "reason": "The text dates Stalin's defense of Tsaritsyn to 1920; it is usually dated to 1918."
+  },
+  {
+   "id": 327,
+   "action": "delete",
+   "expect_name": "Thomas Jefferson",
+   "reason": "Thomas Jefferson was long dead; this is a posthumous honour on his 200th birth anniversary."
+  },
+  {
+   "id": 328,
+   "action": "delete",
+   "expect_name": "Thomas Jefferson",
+   "reason": "Thomas Jefferson was long dead; this is a posthumous commemoration on his 233rd birthday."
+  },
+  {
+   "id": 350,
+   "action": "relink",
+   "expect_name": "Pope Pius IX",
+   "name": "Angelo Secchi",
+   "birth": "1818-06-29",
+   "death_year": 1878,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Angelo_Secchi",
+   "wikidata": "Q312416",
+   "event_phrase": "Astronomer Angelo Secchi was when he demonstrated the Secchi disk, which measures water clarity, aboard Pope Pius IX's yacht, the L'Immaculata Concezion.",
+   "reason": "Event is about Angelo Secchi, not Pope Pius IX."
+  },
+  {
+   "id": 355,
+   "action": "relink",
+   "expect_name": "George Washington",
+   "name": "John Adams",
+   "birth": "1735-10-30",
+   "death_year": 1826,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Adams",
+   "wikidata": "Q11806",
+   "event_phrase": "John Adams was when he was sworn in as the first US Vice President, nine days before George Washington took office.",
+   "reason": "The event is John Adams's swearing-in; George Washington is only mentioned for comparison."
+  },
+  {
+   "id": 363,
+   "action": "fix_text",
+   "expect_name": "Hermann Göring",
+   "text": "World War II: Adolf Hitler's designated successor, Hermann Göring, sends him a telegram asking permission to take leadership of Nazi Germany. Martin Bormann and Joseph Goebbels advise Hitler that the telegram is treasonous.",
+   "event_phrase": "Hermann Göring was when, as Adolf Hitler's designated successor, he sent Hitler a telegram asking permission to take leadership of Nazi Germany during World War II. Martin Bormann and Joseph Goebbels advised Hitler that the telegram was treasonous.",
+   "reason": "The text says Bormann and Goebbels advised Göring himself that his telegram was treasonous, which seems garbled (they likely advised Hitler)."
+  },
+  {
+   "id": 365,
+   "action": "relink",
+   "expect_name": "Buffalo Bill",
+   "name": "Annie Oakley",
+   "birth": "1860-08-13",
+   "death_year": 1926,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Annie_Oakley",
+   "wikidata": "Q230935",
+   "event_phrase": "American sharpshooter Annie Oakley was when Nate Salsbury hired her to join Buffalo Bill's Wild West.",
+   "reason": "Buffalo Bill appears only in the name of his show; the event is Annie Oakley's hiring by Nate Salsbury."
+  },
+  {
+   "id": 366,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 372,
+   "action": "relink",
+   "expect_name": "Abraham Lincoln",
+   "name": "John Wilkes Booth",
+   "birth": "1838-05-10",
+   "death_year": 1865,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Wilkes_Booth",
+   "wikidata": "Q180914",
+   "event_phrase": "John Wilkes Booth was when Union cavalry troopers cornered him in Virginia and shot him dead for assassinating President Abraham Lincoln.",
+   "reason": "Abraham Lincoln was already dead on this date; the event is the killing of his assassin."
+  },
+  {
+   "id": 382,
+   "action": "delete",
+   "expect_name": "Adolf Hitler",
+   "reason": "Adolf Hitler was already dead in 1983; the event concerns forged diaries attributed to him."
+  },
+  {
+   "id": 389,
+   "action": "delete",
+   "expect_name": "Adolf Hitler",
+   "reason": "Adolf Hitler was already dead on this date; the event is the broadcast of his death."
+  },
+  {
+   "id": 391,
+   "action": "delete",
+   "expect_name": "Pope John Paul II",
+   "reason": "Pope John Paul II was already dead on this date; the beatification is a posthumous honour."
+  },
+  {
+   "id": 408,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 419,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 430,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 443,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the later name of the airport; the event does not involve John F. Kennedy."
+  },
+  {
+   "id": 446,
+   "action": "relink",
+   "expect_name": "Muhammad Ali",
+   "name": "Muhammad Ali of Egypt",
+   "birth": "1769-03-04",
+   "death_year": 1849,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt",
+   "wikidata": "Q182781",
+   "event_phrase": "Muhammad Ali of Egypt was when he became Wāli of Egypt.",
+   "reason": "Event is about Muhammad Ali of Egypt in 1805; check this is not matched to the 20th-century boxer of the same name."
+  },
+  {
+   "id": 459,
+   "action": "fix_text",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874). Text is a fragment with no verb describing what happened.",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965,
+   "text": "Winston Churchill gives his second wartime address to the U.S. Congress.",
+   "event_phrase": "Winston Churchill was when he gave his second wartime address to the U.S. Congress."
+  },
+  {
+   "id": 466,
+   "action": "fix_text",
+   "expect_name": "Charles Lindbergh",
+   "text": "Charles Lindbergh takes off for Paris from Roosevelt Field in Long Island, N.Y., aboard the Spirit of St. Louis on the first nonstop solo flight across the Atlantic Ocean, landing 33½ hours later.",
+   "event_phrase": "Charles Lindbergh was when he took off for Paris from Roosevelt Field in Long Island, N.Y., aboard the Spirit of St. Louis on the first nonstop solo flight across the Atlantic Ocean. He landed 33½ hours later.",
+   "reason": "Artifact: CSS in text"
+  },
+  {
+   "id": 470,
+   "action": "relink",
+   "expect_name": "Robin Williams",
+   "name": "Johnny Carson",
+   "birth": "1925-10-23",
+   "death_year": 2005,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Johnny_Carson",
+   "wikidata": "Q310819",
+   "event_phrase": "Johnny Carson was when, after 30 seasons, he hosted his penultimate episode of The Tonight Show, the last one featuring guests: Robin Williams and Bette Midler.",
+   "reason": "Event is about Johnny Carson, not Robin Williams."
+  },
+  {
+   "id": 492,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "John F. Kennedy was already dead; he appears only as the name of the ship."
+  },
+  {
+   "id": 497,
+   "action": "relink",
+   "expect_name": "Saddam Hussein",
+   "name": "Ayad Allawi",
+   "birth": "1944-05-31",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ayad_Allawi",
+   "wikidata": "Q313816",
+   "event_phrase": "Ayad Allawi was when the Iraqi Governing Council chose him, a longtime anti-Saddam Hussein exile, as prime minister of Iraq's interim government.",
+   "reason": "Saddam Hussein is only mentioned to describe Ayad Allawi; the event is not about him."
+  },
+  {
+   "id": 501,
+   "action": "relink",
+   "expect_name": "Benito Mussolini",
+   "name": "Michele Schirru",
+   "birth": "1899-10-19",
+   "death_year": 1931,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Michele_Schirru",
+   "wikidata": "Q582274",
+   "event_phrase": "Michele Schirru was when he, a citizen of the United States, was executed by a Royal Italian Army firing squad for intent to kill Benito Mussolini.",
+   "reason": "Event is about Michele Schirru, not Benito Mussolini."
+  },
+  {
+   "id": 512,
+   "action": "relink",
+   "expect_name": "Winston Churchill",
+   "name": "Leslie Howard",
+   "birth": "1893-04-03",
+   "death_year": 1943,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Leslie_Howard",
+   "wikidata": "Q156178",
+   "event_phrase": "British actor Leslie Howard was when he was killed as German Junkers Ju 88s shot down BOAC Flight 777 over the Bay of Biscay. The attack led to speculation that it was actually an attempt to kill British Prime Minister Winston Churchill.",
+   "reason": "Event is about Leslie Howard, not Winston Churchill."
+  },
+  {
+   "id": 520,
+   "action": "relink",
+   "expect_name": "Theodor Herzl",
+   "name": "Franz Rademacher",
+   "birth": "1906-02-20",
+   "death_year": 1973,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Franz_Rademacher",
+   "wikidata": "Q214348",
+   "event_phrase": "Franz Rademacher was when he proposed plans to make Madagascar the \"Jewish homeland\", an idea first considered by 19th century journalist Theodor Herzl.",
+   "reason": "Theodor Herzl was already dead; the event is Franz Rademacher's proposal."
+  },
+  {
+   "id": 523,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 534,
+   "action": "delete",
+   "expect_name": "Reinhard Heydrich",
+   "reason": "Heydrich was already dead; the massacre was a reprisal for his assassination."
+  },
+  {
+   "id": 569,
+   "action": "delete",
+   "expect_name": "Francisco Franco",
+   "reason": "Francisco Franco died in 1975, before this event."
+  },
+  {
+   "id": 578,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 587,
+   "action": "delete",
+   "expect_name": "Eva Perón",
+   "reason": "Eva Perón had died by 1978; this is a posthumous work about her, not something she did."
+  },
+  {
+   "id": 588,
+   "action": "relink",
+   "expect_name": "Ronald Reagan",
+   "name": "John Hinckley Jr.",
+   "birth": "1955-05-29",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Hinckley_Jr.",
+   "wikidata": "Q343960",
+   "event_phrase": "John Hinckley Jr. was when he was found not guilty by reason of insanity for the attempted assassination of U.S. President Ronald Reagan.",
+   "reason": "Event is about John Hinckley Jr., not Ronald Reagan."
+  },
+  {
+   "id": 597,
+   "action": "delete",
+   "expect_name": "Anne Frank",
+   "reason": "Anne Frank had died by 1947; the diary was published posthumously."
+  },
+  {
+   "id": 630,
+   "action": "relink",
+   "expect_name": "Muhammad Ali",
+   "name": "Muhammad Ali Jinnah",
+   "birth": "1876-12-25",
+   "death_year": 1948,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+   "wikidata": "Q160554",
+   "event_phrase": "Muhammad Ali Jinnah was when he, later Quaid-i-Azam and founder of Pakistan, joined Sindh-Madrasa-tul-Islam, Karachi.",
+   "reason": "Text is about Muhammad Ali Jinnah, not Muhammad Ali."
+  },
+  {
+   "id": 640,
+   "action": "delete",
+   "expect_name": "Abraham Lincoln",
+   "reason": "Abraham Lincoln was already dead on this date; the event is the hanging of his assassination conspirators."
+  },
+  {
+   "id": 666,
+   "action": "fix_text",
+   "expect_name": "Jacques Cartier",
+   "text": "Jacques Cartier, navigator and explorer, returns home to St. Malo after claiming Stadacona (Quebec), Hochelaga (Montreal) and the River of Canada (St. Lawrence River) region for France.",
+   "event_phrase": "Jacques Cartier was when the navigator and explorer returned home to St. Malo after claiming Stadacona (Quebec), Hochelaga (Montreal) and the River of Canada (St. Lawrence River) region for France.",
+   "reason": "Text misspells Montreal as \"Montereal\"."
+  },
+  {
+   "id": 669,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "John F. Kennedy Jr.",
+   "birth": "1960-11-25",
+   "death_year": 1999,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_F._Kennedy_Jr.",
+   "wikidata": "Q316064",
+   "event_phrase": "John F. Kennedy Jr. was when he, his wife Carolyn Bessette-Kennedy and her sister Lauren Bessette died when the aircraft he was piloting crashed into the Atlantic Ocean off the coast of Martha's Vineyard.",
+   "reason": "Text is about John F. Kennedy Jr., not John F. Kennedy, who was already dead."
+  },
+  {
+   "id": 675,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 689,
+   "action": "relink",
+   "expect_name": "Adolf Hitler",
+   "name": "Claus von Stauffenberg",
+   "birth": "1907-11-15",
+   "death_year": 1944,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Claus_von_Stauffenberg",
+   "wikidata": "Q21209",
+   "event_phrase": "Claus von Stauffenberg was when he and four fellow conspirators were executed during World War II for the July 20 plot to assassinate Adolf Hitler.",
+   "reason": "Event is about Claus von Stauffenberg, not Adolf Hitler."
+  },
+  {
+   "id": 706,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 717,
+   "action": "relink",
+   "expect_name": "Abraham Lincoln",
+   "name": "Vinnie Ream",
+   "birth": "1847-09-25",
+   "death_year": 1914,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Vinnie_Ream",
+   "wikidata": "Q530820",
+   "event_phrase": "Vinnie Ream was when, at 18, she became the first and youngest female artist to receive a commission from the United States government for a statue, of Abraham Lincoln.",
+   "reason": "Abraham Lincoln was already dead; the event is a posthumous statue commission to Vinnie Ream."
+  },
+  {
+   "id": 726,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the later name of the airport; John F. Kennedy is not the actor of this event."
+  },
+  {
+   "id": 729,
+   "action": "relink",
+   "expect_name": "Carl Wilhelm Scheele",
+   "name": "Joseph Priestley",
+   "birth": "1733-03-24",
+   "death_year": 1804,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+   "wikidata": "Q159636",
+   "event_phrase": "British scientist Joseph Priestley was when he discovered oxygen gas, corroborating the prior discovery of the element by German-Swedish chemist Carl Wilhelm Scheele.",
+   "reason": "Event is about Joseph Priestley, not Carl Wilhelm Scheele."
+  },
+  {
+   "id": 744,
+   "action": "delete",
+   "expect_name": "Deng Xiaoping",
+   "reason": "Event is about Deng Rong, not Deng Xiaoping. Deng Rong's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 760,
+   "action": "relink",
+   "expect_name": "George Washington",
+   "name": "P. T. Barnum",
+   "birth": "1810-07-05",
+   "death_year": 1891,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/P._T._Barnum",
+   "wikidata": "Q223766",
+   "event_phrase": "P. T. Barnum was when he began his career as a showman and circus entrepreneur by exhibiting Joice Heth, an octogenarian African slave whom he claimed had been George Washington's nursemaid.",
+   "reason": "George Washington was already dead in 1835; the event is about P. T. Barnum."
+  },
+  {
+   "id": 773,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 784,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 795,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 802,
+   "action": "delete",
+   "expect_name": "James Cook",
+   "reason": "James Cook was already dead on this date; the ship's return is not something he did at this age."
+  },
+  {
+   "id": 819,
+   "action": "delete",
+   "expect_name": "Pope Sixtus IV",
+   "reason": "Pope Sixtus IV was already dead when his successor was chosen; this is not something he did at this age."
+  },
+  {
+   "id": 824,
+   "action": "relink",
+   "expect_name": "Gamal Abdel Nasser",
+   "name": "Sayyid Qutb",
+   "birth": "1906-10-09",
+   "death_year": 1966,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sayyid_Qutb",
+   "wikidata": "Q211379",
+   "event_phrase": "Egyptian thinker Sayyid Qutb was when he was executed for plotting the assassination of President Gamal Abdel Nasser.",
+   "reason": "Event is about Sayyid Qutb, not Gamal Abdel Nasser."
+  },
+  {
+   "id": 825,
+   "action": "delete",
+   "expect_name": "Pope Pius II",
+   "reason": "Pope Pius II was already dead when his successor was chosen; this is not something he did at this age."
+  },
+  {
+   "id": 859,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the airport's name, and John F. Kennedy was already dead by 1970."
+  },
+  {
+   "id": 860,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the arts center's name, and John F. Kennedy was already dead by 1971."
+  },
+  {
+   "id": 871,
+   "action": "fix_text",
+   "expect_name": "Charles Lindbergh",
+   "text": "Charles Lindbergh gives his Des Moines speech accusing the British, Jews and FDR's administration of conspiring for war with Germany.",
+   "event_phrase": "Charles Lindbergh was when he gave his Des Moines speech accusing the British, Jews and FDR's administration of conspiring for war with Germany.",
+   "reason": "Text is a sentence fragment with no main verb."
+  },
+  {
+   "id": 886,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 898,
+   "action": "fix_text",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874). Text implies the Council of Europe was founded on the date of Churchill's Zurich speech; worth checking the date.",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965,
+   "text": "Winston Churchill gives a speech at the University of Zurich calling for a \"United States of Europe\", an idea that leads to the founding of the Council of Europe in 1949.",
+   "event_phrase": "Winston Churchill was when he gave a speech at the University of Zurich calling for a \"United States of Europe\". The idea led to the founding of the Council of Europe in 1949."
+  },
+  {
+   "id": 929,
+   "action": "delete",
+   "expect_name": "Enrico Fermi",
+   "reason": "Name appears only in the name of a power station; Enrico Fermi had already died by 1966."
+  },
+  {
+   "id": 944,
+   "action": "delete",
+   "expect_name": "Anwar Sadat",
+   "reason": "Anwar Sadat had already been assassinated; the event is Hosni Mubarak's election."
+  },
+  {
+   "id": 961,
+   "action": "delete",
+   "expect_name": "Huldrych Zwingli",
+   "reason": "Huldrych Zwingli died in 1531, so this 1534 event happened after his death."
+  },
+  {
+   "id": 962,
+   "action": "delete",
+   "expect_name": "Charles I of England",
+   "reason": "Charles I was executed in 1649, so this 1660 event happened after his death."
+  },
+  {
+   "id": 970,
+   "action": "delete",
+   "expect_name": "Erwin Rommel",
+   "reason": "Erwin Rommel was already dead; this is his funeral, not something he did."
+  },
+  {
+   "id": 978,
+   "action": "relink",
+   "expect_name": "Menachem Begin",
+   "name": "Moshe Dayan",
+   "birth": "1915-05-20",
+   "death_year": 1981,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Moshe_Dayan",
+   "wikidata": "Q188783",
+   "event_phrase": "Moshe Dayan was when he resigned from the Israeli government over strong disagreements with Prime Minister Menachem Begin about policy towards the Arabs.",
+   "reason": "Event is about Moshe Dayan, not Menachem Begin."
+  },
+  {
+   "id": 983,
+   "action": "delete",
+   "expect_name": "Charles I of England",
+   "reason": "Event is about Felim O'Neill of Kinard, not Charles I of England. Felim O'Neill of Kinard's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 998,
+   "action": "fix_text",
+   "expect_name": "Sigismund III Vasa",
+   "text": "The captured former Tsar Vasili Shuisky pays homage to the King of Poland, Sigismund III Vasa, at the Royal Castle in Warsaw.",
+   "event_phrase": "King of Poland Sigismund III Vasa was when the captured former Tsar Vasili Shuisky paid homage to him at the Royal Castle in Warsaw.",
+   "reason": "Text is a sentence fragment with no verb and gives little detail of the event."
+  },
+  {
+   "id": 1002,
+   "action": "delete",
+   "expect_name": "Louis IX of France",
+   "reason": "Louis IX was already dead; the agreement was made by his brother Charles I of Anjou."
+  },
+  {
+   "id": 1004,
+   "action": "delete",
+   "expect_name": "Joseph Stalin",
+   "reason": "Joseph Stalin was already dead; the event concerns his body."
+  },
+  {
+   "id": 1009,
+   "action": "delete",
+   "expect_name": "Joseph Stalin",
+   "reason": "Joseph Stalin was already dead; the event concerns his body."
+  },
+  {
+   "id": 1030,
+   "action": "relink",
+   "expect_name": "Adolf Hitler",
+   "name": "Erwin Rommel",
+   "birth": "1891-11-15",
+   "death_year": 1944,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Erwin_Rommel",
+   "wikidata": "Q14060",
+   "event_phrase": "General Field Marshal Erwin Rommel was when he disobeyed a direct order by Adolf Hitler and began retreating his forces after a costly defeat in the Second Battle of El Alamein during World War II. The retreat would last five months.",
+   "reason": "Event is about Erwin Rommel, not Adolf Hitler."
+  },
+  {
+   "id": 1033,
+   "action": "relink",
+   "expect_name": "James II of England",
+   "name": "William III of England",
+   "birth": "1650-11-14",
+   "death_year": 1702,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_III_of_England",
+   "wikidata": "Q129987",
+   "event_phrase": "William III of England was when he, then Prince of Orange, landed with a Dutch fleet at Brixham to challenge the rule of King James II of England (James VII of Scotland).",
+   "reason": "Event is about William III of England, not James II of England."
+  },
+  {
+   "id": 1052,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "Robert McNamara",
+   "birth": "1916-06-09",
+   "death_year": 2009,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_McNamara",
+   "wikidata": "Q191999",
+   "event_phrase": "Robert McNamara was when he was named president of the Ford Motor Company, the first non-Ford family member in that post. He resigned a month later to join the newly elected John F. Kennedy administration.",
+   "reason": "Event is about Robert McNamara, not John F. Kennedy."
+  },
+  {
+   "id": 1062,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the airport name; John F. Kennedy was long dead by 2001."
+  },
+  {
+   "id": 1065,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 1089,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 1091,
+   "action": "relink",
+   "expect_name": "Francisco Franco",
+   "name": "Juan Carlos I",
+   "birth": "1938-01-05",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+   "wikidata": "Q19943",
+   "event_phrase": "Juan Carlos I was when he was declared King of Spain following the death of Francisco Franco.",
+   "reason": "Francisco Franco was already dead; the event is Juan Carlos being declared king after his death."
+  },
+  {
+   "id": 1099,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "Lee Harvey Oswald",
+   "birth": "1939-10-18",
+   "death_year": 1963,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_Harvey_Oswald",
+   "wikidata": "Q48745",
+   "event_phrase": "Lee Harvey Oswald was when Jack Ruby killed President John F. Kennedy's assassin on live television. Robert H. Jackson's photograph of the shooting would win the 1964 Pulitzer Prize in Photography.",
+   "reason": "John F. Kennedy was already dead; the event is his assassin's killing."
+  },
+  {
+   "id": 1102,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Kennedy was already dead; this is his state funeral, not something he did at that age."
+  },
+  {
+   "id": 1116,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 1125,
+   "action": "fix_text",
+   "expect_name": "Joseph Stalin",
+   "text": "Sergei Kirov is assassinated, paving the way for the Great Purge under General Secretary of the Communist Party of the Soviet Union Joseph Stalin.",
+   "event_phrase": "Joseph Stalin was when Sergei Kirov was assassinated, paving the way for the Great Purge under him as General Secretary of the Communist Party of the Soviet Union.",
+   "reason": "Sentence is garbled, running Kirov's assassination together with the Great Purge and the Vinnytsia massacre."
+  },
+  {
+   "id": 1129,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the airport's name, and John F. Kennedy was already dead in 1974."
+  },
+  {
+   "id": 1132,
+   "action": "relink",
+   "expect_name": "Napoleon Bonaparte",
+   "name": "Napoleon III",
+   "birth": "1808-04-20",
+   "death_year": 1873,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Napoleon_III",
+   "wikidata": "Q7721",
+   "event_phrase": "Napoleon III was when he, then French President Louis-Napoléon Bonaparte, overthrew the Second Republic.",
+   "reason": "Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte."
+  },
+  {
+   "id": 1133,
+   "action": "relink",
+   "expect_name": "Napoleon Bonaparte",
+   "name": "Napoleon III",
+   "birth": "1808-04-20",
+   "death_year": 1873,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Napoleon_III",
+   "wikidata": "Q7721",
+   "event_phrase": "Napoleon III was when he, until then Louis-Napoléon Bonaparte, became Emperor of the French.",
+   "reason": "Text is about Louis-Napoléon Bonaparte, not Napoleon Bonaparte."
+  },
+  {
+   "id": 1138,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "Mike Mansfield",
+   "birth": "1903-03-16",
+   "death_year": 2001,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Mansfield",
+   "wikidata": "Q1889152",
+   "event_phrase": "Senator Mike Mansfield was when, as U.S. Senate Majority Leader, he became the first American official to comment adversely on the Vietnam War's progress, after a trip to Vietnam at the request of U.S. President John F. Kennedy.",
+   "reason": "Event is about Mike Mansfield, not John F. Kennedy."
+  },
+  {
+   "id": 1140,
+   "action": "relink",
+   "expect_name": "Napoleon Bonaparte",
+   "name": "Jean Victor Marie Moreau",
+   "birth": "1763-02-14",
+   "death_year": 1813,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jean_Victor_Marie_Moreau",
+   "wikidata": "Q333806",
+   "event_phrase": "French General Jean Victor Marie Moreau was when he decisively defeated Archduke John of Austria near Munich at the Battle of Hohenlinden in the War of the Second Coalition. Together with First Consul Napoleon Bonaparte's earlier victory at Marengo, it would force the Austrians to sign an armistice and end the war.",
+   "reason": "Event is about Jean Victor Marie Moreau, not Napoleon Bonaparte."
+  },
+  {
+   "id": 1145,
+   "action": "delete",
+   "expect_name": "John F. Kennedy",
+   "reason": "Name appears only in the ship's name, and John F. Kennedy was already dead in 1983."
+  },
+  {
+   "id": 1158,
+   "action": "delete",
+   "expect_name": "Alfred Nobel",
+   "reason": "Alfred Nobel was already dead; the ceremony marked the fifth anniversary of his death."
+  },
+  {
+   "id": 1159,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 1178,
+   "action": "relink",
+   "expect_name": "William I, Duke of Bavaria",
+   "name": "William I, Duke of Bavaria",
+   "birth": "1330-05-12",
+   "death_year": 1389,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_I_of_Bavaria",
+   "wikidata": "Q77244",
+   "event_phrase": "William I, Duke of Bavaria, was when he and his mother Margaret II, Countess of Hainaut and Holy Roman Empress, signed a peace treaty ending the Hook and Cod wars.",
+   "reason": "Age had been computed from a different William I; the event is William I, Duke of Bavaria's."
+  },
+  {
+   "id": 1182,
+   "action": "delete",
+   "expect_name": "Franz Schubert",
+   "reason": "Franz Schubert died in 1828, so this 1865 premiere is posthumous."
+  },
+  {
+   "id": 1192,
+   "action": "relink",
+   "expect_name": "Napoleon Bonaparte",
+   "name": "Napoleon III",
+   "birth": "1808-04-20",
+   "death_year": 1873,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Napoleon_III",
+   "wikidata": "Q7721",
+   "event_phrase": "Napoleon III was when he, then Louis Napoleon Bonaparte, was inaugurated in the chamber of the National Assembly as the first and only president of the French Second Republic, having won the popular vote in a landslide.",
+   "reason": "Text is about Louis Napoleon Bonaparte, not Napoleon Bonaparte, who had died in 1821."
+  },
+  {
+   "id": 1220,
+   "action": "delete",
+   "expect_name": "George Washington",
+   "reason": "George Washington was already dead; this is a posthumous eulogy."
+  },
+  {
+   "id": 1222,
+   "action": "fix_age",
+   "expect_name": "Winston Churchill",
+   "birth": "1874-11-30",
+   "reason": "Age had been computed from the American novelist Winston Churchill (b. 1871), not the Prime Minister (b. 1874).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+   "death_year": 1965
+  },
+  {
+   "id": 1234,
+   "action": "relink",
+   "expect_name": "Louis XII",
+   "name": "Francis I of France",
+   "birth": "1494-09-12",
+   "death_year": 1547,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Francis_I_of_France",
+   "wikidata": "Q129857",
+   "event_phrase": "Francis I of France was when he, the twenty-year-old Duke of Brittany, succeeded to the French throne following the death of his father-in-law, Louis XII.",
+   "reason": "Event is the succession following Louis XII's death, not something he did at this age."
+  },
+  {
+   "id": 1238,
+   "action": "relink",
+   "expect_name": "Mary Wollstonecraft",
+   "name": "Mary Shelley",
+   "birth": "1797-08-30",
+   "death_year": 1851,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mary_Shelley",
+   "wikidata": "Q47152",
+   "event_phrase": "Mary Shelley was when she anonymously published the pioneering work of science fiction Frankenstein; or, The Modern Prometheus in London.",
+   "reason": "Text is about Mary Wollstonecraft Shelley, not Mary Wollstonecraft."
+  },
+  {
+   "id": 1248,
+   "action": "delete",
+   "expect_name": "Félix Houphouët-Boigny",
+   "reason": "Name appears only in the stadium's name; he was already dead on this date."
+  },
+  {
+   "id": 1269,
+   "action": "delete",
+   "expect_name": "François Duvalier",
+   "reason": "François Duvalier was already dead by 1991; the coup attempt was Roger Lafontant's. Roger Lafontant's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 1271,
+   "action": "fix_age",
+   "expect_name": "Kevin McCarthy",
+   "birth": "1965-01-26",
+   "reason": "Age had been computed from the actor Kevin McCarthy (b. 1914, d. 2010), not the politician (b. 1965).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kevin_McCarthy",
+   "death_year": null
+  },
+  {
+   "id": 1282,
+   "action": "relink",
+   "expect_name": "William Pitt",
+   "name": "William Pitt the Younger",
+   "birth": "1759-05-28",
+   "death_year": 1806,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_Pitt_the_Younger",
+   "wikidata": "Q128902",
+   "event_phrase": "British Prime Minister William Pitt the Younger was when he introduced an income tax of two shillings to the pound to raise funds for Great Britain's war effort in the Napoleonic Wars.",
+   "reason": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+   "id": 1294,
+   "action": "delete",
+   "expect_name": "Ted Stevens",
+   "reason": "Ted Stevens appears only in the name of an airport."
+  },
+  {
+   "id": 1314,
+   "action": "delete",
+   "expect_name": "Astor Piazzolla",
+   "reason": "Name appears only in the name of an airport; the event is a plane crash unrelated to Astor Piazzolla."
+  },
+  {
+   "id": 1325,
+   "action": "relink",
+   "expect_name": "Edward IV",
+   "name": "Henry VII of England",
+   "birth": "1457-01-28",
+   "death_year": 1509,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+   "wikidata": "Q675493",
+   "event_phrase": "King Henry VII of England was when he married Elizabeth of York, daughter of Edward IV, uniting the House of Lancaster and the House of York.",
+   "reason": "Edward IV was already dead in 1486; this is his daughter's marriage, not something he did."
+  },
+  {
+   "id": 1329,
+   "action": "delete",
+   "expect_name": "Jim Thorpe",
+   "reason": "Jim Thorpe was already dead; the medals were restored posthumously to his family."
+  },
+  {
+   "id": 1330,
+   "action": "delete",
+   "expect_name": "Martin Luther King Jr.",
+   "reason": "Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date."
+  },
+  {
+   "id": 1336,
+   "action": "delete",
+   "expect_name": "Martin Luther King Jr.",
+   "reason": "Name appears only in a holiday name, and Martin Luther King Jr. was already dead on this date."
+  },
+  {
+   "id": 1359,
+   "action": "delete",
+   "expect_name": "Felix Mendelssohn",
+   "reason": "Felix Mendelssohn was already dead on this date; the event is a posthumous use of his music."
+  },
+  {
+   "id": 1371,
+   "action": "relink",
+   "expect_name": "Ahmed II",
+   "name": "Mustafa II",
+   "birth": "1664-06-05",
+   "death_year": 1703,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mustafa_II",
+   "wikidata": "Q199659",
+   "event_phrase": "Mustafa II was when he became the Ottoman sultan and Caliph of Islam in Istanbul on the death of Ahmed II. He ruled until his abdication in 1703.",
+   "reason": "The event is Mustafa II's accession; Ahmed II only appears through his death."
+  },
+  {
+   "id": 1384,
+   "action": "relink",
+   "expect_name": "Rudolf, Crown Prince of Austria",
+   "name": "Rudolf, Crown Prince of Austria",
+   "birth": "1858-08-21",
+   "death_year": 1889,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf,_Crown_Prince_of_Austria",
+   "wikidata": "Q152923",
+   "event_phrase": "Rudolf, Crown Prince of Austria, was when he, heir to the Austro-Hungarian crown, was found dead with his mistress, Baroness Mary Vetsera, at Mayerling.",
+   "reason": "Event is about Crown Prince Rudolf (b. 1858); age had been computed from an archduke born 1788."
+  },
+  {
+   "id": 1398,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Aung San Suu Kyi was when a coup d'état in Myanmar removed her from power and restored military rule.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 1400,
+   "action": "fix_text",
+   "expect_name": "Empress Matilda",
+   "text": "Stephen, King of England, is defeated and captured by the allies of Empress Matilda at the Battle of Lincoln.",
+   "event_phrase": "Empress Matilda was when her allies defeated and captured Stephen, King of England, at the Battle of Lincoln.",
+   "reason": "Text is a sentence fragment with no main verb."
+  },
+  {
+   "id": 1403,
+   "action": "relink",
+   "expect_name": "Milton Obote",
+   "name": "Idi Amin",
+   "birth": "1928-05-30",
+   "death_year": 2003,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Idi_Amin",
+   "wikidata": "Q48231",
+   "event_phrase": "Idi Amin was when he replaced President Milton Obote as leader of Uganda.",
+   "reason": "Event is about Idi Amin, not Milton Obote."
+  },
+  {
+   "id": 1413,
+   "action": "relink",
+   "expect_name": "Andrew Carnegie",
+   "name": "J. P. Morgan",
+   "birth": "1837-04-17",
+   "death_year": 1913,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/J._P._Morgan",
+   "wikidata": "Q54168",
+   "event_phrase": "J. P. Morgan was when he incorporated U.S. Steel in the state of New Jersey. The company would not start doing business until February 25, and the assets of Andrew Carnegie's Carnegie Steel Company, Elbert H. Gary's Federal Steel Company and William Henry Moore's National Steel Company were not acquired until April 1.",
+   "reason": "Event is about J. P. Morgan, not Andrew Carnegie."
+  },
+  {
+   "id": 1414,
+   "action": "delete",
+   "expect_name": "Henry Moore",
+   "reason": "Text is about William Henry Moore, not Henry Moore."
+  },
+  {
+   "id": 1420,
+   "action": "relink",
+   "expect_name": "Medgar Evers",
+   "name": "Byron De La Beckwith",
+   "birth": "1920-11-09",
+   "death_year": 2001,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Byron_De_La_Beckwith",
+   "wikidata": "Q1018601",
+   "event_phrase": "Byron De La Beckwith was when he was convicted of the 1963 murder of civil rights leader Medgar Evers.",
+   "reason": "Medgar Evers died in 1963, so this 1994 conviction is not something he did at that age."
+  },
+  {
+   "id": 1435,
+   "action": "fix_age",
+   "expect_name": "Ron Brown",
+   "birth": "1941-08-01",
+   "reason": "Age had been computed from a sprinter (b. 1961), not Ron Brown the Commerce Secretary (b. 1941)."
+  },
+  {
+   "id": 1440,
+   "action": "delete",
+   "expect_name": "John Reed",
+   "reason": "John Reed appears only in the name of the John Reed Club, not as an actor in the event."
+  },
+  {
+   "id": 1451,
+   "action": "relink",
+   "expect_name": "Yuri Andropov",
+   "name": "Konstantin Chernenko",
+   "birth": "1911-09-24",
+   "death_year": 1985,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Konstantin_Chernenko",
+   "wikidata": "Q127442",
+   "event_phrase": "Konstantin Chernenko was when he succeeded the late Yuri Andropov as general secretary of the Communist Party of the Soviet Union.",
+   "reason": "Yuri Andropov was already dead; the event is his succession by Konstantin Chernenko."
+  },
+  {
+   "id": 1459,
+   "action": "relink",
+   "expect_name": "Saud of Saudi Arabia",
+   "name": "Ibn Saud",
+   "birth": "1876-01-15",
+   "death_year": 1953,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ibn_Saud",
+   "wikidata": "Q151509",
+   "event_phrase": "King Ibn Saud was when he met President Franklin D. Roosevelt aboard the USS Quincy, officially beginning diplomatic relations between the U.S. and Saudi Arabia.",
+   "reason": "Text is about King Ibn Saud, not Saud of Saudi Arabia."
+  },
+  {
+   "id": 1474,
+   "action": "relink",
+   "expect_name": "Edward IV",
+   "name": "George, Duke of Clarence",
+   "birth": "1449-10-21",
+   "death_year": 1478,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/George_Plantagenet,_Duke_of_Clarence",
+   "wikidata": "Q356173",
+   "event_phrase": "George, Duke of Clarence, was when he was executed in private at the Tower of London, convicted of treason against his older brother Edward IV of England.",
+   "reason": "Event is about George, Duke of Clarence, not Edward IV."
+  },
+  {
+   "id": 1489,
+   "action": "fix_age",
+   "expect_name": "John Glenn",
+   "birth": "1921-07-18",
+   "reason": "Age had been computed from a baseball player John Glenn (b. 1928), not the astronaut (b. 1921).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Glenn",
+   "death_year": 2016
+  },
+  {
+   "id": 1497,
+   "action": "delete",
+   "expect_name": "Eugene O'Neill",
+   "reason": "Eugene O'Neill appears only in the theatre's name, and he was already dead by 1983."
+  },
+  {
+   "id": 1518,
+   "action": "delete",
+   "expect_name": "Rafael Trujillo",
+   "reason": "Duplicate of #1517, the same event already stored for Juan Bosch."
+  },
+  {
+   "id": 1544,
+   "action": "relink",
+   "expect_name": "Elizabeth II",
+   "name": "Margaret Wilson",
+   "birth": "1947-05-20",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Margaret_Wilson",
+   "wikidata": "Q2920241",
+   "event_phrase": "Margaret Wilson was when she was elected Speaker of the New Zealand House of Representatives. Until August 23, 2006, all the highest political offices, including Head of State Elizabeth II, were held by women, making New Zealand the first country where this occurred.",
+   "reason": "Event is about Margaret Wilson (New Zealand politician), not Elizabeth II."
+  },
+  {
+   "id": 1580,
+   "action": "relink",
+   "expect_name": "Martin Luther King Jr.",
+   "name": "James Earl Ray",
+   "birth": "1928-03-10",
+   "death_year": 1998,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Earl_Ray",
+   "wikidata": "Q310062",
+   "event_phrase": "James Earl Ray was when he pleaded guilty in Memphis, Tennessee, to assassinating Martin Luther King Jr. He later unsuccessfully attempted to recant.",
+   "reason": "Martin Luther King Jr. was already dead; the event is James Earl Ray's guilty plea."
+  },
+  {
+   "id": 1584,
+   "action": "relink",
+   "expect_name": "Frederick Stanley",
+   "name": "Frederick Stanley Maude",
+   "birth": "1864-06-24",
+   "death_year": 1917,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Stanley_Maude",
+   "wikidata": "Q1320918",
+   "event_phrase": "General Frederick Stanley Maude was when Baghdad fell to the Anglo-Indian forces he commanded in the Mesopotamian campaign of World War I.",
+   "reason": "Text is about General Frederick Stanley Maude, not Frederick Stanley."
+  },
+  {
+   "id": 1599,
+   "action": "delete",
+   "expect_name": "Lee Harvey Oswald",
+   "reason": "Lee Harvey Oswald was already dead; the event is Jack Ruby's conviction."
+  },
+  {
+   "id": 1609,
+   "action": "fix_age",
+   "expect_name": "Robin Cook",
+   "birth": "1946-02-28",
+   "reason": "Age had been computed from the American author Robin Cook (b. 1940), not the British politician (b. 1946).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Cook",
+   "death_year": 2005
+  },
+  {
+   "id": 1624,
+   "action": "relink",
+   "expect_name": "Nursultan Nazarbayev",
+   "name": "Kassym-Jomart Tokayev",
+   "birth": "1953-05-17",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev",
+   "wikidata": "Q200881",
+   "event_phrase": "Kassym-Jomart Tokayev was when he was sworn in as acting president of Kazakhstan following the resignation of long-time president Nursultan Nazarbayev.",
+   "reason": "Event is about Kassym-Jomart Tokayev, not Nursultan Nazarbayev."
+  },
+  {
+   "id": 1657,
+   "action": "delete",
+   "expect_name": "Al-Hakim bi-Amr Allah",
+   "reason": "Al-Hakim bi-Amr Allah was already dead; this is the announcement of his death."
+  },
+  {
+   "id": 1666,
+   "action": "fix_text",
+   "expect_name": "John J. Pershing",
+   "text": "World War I: General John J. Pershing cancels the 42nd 'Rainbow' Division's orders to train further at Rolampont and diverts it to occupy the Baccarat sector. The Rainbow Division becomes the first American division to take over an entire sector on its own.",
+   "event_phrase": "General John J. Pershing was when he cancelled the 42nd 'Rainbow' Division's orders to train further at Rolampont during World War I and diverted it to occupy the Baccarat sector. The Rainbow Division became the first American division to take over an entire sector on its own.",
+   "reason": "Text is garbled (\"diverted it to the occupy\") and mixes tenses."
+  },
+  {
+   "id": 1668,
+   "action": "delete",
+   "expect_name": "Jesse Owens",
+   "reason": "Jesse Owens was already dead; the medal was awarded posthumously."
+  },
+  {
+   "id": 1687,
+   "action": "delete",
+   "expect_name": "Jim Corbett",
+   "reason": "Jim Corbett appears only in the name of the national park, not as a participant."
+  },
+  {
+   "id": 1697,
+   "action": "fix_age",
+   "expect_name": "Ron Brown",
+   "birth": "1941-08-01",
+   "reason": "Age had been computed from a sprinter (b. 1961), not Ron Brown the Commerce Secretary (b. 1941)."
+  },
+  {
+   "id": 1728,
+   "action": "relink",
+   "expect_name": "Babe Ruth",
+   "name": "Hank Aaron",
+   "birth": "1934-02-05",
+   "death_year": 2021,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hank_Aaron",
+   "wikidata": "Q215777",
+   "event_phrase": "Hank Aaron was when he passed Babe Ruth as the all-time leader in career home runs by hitting his 715th home run off Al Downing at Atlanta-Fulton County Stadium.",
+   "reason": "Babe Ruth was already dead in 1974; the event is Hank Aaron breaking his record."
+  },
+  {
+   "id": 1767,
+   "action": "delete",
+   "expect_name": "Hu Yaobang",
+   "reason": "Hu Yaobang was already dead on this date; the event is the protests that followed his death."
+  },
+  {
+   "id": 1776,
+   "action": "relink",
+   "expect_name": "Robert F. Kennedy",
+   "name": "Sirhan Sirhan",
+   "birth": "1944-03-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sirhan_Sirhan",
+   "wikidata": "Q297112",
+   "event_phrase": "Sirhan Sirhan was when he was convicted of assassinating Robert F. Kennedy.",
+   "reason": "Robert F. Kennedy was already dead; the event is Sirhan Sirhan's conviction."
+  },
+  {
+   "id": 1779,
+   "action": "delete",
+   "expect_name": "Prince Philip",
+   "reason": "Prince Philip was already dead; this is his funeral."
+  },
+  {
+   "id": 1796,
+   "action": "relink",
+   "expect_name": "George Floyd",
+   "name": "Derek Chauvin",
+   "birth": "1976-03-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Derek_Chauvin",
+   "wikidata": "Q95693632",
+   "event_phrase": "Derek Chauvin was when the Fourth Judicial District Court of Minnesota found him guilty of all charges in the murder of George Floyd, in State of Minnesota v. Derek Michael Chauvin.",
+   "reason": "George Floyd was already dead; the event is Derek Chauvin's conviction."
+  },
+  {
+   "id": 1799,
+   "action": "relink",
+   "expect_name": "Luis García",
+   "name": "Luis García Meza",
+   "birth": "1929-08-08",
+   "death_year": 2018,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Luis_Garc%C3%ADa_Meza",
+   "wikidata": "Q467929",
+   "event_phrase": "Former dictator Luis García Meza was when the Supreme Court in La Paz, Bolivia, sentenced him to 30 years in jail without parole for murder, theft, fraud and violating the constitution.",
+   "reason": "Text is about Luis García Meza, not Luis García."
+  },
+  {
+   "id": 1812,
+   "action": "relink",
+   "expect_name": "Juan Bosch",
+   "name": "Francisco Caamaño",
+   "birth": "1932-06-11",
+   "death_year": 1973,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Francisco_Caama%C3%B1o",
+   "wikidata": "Q785325",
+   "event_phrase": "Colonel Francisco Caamaño was when he overthrew the triumvirate that had held power in the Dominican Republic since the coup d'état against Juan Bosch, setting off a civil war.",
+   "reason": "Event is about Francisco Caamaño, not Juan Bosch."
+  },
+  {
+   "id": 1843,
+   "action": "delete",
+   "expect_name": "Faustina Kowalska",
+   "reason": "Faustina Kowalska was already dead; the canonization is a posthumous honour."
+  },
+  {
+   "id": 1852,
+   "action": "delete",
+   "expect_name": "George Mallory",
+   "reason": "George Mallory had been dead for 75 years; this is the discovery of his body."
+  },
+  {
+   "id": 1854,
+   "action": "delete",
+   "expect_name": "Pope Gregory XV",
+   "reason": "Pope Gregory XV had died in 1623, before this 1625 arrival; the event is not something he did at this age."
+  },
+  {
+   "id": 1871,
+   "action": "delete",
+   "expect_name": "Mangal Pandey",
+   "reason": "Mangal Pandey had already been executed before this disbandment; the event is not something he did at this age."
+  },
+  {
+   "id": 1883,
+   "action": "delete",
+   "expect_name": "William Colby",
+   "reason": "William Colby was already dead when his body was found, so this is not something he did at this age."
+  },
+  {
+   "id": 1884,
+   "action": "relink",
+   "expect_name": "Roger Clemens",
+   "name": "Kerry Wood",
+   "birth": "1977-06-16",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kerry_Wood",
+   "wikidata": "Q968334",
+   "event_phrase": "Kerry Wood was when he struck out 20 Houston Astros to tie the major league record held by Roger Clemens. In his fifth career start, he threw a one-hitter and did not walk a batter.",
+   "reason": "Event is about Kerry Wood, not Roger Clemens."
+  },
+  {
+   "id": 1918,
+   "action": "relink",
+   "expect_name": "Charles VII",
+   "name": "Maria Theresa",
+   "birth": "1717-05-13",
+   "death_year": 1780,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Maria_Theresa",
+   "wikidata": "Q131706",
+   "event_phrase": "Maria Theresa was when she was crowned Queen of Bohemia after defeating her rival, Charles VII, Holy Roman Emperor.",
+   "reason": "Event is about Maria Theresa, not Charles VII."
+  },
+  {
+   "id": 1954,
+   "action": "relink",
+   "expect_name": "Charles III",
+   "name": "Charles III",
+   "birth": "1948-11-14",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_III",
+   "wikidata": "Q43274",
+   "event_phrase": "Charles III was when he, then Prince Charles, called a proposed addition to the National Gallery, London, a \"monstrous carbuncle on the face of a much-loved and elegant friend\". His remark sparked controversies over the proper role of the Royal Family and the course of modern architecture.",
+   "reason": "Event is about the future Charles III; the age had been computed from Prince Charles, Count of Flanders (b. 1903)."
+  },
+  {
+   "id": 1975,
+   "action": "relink",
+   "expect_name": "Harvey Milk",
+   "name": "Dan White",
+   "birth": "1946-09-02",
+   "death_year": 1985,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_White",
+   "wikidata": "Q1263456",
+   "event_phrase": "Dan White was when his manslaughter conviction for the assassinations of George Moscone and Harvey Milk set off the White Night riots in San Francisco.",
+   "reason": "Harvey Milk was already dead; the event is about his killer's conviction."
+  },
+  {
+   "id": 1981,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Aung San Suu Kyi was when the Burmese military regime jailed 71 of her supporters in a bid to block a pro-democracy meeting.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 2008,
+   "action": "delete",
+   "expect_name": "George Floyd",
+   "reason": "George Floyd was already dead on this date; the protests followed his murder."
+  },
+  {
+   "id": 2011,
+   "action": "relink",
+   "expect_name": "William Pitt",
+   "name": "William Pitt the Younger",
+   "birth": "1759-05-28",
+   "death_year": 1806,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_Pitt_the_Younger",
+   "wikidata": "Q128902",
+   "event_phrase": "William Pitt the Younger was when, as Prime Minister of Great Britain, he fought a bloodless duel with his political opponent George Tierney on Putney Heath outside London.",
+   "reason": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+   "id": 2021,
+   "action": "fix_age",
+   "expect_name": "Fernando Alonso",
+   "birth": "1981-07-29",
+   "reason": "Age had been computed from a Cuban ballet dancer (b. 1914), not the racing driver (b. 1981).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+   "death_year": null
+  },
+  {
+   "id": 2035,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Aung San Suu Kyi was when she fled the Depayin massacre in Burma, in which a government-sponsored mob killed at least 70 people associated with the National League for Democracy. She was arrested soon afterwards.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 2060,
+   "action": "delete",
+   "expect_name": "Eddie Mabo",
+   "reason": "Eddie Mabo died in January 1992, before this June 1992 ruling."
+  },
+  {
+   "id": 2063,
+   "action": "relink",
+   "expect_name": "Prince Charles Alexander of Lorraine",
+   "name": "Prince Charles Alexander of Lorraine",
+   "birth": "1712-12-12",
+   "death_year": 1780,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Prince_Charles_Alexander_of_Lorraine",
+   "wikidata": "Q158232",
+   "event_phrase": "Prince Charles Alexander of Lorraine was when Frederick the Great's Prussian army decisively defeated his Austrian army at the Battle of Hohenfriedberg during the War of the Austrian Succession.",
+   "reason": "Event is about Prince Charles Alexander of Lorraine (b. 1712); age had been computed from a margrave born 1736."
+  },
+  {
+   "id": 2067,
+   "action": "delete",
+   "expect_name": "Julia Ward Howe",
+   "reason": "Julia Ward Howe died in 1910, so this 1917 prize was posthumous."
+  },
+  {
+   "id": 2078,
+   "action": "relink",
+   "expect_name": "Milton Berle",
+   "name": "Elvis Presley",
+   "birth": "1935-01-08",
+   "death_year": 1977,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+   "wikidata": "Q303",
+   "event_phrase": "Elvis Presley was when he introduced his new single, \"Hound Dog\", on The Milton Berle Show, scandalizing the audience with his suggestive hip movements.",
+   "reason": "Event is about Elvis Presley, not Milton Berle."
+  },
+  {
+   "id": 2082,
+   "action": "relink",
+   "expect_name": "Leo VI the Wise",
+   "name": "Constantine VII",
+   "birth": "0905-05-18",
+   "death_year": 959,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Constantine_VII",
+   "wikidata": "Q41608",
+   "event_phrase": "Constantine VII was when he, the eight-year-old illegitimate son of Leo VI the Wise, became nominal ruler of the Byzantine Empire. He ruled under the regency of a seven-man council headed by Patriarch Nicholas Mystikos, appointed by his uncle Alexander on his deathbed.",
+   "reason": "Leo VI the Wise was already dead; the event is his son Constantine VII's accession."
+  },
+  {
+   "id": 2099,
+   "action": "relink",
+   "expect_name": "Martin Luther King Jr.",
+   "name": "James Earl Ray",
+   "birth": "1928-03-10",
+   "death_year": 1998,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Earl_Ray",
+   "wikidata": "Q310062",
+   "event_phrase": "James Earl Ray was when he was arrested at London Heathrow Airport for assassinating Martin Luther King Jr.",
+   "reason": "Martin Luther King Jr. was already dead; the event is his assassin's arrest."
+  },
+  {
+   "id": 2106,
+   "action": "delete",
+   "expect_name": "Robert F. Kennedy",
+   "reason": "Robert F. Kennedy was already dead; this is a day of mourning after his assassination."
+  },
+  {
+   "id": 2127,
+   "action": "delete",
+   "expect_name": "Dominic Savio",
+   "reason": "Dominic Savio was long dead by this date; the canonisation is posthumous."
+  },
+  {
+   "id": 2141,
+   "action": "relink",
+   "expect_name": "Martin Luther King Jr.",
+   "name": "James Earl Ray",
+   "birth": "1928-03-10",
+   "death_year": 1998,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Earl_Ray",
+   "wikidata": "Q310062",
+   "event_phrase": "James Earl Ray was when he, the convicted assassin of Martin Luther King Jr., was recaptured three days after escaping from prison.",
+   "reason": "Martin Luther King Jr. was already dead; the event is about his assassin's recapture."
+  },
+  {
+   "id": 2149,
+   "action": "relink",
+   "expect_name": "Robert E. Lee",
+   "name": "Edwin M. Stanton",
+   "birth": "1814-12-19",
+   "death_year": 1869,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Edwin_Stanton",
+   "wikidata": "Q448803",
+   "event_phrase": "Edwin M. Stanton was when, as U.S. Secretary of War, he officially set aside 200 acres (0.81 km²) of the Arlington estate, formerly owned by the family of Confederate General Robert E. Lee, as a military cemetery, establishing Arlington National Cemetery.",
+   "reason": "Event is about Edwin M. Stanton, not Robert E. Lee."
+  },
+  {
+   "id": 2161,
+   "action": "delete",
+   "expect_name": "Padre Pio",
+   "reason": "Padre Pio was already dead; the canonization is a posthumous honour."
+  },
+  {
+   "id": 2172,
+   "action": "delete",
+   "expect_name": "Martin Luther King Jr.",
+   "reason": "Martin Luther King Jr. was already dead and appears only in the name of a holiday."
+  },
+  {
+   "id": 2188,
+   "action": "delete",
+   "expect_name": "Gustavo Díaz Ordaz",
+   "reason": "Gustavo Díaz Ordaz appears only in the name of the airport."
+  },
+  {
+   "id": 2195,
+   "action": "relink",
+   "expect_name": "James Chaney",
+   "name": "Edgar Ray Killen",
+   "birth": "1925-01-17",
+   "death_year": 2018,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Edgar_Ray_Killen",
+   "wikidata": "Q1284122",
+   "event_phrase": "Edgar Ray Killen was when he was convicted of manslaughter in the murders of James Chaney, Andrew Goodman and Mickey Schwerner, 41 years afterwards. He had previously been tried unsuccessfully, and the case had been reopened in 2004.",
+   "reason": "James Chaney was already dead; this is the 2005 conviction of his killer."
+  },
+  {
+   "id": 2203,
+   "action": "relink",
+   "expect_name": "Babe Ruth",
+   "name": "Ernie Shore",
+   "birth": "1891-03-24",
+   "death_year": 1980,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ernie_Shore",
+   "wikidata": "Q5394729",
+   "event_phrase": "Pitcher Ernie Shore was when he retired 26 batters in a row for the Boston Red Sox against the Washington Senators after replacing Babe Ruth, who had been ejected for punching the umpire.",
+   "reason": "Event is about Ernie Shore, not Babe Ruth."
+  },
+  {
+   "id": 2215,
+   "action": "relink",
+   "expect_name": "Zhao Ziyang",
+   "name": "Jiang Zemin",
+   "birth": "1926-08-17",
+   "death_year": 2022,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jiang_Zemin",
+   "wikidata": "Q16597",
+   "event_phrase": "Jiang Zemin was when he succeeded Zhao Ziyang as General Secretary of the Chinese Communist Party after the 1989 Tiananmen Square protests and massacre.",
+   "reason": "Event is about Jiang Zemin, not Zhao Ziyang."
+  },
+  {
+   "id": 2222,
+   "action": "delete",
+   "expect_name": "George Herriman",
+   "reason": "George Herriman was already dead when this was published."
+  },
+  {
+   "id": 2248,
+   "action": "relink",
+   "expect_name": "Charles Evans",
+   "name": "Charles Evans Hughes",
+   "birth": "1862-04-11",
+   "death_year": 1948,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Evans_Hughes",
+   "wikidata": "Q313252",
+   "event_phrase": "Charles Evans Hughes was when, as U.S. Secretary of State, he and Dominican Ambassador Francisco J. Peynado signed the Hughes-Peynado agreement in Washington D.C., ending the United States occupation of the Dominican Republic.",
+   "reason": "Text is about Charles Evans Hughes, not Charles Evans."
+  },
+  {
+   "id": 2254,
+   "action": "relink",
+   "expect_name": "Prince Louis",
+   "name": "Louis IV, Grand Duke of Hesse",
+   "birth": "1837-09-12",
+   "death_year": 1892,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_IV_of_Hesse",
+   "wikidata": "Q164498",
+   "event_phrase": "Louis IV, Grand Duke of Hesse, was when he, then Prince Louis of Hesse, married Princess Alice of the United Kingdom, second daughter of Queen Victoria.",
+   "reason": "Text is about Prince Louis of Hesse; check that name refers to him."
+  },
+  {
+   "id": 2280,
+   "action": "relink",
+   "expect_name": "Francis Smith",
+   "name": "Samuel Francis Smith",
+   "birth": "1808-10-21",
+   "death_year": 1895,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_Francis_Smith",
+   "wikidata": "Q7411414",
+   "event_phrase": "Samuel Francis Smith was when he wrote \"My Country, 'Tis of Thee\" for the July 4 festivities in Boston, Massachusetts.",
+   "reason": "Text names Samuel Francis Smith, which may be a different person from Francis Smith."
+  },
+  {
+   "id": 2297,
+   "action": "fix_text",
+   "expect_name": "T. E. Lawrence",
+   "text": "World War I: Arabian troops led by T. E. Lawrence (\"Lawrence of Arabia\") and Auda abu Tayi capture Aqaba from the Ottoman Empire during the Arab Revolt.",
+   "event_phrase": "T. E. Lawrence was when he and Auda abu Tayi led Arabian troops to capture Aqaba from the Ottoman Empire during the Arab Revolt in World War I. He became known as \"Lawrence of Arabia\".",
+   "reason": "\"Auda ibu Tayi\" looks like a misspelling of Auda abu Tayi."
+  },
+  {
+   "id": 2301,
+   "action": "delete",
+   "expect_name": "Joan of Arc",
+   "reason": "Joan of Arc was already dead; this is a posthumous retrial verdict."
+  },
+  {
+   "id": 2309,
+   "action": "relink",
+   "expect_name": "Prince Charles",
+   "name": "Ntare V of Burundi",
+   "birth": "1947-12-02",
+   "death_year": 1972,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ntare_V_of_Burundi",
+   "wikidata": "Q627261",
+   "event_phrase": "Ntare V of Burundi was when he, then Prince Charles Ndizi, deposed his father, King Mwambutsa IV Bangiriceng of Burundi.",
+   "reason": "Text is about Prince Charles Ndizi of Burundi, not Prince Charles."
+  },
+  {
+   "id": 2311,
+   "action": "delete",
+   "expect_name": "Kim Il Sung",
+   "reason": "The event is Kim Jong Il's succession after Kim Il Sung's death, not an act of Kim Il Sung."
+  },
+  {
+   "id": 2315,
+   "action": "relink",
+   "expect_name": "Catherine the Great",
+   "name": "Catherine the Great",
+   "birth": "1729-05-02",
+   "death_year": 1796,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+   "wikidata": "Q36450",
+   "event_phrase": "Catherine the Great was when she became Empress of Russia following the coup against her husband, Peter III.",
+   "reason": "Event is Catherine the Great's accession; matched Peter III's age was a Portuguese king's (b. 1717)."
+  },
+  {
+   "id": 2326,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Burmese politician Aung San Suu Kyi was when she was released from house arrest.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 2328,
+   "action": "relink",
+   "expect_name": "Hafez al-Assad",
+   "name": "Bashar al-Assad",
+   "birth": "1965-09-11",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bashar_al-Assad",
+   "wikidata": "Q44329",
+   "event_phrase": "Bashar al-Assad was when he succeeded his father Hafez al-Assad as President of Syria.",
+   "reason": "Event is Bashar al-Assad's succession; Hafez al-Assad appears to have already died by this date."
+  },
+  {
+   "id": 2339,
+   "action": "relink",
+   "expect_name": "Aga Khan III",
+   "name": "Aga Khan IV",
+   "birth": "1936-12-13",
+   "death_year": 2025,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aga_Khan_IV",
+   "wikidata": "Q311793",
+   "event_phrase": "Aga Khan IV was when he, Prince Karim Husseini, inherited the office of Imamat as the 49th Imam of the Shia Imami Ismai'li worldwide, after the death of Sir Sultan Mahommed Shah Aga Khan III.",
+   "reason": "Aga Khan III had already died; the event is his successor's accession."
+  },
+  {
+   "id": 2343,
+   "action": "delete",
+   "expect_name": "Martin Luther King Jr.",
+   "reason": "Martin Luther King Jr. was already dead; this is a posthumous honour."
+  },
+  {
+   "id": 2346,
+   "action": "relink",
+   "expect_name": "Jacques Necker",
+   "name": "Camille Desmoulins",
+   "birth": "1760-03-02",
+   "death_year": 1794,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Camille_Desmoulins",
+   "wikidata": "Q249313",
+   "event_phrase": "Radical journalist Camille Desmoulins was when he responded to the dismissal of French finance minister Jacques Necker with a speech that led to the storming of the Bastille two days later.",
+   "reason": "Event is about Camille Desmoulins, not Jacques Necker."
+  },
+  {
+   "id": 2354,
+   "action": "delete",
+   "expect_name": "Naya Rivera",
+   "reason": "Naya Rivera had already died; the event is the recovery of her body."
+  },
+  {
+   "id": 2370,
+   "action": "delete",
+   "expect_name": "Daniel Pearl",
+   "reason": "Daniel Pearl had already been murdered; the event is the sentencing of his suspected killers."
+  },
+  {
+   "id": 2371,
+   "action": "fix_text",
+   "expect_name": "Afonso II of Portugal",
+   "text": "Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Almohad caliph Muhammad al-Nasir, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.",
+   "event_phrase": "King Afonso II of Portugal was when his forces, with those of kings Alfonso VIII of Castile, Sancho VII of Navarre and Peter II of Aragon, defeated those of the Almohad caliph Muhammad al-Nasir at the Battle of Las Navas de Tolosa. Pope Innocent III had called European knights to a crusade. The victory marked a significant turning point in the Reconquista and in the medieval history of Spain.",
+   "reason": "Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader."
+  },
+  {
+   "id": 2372,
+   "action": "fix_text",
+   "expect_name": "Alfonso VIII of Castile",
+   "text": "Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Almohad caliph Muhammad al-Nasir, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.",
+   "event_phrase": "King Alfonso VIII of Castile was when his forces, with those of kings Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal, defeated those of the Almohad caliph Muhammad al-Nasir at the Battle of Las Navas de Tolosa. Pope Innocent III had called European knights to a crusade. The victory marked a significant turning point in the Reconquista and in the medieval history of Spain.",
+   "reason": "Almohad was a dynasty/caliphate, but the text calls it a Berber Muslim leader."
+  },
+  {
+   "id": 2397,
+   "action": "fix_age",
+   "expect_name": "Ted Kennedy",
+   "birth": "1932-02-22",
+   "reason": "Age had been computed from an ice hockey player (b. 1925), not Senator Ted Kennedy (b. 1932).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Kennedy",
+   "death_year": 2009
+  },
+  {
+   "id": 2400,
+   "action": "relink",
+   "expect_name": "Klaus Fuchs",
+   "name": "Harry Gold",
+   "birth": "1910-12-11",
+   "death_year": 1972,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Gold",
+   "wikidata": "Q343655",
+   "event_phrase": "Harry Gold was when he pleaded guilty in Philadelphia to spying for the Soviet Union by passing secrets from atomic scientist Klaus Fuchs during the Cold War.",
+   "reason": "Event is about Harry Gold, not Klaus Fuchs."
+  },
+  {
+   "id": 2402,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Opposition leader Aung San Suu Kyi was when Burma's ruling junta put her under house arrest.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 2412,
+   "action": "fix_age",
+   "expect_name": "Christopher Nolan",
+   "birth": "1970-07-30",
+   "reason": "Age had been computed from an Irish poet (b. 1965), not the director (b. 1970).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+   "death_year": null
+  },
+  {
+   "id": 2421,
+   "action": "relink",
+   "expect_name": "Floyd Bennett",
+   "name": "Wiley Post",
+   "birth": "1898-11-22",
+   "death_year": 1935,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wiley_Post",
+   "wikidata": "Q264389",
+   "event_phrase": "Aviator Wiley Post was when he returned to Floyd Bennett Field in New York City, completing the first solo flight around the world in seven days, 18 hours and 49 minutes.",
+   "reason": "Floyd Bennett appears only in the name of the airfield; the event is Wiley Post's."
+  },
+  {
+   "id": 2424,
+   "action": "delete",
+   "expect_name": "Satish Dhawan",
+   "reason": "Satish Dhawan appears only in the name of the launch site, the Satish Dhawan Space Centre."
+  },
+  {
+   "id": 2453,
+   "action": "relink",
+   "expect_name": "Howard Pyle",
+   "name": "John Howard Pyle",
+   "birth": "1906-03-25",
+   "death_year": 1987,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/J._Howard_Pyle",
+   "wikidata": "Q880745",
+   "event_phrase": "Arizona Governor John Howard Pyle was when he ordered an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona, which became known as the Short Creek raid.",
+   "reason": "Text is about Arizona Governor John Howard Pyle, not Howard Pyle."
+  },
+  {
+   "id": 2454,
+   "action": "delete",
+   "expect_name": "John Howard",
+   "reason": "Text is about John Howard Pyle, not John Howard."
+  },
+  {
+   "id": 2474,
+   "action": "relink",
+   "expect_name": "Elizabeth II",
+   "name": "Zara Tindall",
+   "birth": "1981-05-15",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Zara_Tindall",
+   "wikidata": "Q147663",
+   "event_phrase": "Zara Tindall was when she, Queen Elizabeth II's eldest granddaughter, then Zara Phillips, married former rugby union footballer Mike Tindall.",
+   "reason": "Event is about Zara Tindall, not Elizabeth II."
+  },
+  {
+   "id": 2478,
+   "action": "relink",
+   "expect_name": "Larisa Latynina",
+   "name": "Michael Phelps",
+   "birth": "1985-06-30",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+   "wikidata": "Q39562",
+   "event_phrase": "Michael Phelps was when he broke the record for the most medals won at the Olympics, set in 1964 by Larisa Latynina.",
+   "reason": "Event is about Michael Phelps, not Larisa Latynina."
+  },
+  {
+   "id": 2498,
+   "action": "delete",
+   "expect_name": "James Chaney",
+   "reason": "Posthumous: Chaney was already dead when the bodies were found after his June 21 disappearance."
+  },
+  {
+   "id": 2499,
+   "action": "delete",
+   "expect_name": "Michael Schwerner",
+   "reason": "Posthumous: Schwerner was already dead when the bodies were found after his June 21 disappearance."
+  },
+  {
+   "id": 2531,
+   "action": "relink",
+   "expect_name": "Roman Polanski",
+   "name": "Sharon Tate",
+   "birth": "1943-01-24",
+   "death_year": 1969,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sharon_Tate",
+   "wikidata": "Q228699",
+   "event_phrase": "Actress Sharon Tate was when, pregnant and married to Roman Polanski, she was murdered by followers of Charles Manson in the Tate-LaBianca murders. Coffee heiress Abigail Folger, Polish actor Wojciech Frykowski, men's hairstylist Jay Sebring and recent high-school graduate Steven Parent were also killed.",
+   "reason": "Event is about Sharon Tate, not Roman Polanski."
+  },
+  {
+   "id": 2568,
+   "action": "delete",
+   "expect_name": "Gustavo Rojas Pinilla",
+   "reason": "Name appears only in the airport's name; the person was not involved in this crash."
+  },
+  {
+   "id": 2575,
+   "action": "delete",
+   "expect_name": "Pope Clement XI",
+   "reason": "Pope Clement XI died in 1721; the 1723 event is Ioan Giurgiu Patachi's installation as bishop."
+  },
+  {
+   "id": 2606,
+   "action": "relink",
+   "expect_name": "Ben Hogan",
+   "name": "Tiger Woods",
+   "birth": "1975-12-30",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tiger_Woods",
+   "wikidata": "Q10993",
+   "event_phrase": "Tiger Woods was when the American golfer won the 82nd PGA Championship, becoming the first golfer since Ben Hogan in 1953 to win three majors in a calendar year.",
+   "reason": "The event is Tiger Woods matching a record of Ben Hogan, who had already died by 2000."
+  },
+  {
+   "id": 2620,
+   "action": "delete",
+   "expect_name": "Eugene Bullard",
+   "reason": "Eugene Bullard was already dead; this is a posthumous commission."
+  },
+  {
+   "id": 2621,
+   "action": "delete",
+   "expect_name": "Alexei Nikolaevich",
+   "reason": "Alexei Nikolaevich was long dead; this is the discovery of his remains."
+  },
+  {
+   "id": 2649,
+   "action": "fix_text",
+   "expect_name": "Ong Teng Cheong",
+   "text": "Singaporean presidential election: Former Deputy Prime Minister Ong Teng Cheong is elected President of Singapore. Although it is the first presidential election to be determined by popular vote, the allowed candidates consist only of Ong and a reluctant Chua Kim Yeow, whom the government had asked to run to confer upon the election the semblance of an opposition.",
+   "event_phrase": "Ong Teng Cheong was when he, a former Deputy Prime Minister, was elected President of Singapore. Although it was the first presidential election determined by popular vote, the only allowed candidates were Ong and a reluctant Chua Kim Yeow, whom the government had asked to run to give the election the semblance of an opposition.",
+   "reason": "The text appears to be missing the name of the second candidate (\"a reluctant whom\")."
+  },
+  {
+   "id": 2651,
+   "action": "delete",
+   "expect_name": "Satish Dhawan",
+   "reason": "Satish Dhawan appears only in the name of the launch site, and he was not alive in 2016."
+  },
+  {
+   "id": 2656,
+   "action": "relink",
+   "expect_name": "George II of Great Britain",
+   "name": "Anne, Princess Royal and Princess of Orange",
+   "birth": "1709-11-02",
+   "death_year": 1759,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Anne,_Princess_Royal_and_Princess_of_Orange",
+   "wikidata": "Q239487",
+   "event_phrase": "Anne, Princess Royal and Princess of Orange, was when she, the eldest daughter of King George II of Great Britain, was given the title Princess Royal.",
+   "reason": "Event is about Anne, Princess Royal and Princess of Orange, not George II of Great Britain."
+  },
+  {
+   "id": 2663,
+   "action": "relink",
+   "expect_name": "Ngô Đình Diệm",
+   "name": "Ngô Đình Nhu",
+   "birth": "1910-10-07",
+   "death_year": 1963,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ng%C3%B4_%C4%90%C3%ACnh_Nhu",
+   "wikidata": "Q650194",
+   "event_phrase": "Ngô Đình Nhu was when a parcel bomb he sent, as younger brother and chief adviser of South Vietnamese President Ngô Đình Diệm, failed to kill King Norodom Sihanouk of Cambodia.",
+   "reason": "Event is about Ngô Đình Nhu, not Ngô Đình Diệm."
+  },
+  {
+   "id": 2669,
+   "action": "relink",
+   "expect_name": "Louis XIV",
+   "name": "Louis XV",
+   "birth": "1710-02-15",
+   "death_year": 1774,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_XV",
+   "wikidata": "Q7738",
+   "event_phrase": "Louis XV was when, at the age of five, he became king of France in succession to his great-grandfather, King Louis XIV.",
+   "reason": "The event is Louis XV's accession, which followed Louis XIV's death."
+  },
+  {
+   "id": 2681,
+   "action": "delete",
+   "expect_name": "Satish Dhawan",
+   "reason": "Satish Dhawan appears only in the name of the launch site, the Satish Dhawan space centre."
+  },
+  {
+   "id": 2690,
+   "action": "relink",
+   "expect_name": "Louis XIV",
+   "name": "Nicolas Fouquet",
+   "birth": "1615-01-27",
+   "death_year": 1680,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nicolas_Fouquet",
+   "wikidata": "Q312794",
+   "event_phrase": "Nicolas Fouquet was when he, Louis XIV's Superintendent of Finances, was arrested in Nantes by D'Artagnan, captain of the king's musketeers.",
+   "reason": "Event is about Nicolas Fouquet, not Louis XIV."
+  },
+  {
+   "id": 2719,
+   "action": "relink",
+   "expect_name": "Ed Sullivan",
+   "name": "Elvis Presley",
+   "birth": "1935-01-08",
+   "death_year": 1977,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+   "wikidata": "Q303",
+   "event_phrase": "Elvis Presley was when he appeared on The Ed Sullivan Show for the first time.",
+   "reason": "Event is about Elvis Presley, not Ed Sullivan."
+  },
+  {
+   "id": 2726,
+   "action": "relink",
+   "expect_name": "Elizabeth II",
+   "name": "Charles III",
+   "birth": "1948-11-14",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_III",
+   "wikidata": "Q43274",
+   "event_phrase": "King Charles III was when he was formally proclaimed monarch at a meeting of the Accession Council in St James's Palace after the death of Queen Elizabeth II.",
+   "reason": "Elizabeth II was already dead on this date; the proclamation is Charles III's, not hers."
+  },
+  {
+   "id": 2729,
+   "action": "fix_age",
+   "expect_name": "William Morgan",
+   "birth": "1774-08-07",
+   "reason": "Age had been computed from a British actuary (b. 1750), not the anti-Mason William Morgan (b. 1774).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_Morgan_(anti-Mason)",
+   "death_year": 1826
+  },
+  {
+   "id": 2756,
+   "action": "delete",
+   "expect_name": "Elizabeth II",
+   "reason": "Elizabeth II was already dead; this is her coffin's procession."
+  },
+  {
+   "id": 2758,
+   "action": "relink",
+   "expect_name": "Leon Spinks",
+   "name": "Muhammad Ali",
+   "birth": "1942-01-17",
+   "death_year": 2016,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+   "wikidata": "Q36107",
+   "event_phrase": "Muhammad Ali was when he outpointed Leon Spinks in a rematch at the Superdome in New Orleans to become the first boxer to win the world heavyweight title three times.",
+   "reason": "Event is about Muhammad Ali, not Leon Spinks."
+  },
+  {
+   "id": 2763,
+   "action": "relink",
+   "expect_name": "David Brewster",
+   "name": "Augustin-Jean Fresnel",
+   "birth": "1788-05-10",
+   "death_year": 1827,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Augustin-Jean_Fresnel",
+   "wikidata": "Q187241",
+   "event_phrase": "French physicist Augustin-Jean Fresnel was when, in a \"note\" read to the Academy of Sciences, he reported a direct refraction experiment verifying David Brewster's hypothesis that photoelasticity (as it is now known) is stress-induced birefringence.",
+   "reason": "Event is about Augustin-Jean Fresnel, not David Brewster."
+  },
+  {
+   "id": 2764,
+   "action": "delete",
+   "expect_name": "J. P. Morgan",
+   "reason": "J. P. Morgan appears only in the name of a building and was already dead by this date."
+  },
+  {
+   "id": 2778,
+   "action": "relink",
+   "expect_name": "William Tecumseh Sherman",
+   "name": "John Bell Hood",
+   "birth": "1831-06-29",
+   "death_year": 1879,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Bell_Hood",
+   "wikidata": "Q553533",
+   "event_phrase": "John Bell Hood was when he began the Franklin-Nashville Campaign during the American Civil War, an unsuccessful attempt to draw William Tecumseh Sherman back out of Georgia.",
+   "reason": "Event is about John Bell Hood, not William Tecumseh Sherman."
+  },
+  {
+   "id": 2782,
+   "action": "fix_age",
+   "expect_name": "Ted Turner",
+   "birth": "1938-11-19",
+   "reason": "Age had been computed from a British guitarist (b. 1950), not the media magnate (b. 1938).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Turner",
+   "death_year": 2026
+  },
+  {
+   "id": 2787,
+   "action": "delete",
+   "expect_name": "Elizabeth II",
+   "reason": "Elizabeth II was already dead on this date; this is her state funeral."
+  },
+  {
+   "id": 2805,
+   "action": "delete",
+   "expect_name": "Emmett Till",
+   "reason": "Emmett Till was already dead on this date; the event is the acquittal of his killers."
+  },
+  {
+   "id": 2809,
+   "action": "delete",
+   "expect_name": "Aleksis Kivi",
+   "reason": "Aleksis Kivi died in 1872; the 1875 premiere of his play was posthumous."
+  },
+  {
+   "id": 2822,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Aung San Suu Kyi was when she and others formed the National League for Democracy to fight dictatorship in Myanmar.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San."
+  },
+  {
+   "id": 2826,
+   "action": "fix_age",
+   "expect_name": "Fernando Alonso",
+   "birth": "1981-07-29",
+   "reason": "Age had been computed from a Cuban ballet dancer (b. 1914), not the racing driver (b. 1981).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+   "death_year": null
+  },
+  {
+   "id": 2827,
+   "action": "delete",
+   "expect_name": "Nelson Piquet",
+   "reason": "Text is about Nelson Piquet Jr., not Nelson Piquet."
+  },
+  {
+   "id": 2855,
+   "action": "delete",
+   "expect_name": "James Bond",
+   "reason": "James Bond appears only in the name of the film series; the event is not about a person named James Bond."
+  },
+  {
+   "id": 2878,
+   "action": "delete",
+   "expect_name": "Seretse Khama",
+   "reason": "Seretse Khama appears only in the name of the airport; he was already dead by 1999."
+  },
+  {
+   "id": 2901,
+   "action": "relink",
+   "expect_name": "Aung San",
+   "name": "Aung San Suu Kyi",
+   "birth": "1945-06-19",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+   "wikidata": "Q36740",
+   "event_phrase": "Burmese opposition leader Aung San Suu Kyi was when she was awarded the Nobel Peace Prize.",
+   "reason": "Text is about Aung San Suu Kyi, not Aung San, who was already dead by 1991."
+  },
+  {
+   "id": 2914,
+   "action": "delete",
+   "expect_name": "Brigham Young",
+   "reason": "Brigham Young appears only in the name of the university; the text does not say what he did."
+  },
+  {
+   "id": 2935,
+   "action": "delete",
+   "expect_name": "Mother Teresa",
+   "reason": "Mother Teresa died in 1997, so this beatification was posthumous."
+  },
+  {
+   "id": 2971,
+   "action": "relink",
+   "expect_name": "Edward VIII",
+   "name": "Wallis Simpson",
+   "birth": "1896-06-19",
+   "death_year": 1986,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wallis_Simpson",
+   "wikidata": "Q209417",
+   "event_phrase": "Wallis Simpson was when she obtained her divorce, which would eventually allow her to marry King Edward VIII of the United Kingdom and force his abdication from the throne.",
+   "reason": "Event is about Wallis Simpson, not Edward VIII."
+  },
+  {
+   "id": 2977,
+   "action": "delete",
+   "expect_name": "Matthew Shepard",
+   "reason": "Name appears only in the title of an act signed after the person's death."
+  },
+  {
+   "id": 2984,
+   "action": "fix_age",
+   "expect_name": "John Glenn",
+   "birth": "1921-07-18",
+   "reason": "Age had been computed from a baseball player John Glenn (b. 1928), not the astronaut (b. 1921).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Glenn",
+   "death_year": 2016
+  },
+  {
+   "id": 2986,
+   "action": "delete",
+   "expect_name": "Nnamdi Azikiwe",
+   "reason": "Name appears only in the name of the airport; the event does not involve the person."
+  },
+  {
+   "id": 2987,
+   "action": "fix_text",
+   "expect_name": "Jeremy Corbyn",
+   "text": "Jeremy Corbyn, former Leader of the Labour Party and of the Opposition in the United Kingdom is suspended from the Labour Party following his response to findings from the EHRC on the issue of antisemitism within the party.",
+   "event_phrase": "Jeremy Corbyn was when he, the former Leader of the Labour Party and of the Opposition in the United Kingdom, was suspended from the Labour Party. The suspension followed his response to the EHRC's findings on antisemitism within the party.",
+   "reason": "Text calls him Leader of the Labour Party and of the Opposition, which may not match the 2020 date."
+  },
+  {
+   "id": 2992,
+   "action": "delete",
+   "expect_name": "Joseph Stalin",
+   "reason": "Person was already dead; the event concerns the removal of his body."
+  },
+  {
+   "id": 3002,
+   "action": "delete",
+   "expect_name": "Massimo d'Azeglio",
+   "reason": "Name appears only in the name of a school; Massimo d'Azeglio himself took no part."
+  },
+  {
+   "id": 3007,
+   "action": "relink",
+   "expect_name": "Jean-Claude Trichet",
+   "name": "Mario Draghi",
+   "birth": "1947-09-03",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mario_Draghi",
+   "wikidata": "Q294460",
+   "event_phrase": "Mario Draghi was when he succeeded Jean-Claude Trichet to become the third president of the European Central Bank.",
+   "reason": "Event is about Mario Draghi, not Jean-Claude Trichet."
+  },
+  {
+   "id": 3013,
+   "action": "relink",
+   "expect_name": "Martin Luther King Jr.",
+   "name": "Ronald Reagan",
+   "birth": "1911-02-06",
+   "death_year": 2004,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+   "wikidata": "Q9960",
+   "event_phrase": "U.S. President Ronald Reagan was when he signed a bill creating Martin Luther King Jr. Day.",
+   "reason": "Name appears only in the name of a holiday; Martin Luther King Jr. was already dead on this date."
+  },
+  {
+   "id": 3028,
+   "action": "relink",
+   "expect_name": "Jimmy Carter",
+   "name": "Ronald Reagan",
+   "birth": "1911-02-06",
+   "death_year": 2004,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+   "wikidata": "Q9960",
+   "event_phrase": "Ronald Reagan was when he was elected the 40th President of the United States, defeating incumbent Jimmy Carter.",
+   "reason": "Event is about Ronald Reagan, not Jimmy Carter."
+  },
+  {
+   "id": 3033,
+   "action": "relink",
+   "expect_name": "Ngô Đình Diệm",
+   "name": "Nguyễn Ngọc Thơ",
+   "birth": "1908-05-26",
+   "death_year": 1976,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Th%C6%A1",
+   "wikidata": "Q926510",
+   "event_phrase": "Nguyễn Ngọc Thơ was when General Dương Văn Minh's junta appointed him to head the South Vietnamese government, five days after it had deposed and assassinated President Ngô Đình Diệm.",
+   "reason": "Ngô Đình Diệm was already dead on this date; the event is Nguyễn Ngọc Thơ's appointment."
+  },
+  {
+   "id": 3052,
+   "action": "relink",
+   "expect_name": "Anatoly Karpov",
+   "name": "Garry Kasparov",
+   "birth": "1963-04-13",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+   "wikidata": "Q28614",
+   "event_phrase": "Garry Kasparov was when, at 22, he became the youngest World Chess Champion by beating Anatoly Karpov, a fellow player from the Soviet Union.",
+   "reason": "Event is about Garry Kasparov, not Anatoly Karpov."
+  },
+  {
+   "id": 3056,
+   "action": "delete",
+   "expect_name": "Stephen Whitney",
+   "reason": "Text is about a passenger ship named Stephen Whitney, not the person."
+  },
+  {
+   "id": 3109,
+   "action": "delete",
+   "expect_name": "John Carpenter",
+   "reason": "Not about this person."
+  },
+  {
+   "id": 3116,
+   "action": "relink",
+   "expect_name": "Dale Earnhardt",
+   "name": "Jimmie Johnson",
+   "birth": "1975-09-17",
+   "death_year": null,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jimmie_Johnson",
+   "wikidata": "Q217238",
+   "event_phrase": "Jimmie Johnson was when he won his seventh NASCAR Cup Series championship, tying Richard Petty and Dale Earnhardt for the most all-time.",
+   "reason": "Dale Earnhardt was already dead; the event is Jimmie Johnson tying his record."
+  },
+  {
+   "id": 3173,
+   "action": "relink",
+   "expect_name": "John F. Kennedy",
+   "name": "Lyndon B. Johnson",
+   "birth": "1908-08-27",
+   "death_year": 1973,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+   "wikidata": "Q9640",
+   "event_phrase": "U.S. President Lyndon B. Johnson was when he established the Warren Commission to investigate the assassination of President John F. Kennedy.",
+   "reason": "John F. Kennedy was already dead; the event is the investigation of his assassination."
+  },
+  {
+   "id": 3205,
+   "action": "fix_text",
+   "expect_name": "Charles IX",
+   "text": "Ten-year-old Charles IX becomes king of France, with Queen Mother Catherine de' Medici as regent.",
+   "event_phrase": "Charles IX was when he became king of France at the age of ten, with Queen Mother Catherine de' Medici as regent.",
+   "reason": "Charles IX (b. 27 June 1550) was ten, not thirteen, when he became king in December 1560."
+  },
+  {
+   "id": 3206,
+   "action": "relink",
+   "expect_name": "Prince Charles Alexander of Lorraine",
+   "name": "Prince Charles Alexander of Lorraine",
+   "birth": "1712-12-12",
+   "death_year": 1780,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Prince_Charles_Alexander_of_Lorraine",
+   "wikidata": "Q158232",
+   "event_phrase": "Prince Charles Alexander of Lorraine was when the Austrian forces he commanded suffered a decisive defeat by Prussian forces led by Frederick II of Prussia at the Battle of Leuthen, during the Seven Years' War.",
+   "reason": "Event is about Prince Charles Alexander of Lorraine (b. 1712); age had been computed from a margrave born 1736."
+  },
+  {
+   "id": 3223,
+   "action": "relink",
+   "expect_name": "Ethel Rosenberg",
+   "name": "Harry Gold",
+   "birth": "1910-12-11",
+   "death_year": 1972,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Gold",
+   "wikidata": "Q343655",
+   "event_phrase": "Harry Gold was when he was sentenced to 30 years in jail during the Cold War for helping Klaus Fuchs pass information about the Manhattan Project to the Soviet Union. His testimony was later instrumental in the prosecution of Julius and Ethel Rosenberg.",
+   "reason": "Event is about Harry Gold, not Ethel Rosenberg."
+  },
+  {
+   "id": 3224,
+   "action": "delete",
+   "expect_name": "Klaus Fuchs",
+   "reason": "Not about this person."
+  },
+  {
+   "id": 3241,
+   "action": "fix_age",
+   "expect_name": "Jimmy Burke",
+   "birth": "1931-07-05",
+   "reason": "Age had been computed from a baseball player (b. 1874), not the gangster Jimmy Burke.",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Burke_(gangster)",
+   "death_year": 1996
+  },
+  {
+   "id": 3255,
+   "action": "delete",
+   "expect_name": "Alexander Pushkin",
+   "reason": "Alexander Pushkin was already dead; this is a posthumous institution in his honour."
+  },
+  {
+   "id": 3256,
+   "action": "relink",
+   "expect_name": "J. Paul Getty",
+   "name": "John Paul Getty III",
+   "birth": "1956-11-04",
+   "death_year": 2011,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/John_Paul_Getty_III",
+   "wikidata": "Q1361260",
+   "event_phrase": "John Paul Getty III was when he, grandson of American billionaire J. Paul Getty, was found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10.",
+   "reason": "Event is about John Paul Getty III, not J. Paul Getty."
+  },
+  {
+   "id": 3269,
+   "action": "delete",
+   "expect_name": "Lala Lajpat Rai",
+   "reason": "Lala Lajpat Rai was already dead; the event avenges his death."
+  },
+  {
+   "id": 3275,
+   "action": "relink",
+   "expect_name": "William Pitt",
+   "name": "William Pitt the Younger",
+   "birth": "1759-05-28",
+   "death_year": 1806,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/William_Pitt_the_Younger",
+   "wikidata": "Q128902",
+   "event_phrase": "William Pitt the Younger was when he became the youngest Prime Minister of the United Kingdom at 24.",
+   "reason": "Text is about William Pitt the Younger, not William Pitt."
+  },
+  {
+   "id": 3277,
+   "action": "relink",
+   "expect_name": "Alexander of Greece",
+   "name": "Constantine I of Greece",
+   "birth": "1868-08-02",
+   "death_year": 1923,
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Constantine_I_of_Greece",
+   "wikidata": "Q152099",
+   "event_phrase": "King Constantine I of Greece was when he was restored as King of the Hellenes after the death of his son Alexander and a plebiscite.",
+   "reason": "Alexander of Greece was already dead; the event is his father's restoration."
+  },
+  {
+   "id": 3285,
+   "action": "delete",
+   "expect_name": "Candido Portinari",
+   "reason": "Candido Portinari was already dead; the theft of his painting is not something he did at this age."
+  },
+  {
+   "id": 3300,
+   "action": "delete",
+   "expect_name": "Houari Boumediene",
+   "reason": "Houari Boumediene appears only in the airport's name and was already dead."
+  },
+  {
+   "id": 3310,
+   "action": "delete",
+   "expect_name": "William Smith",
+   "reason": "Text is about Governor George William Smith, who may not be the same person as William Smith. George William Smith's birth date could not be verified to the day, so the row is deleted."
+  },
+  {
+   "id": 3316,
+   "action": "fix_age",
+   "expect_name": "Billy Wright",
+   "birth": "1960-07-07",
+   "reason": "Age had been computed from the footballer Billy Wright (b. 1924, d. 1994), not the loyalist (b. 1960).",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Wright_(loyalist)",
+   "death_year": 1997
+  }
+ ]
+}

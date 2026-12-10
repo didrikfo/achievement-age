@@ -13,6 +13,8 @@ still defers to Stage 2 rather than being auto-matched.
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from pathlib import Path
 from typing import Dict, List, Set, Tuple
 
@@ -117,6 +119,80 @@ def _mentions_commemorative_reference(text: str) -> bool:
     return any(pattern in lowered for pattern in COMMEMORATIVE_PATTERNS)
 
 
+def _strip_diacritics(text: str) -> str:
+    decomposed = unicodedata.normalize("NFKD", text)
+    return "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+
+
+#: What can follow a matched name and show it is only the start of a longer
+#: one: a generational suffix ("Nelson Piquet Jr."), an epithet ("William Pitt
+#: the Younger"), or another capitalised name word ("Aung San Suu Kyi",
+#: "Mary Wollstonecraft Shelley", "John F. Kennedy International Airport").
+_NAME_CONTINUATION = re.compile(
+    r"^(?:,?\s*(?:Jr|Sr|Junior|Senior)\b"
+    r"|\s+the\s+(?:Younger|Elder)\b"
+    r"|\s+(?!(?:%s)\b)(?:[A-Z][\w'\u2019]*|[IVX]+\b))"
+    % "|".join(
+        # Office words that follow a name in apposition ("elects Sirimavo
+        # Bandaranaike Prime Minister") rather than extending it.
+        ("Prime", "President", "Premier", "Chancellor", "King", "Queen", "Emperor", "Empress",
+         "Governor", "Mayor", "Chairman", "General", "Pope", "Secretary", "Minister", "Leader")
+    )
+)
+
+
+def _occurrence_spans(name: str, text: str) -> List[Tuple[int, int]]:
+    """(start, end) of each place `name` is written in `text`, case and diacritics ignored.
+
+    Works on the raw text (diacritics stripped, which keeps character
+    positions for precomposed letters) rather than normalize_name's output,
+    because the evidence that a match is embedded in a longer name - a hyphen,
+    a capital letter, "Jr." - is exactly what normalization throws away. Name
+    tokens may be separated by any run of punctuation/space, mirroring how
+    normalize_name collapses them.
+    """
+    tokens = normalize_name(name).split()
+    if not tokens:
+        return []
+    pattern = r"(?<![\w])" + r"[\W_]+".join(re.escape(token) for token in tokens) + r"(?![\w])"
+    plain = _strip_diacritics(text)
+    if len(plain) != len(text):  # decomposed input; positions would drift
+        plain = text
+    return [(m.start(), m.end()) for m in re.finditer(pattern, plain, flags=re.IGNORECASE)]
+
+
+def is_embedded_in_longer_name(name: str, text: str) -> bool:
+    """True if every occurrence of `name` in `text` is part of a longer name.
+
+    "Napoleon Bonaparte" inside "Louis-Napoléon Bonaparte", "Aung San" inside
+    "Aung San Suu Kyi", "Nelson Piquet" inside "Nelson Piquet Jr.": the
+    Aho-Corasick pass only sees whole normalized tokens, so it reports these
+    as the shorter person. Returns False when no occurrence can be located at
+    all (the normalized matcher found one, so trust it), and False as soon as
+    one occurrence stands on its own.
+    """
+    spans = _occurrence_spans(name, text)
+    if not spans:
+        return False
+    for start, end in spans:
+        before = text[:start]
+        after = text[end:]
+        # "Charles XV of Sweden-Norway": a hyphen after a territorial name joins
+        # places, not people.
+        hyphen_after = after.startswith("-") and " of " not in name
+        hyphen_joined = before.endswith("-") or hyphen_after
+        continued = bool(_NAME_CONTINUATION.match(after))
+        if not hyphen_joined and not continued:
+            return False
+    return True
+
+
+def _died_before(birth: Dict, event_year: int) -> bool:
+    """True if the births record's death year predates the event's year."""
+    death_year = birth.get("death_year")
+    return death_year is not None and event_year > death_year
+
+
 def classify_event(event: Dict, automaton, births_lookup: Dict[str, Dict]) -> Tuple[str, object]:
     """Classify one event against the known-person index.
 
@@ -137,6 +213,14 @@ def classify_event(event: Dict, automaton, births_lookup: Dict[str, Dict]) -> Tu
         commemorative phrase either.
     - ("implausible", names)         - every candidate found failed the
         bound (none passed).
+
+    A candidate dated after their recorded death ("(d. YYYY)" in the births
+    list) is implausible too: a posthumous medal, a stadium named after them,
+    or someone else breaking their record is not something they did at that
+    age. A candidate whose name only appears as part of a longer name
+    (is_embedded_in_longer_name) is not this person at all; it is dropped, and
+    if that leaves no candidate the event goes to Stage 2 as a
+    possible_reference so the subject is read from the text instead.
     - ("unusable", None)             - the event has no numeric year.
     """
     year = event.get("year")
@@ -153,15 +237,19 @@ def classify_event(event: Dict, automaton, births_lookup: Dict[str, Dict]) -> Tu
 
     matched: List[Dict] = []
     implausible: List[str] = []
+    embedded: List[str] = []
     for name in names:
         birth = births_lookup.get(name)
         if birth is None:
+            continue
+        if is_embedded_in_longer_name(birth["name"], event["text"]):
+            embedded.append(birth["name"])
             continue
         age = calculate_age(
             birth["year"], birth["month"], birth["day"],
             int(year), int(event["month"]), int(event["day"]),
         )
-        if age is None or not (0 <= age <= MAX_AGE_DAYS):
+        if age is None or not (0 <= age <= MAX_AGE_DAYS) or _died_before(birth, int(year)):
             implausible.append(birth["name"])
         else:
             matched.append({**event, "name": birth["name"], "age": age})
@@ -170,6 +258,8 @@ def classify_event(event: Dict, automaton, births_lookup: Dict[str, Dict]) -> Tu
         return "matched", {"matched": matched, "implausible": implausible}
     if implausible:
         return "implausible", implausible
+    if embedded:
+        return "possible_reference", embedded
     return "unmatched", None
 
 
@@ -333,7 +423,7 @@ def _implausible_review_entries(event: Dict, names: List[str]) -> List[Dict]:
             "issue_type": "implausible_age",
             "name": name,
             "text": event["text"],
-            "detail": f"age for {name!r} outside 0..{MAX_AGE_DAYS} days",
+            "detail": f"age for {name!r} outside 0..{MAX_AGE_DAYS} days, or event after their death",
         }
         for name in names
     ]

@@ -20,7 +20,9 @@ For each record, return a JSON object with these fields only:
 - `event_phrase`: the sentence shown to the app user, written from the person onward.
   It always follows this template, with the `was when` hinge never varied:
 
-  > **{person}** was when **{event}**.
+      {person} was when {event}.
+
+  Plain text only: no Markdown, no asterisks, no leading or trailing spaces.
 
   The app prepends a tensed opening in front of this ("You were the same age",
   "You're the same age", "You'll be the same age") - that part is computed by the

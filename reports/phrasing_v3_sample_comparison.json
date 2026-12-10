@@ -1,0 +1,3676 @@
+[
+ {
+  "id": 6,
+  "stratum": "facts_flag",
+  "name": "Karel Čapek",
+  "year": 1921,
+  "text": "World premiere of the science fiction play R.U.R. by the Czech writer Karel Čapek in a theater in Hradec Králové.",
+  "old": "Karel Čapek was when his science fiction play R.U.R. premiered at a theater in Hradec Králové.",
+  "new": "Karel Čapek was when his science fiction play R.U.R. had its world premiere in a theater in Hradec Králové. He was a Czech writer.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "arts"
+  ]
+ },
+ {
+  "id": 30,
+  "stratum": "nonwestern_kw",
+  "name": "Gamal Abdel Nasser",
+  "year": 1960,
+  "text": "President of Egypt Gamal Abdel Nasser opens construction on the Aswan Dam by detonating ten tons of dynamite to demolish twenty tons of granite on the east bank of the Nile.",
+  "old": "Gamal Abdel Nasser was when he opened construction on the Aswan Dam, detonating ten tons of dynamite to demolish granite on the east bank of the Nile.",
+  "new": "President Gamal Abdel Nasser was when he opened construction on the Aswan Dam in Egypt. He detonated ten tons of dynamite to demolish twenty tons of granite on the east bank of the Nile.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "engineering",
+   "politics"
+  ]
+ },
+ {
+  "id": 44,
+  "stratum": "latin1_accents",
+  "name": "Francis I of France",
+  "year": 1541,
+  "text": "King Francis I of France gives Jean-François Roberval a commission to settle the province of New France (Canada) and provide for the spread of the \"Holy Catholic faith\".",
+  "old": "King Francis I of France was when he gave Jean-François Roberval a commission to settle New France and spread the Holy Catholic faith.",
+  "new": "King Francis I of France was when he gave Jean-François Roberval a commission to settle the province of New France (Canada) and to provide for the spread of the \"Holy Catholic faith\".",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "exploration",
+   "royalty",
+   "religion"
+  ]
+ },
+ {
+  "id": 93,
+  "stratum": "quotes_parens_numbers",
+  "name": "James I of Aragon",
+  "year": 1266,
+  "text": "The Mudéjar of Murcia, who had rebelled against the Crown of Castile during the Mudéjar revolt of 1264-1266, surrender the city to James I of Aragon after a siege lasting a month.",
+  "old": "James I of Aragon was when the Mudéjar of Murcia surrendered the city to him after a month-long siege.",
+  "new": "James I of Aragon was when the Mudéjar of Murcia surrendered the city to him after a siege lasting a month. They had rebelled against the Crown of Castile during the Mudéjar revolt of 1264-1266.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 104,
+  "stratum": "random",
+  "name": "Wilhelm II",
+  "year": 1917,
+  "text": "World War I: Kaiser Wilhelm II orders the resumption of unrestricted submarine warfare.",
+  "old": "Kaiser Wilhelm II was when he ordered the resumption of unrestricted submarine warfare.",
+  "new": "Kaiser Wilhelm II was when he ordered the resumption of unrestricted submarine warfare during World War I.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 122,
+  "stratum": "extended_latin",
+  "name": "Karel Čapek",
+  "year": 1938,
+  "text": "BBC Television produces the world's first ever science fiction television programme, an adaptation of a section of the Karel Čapek play R.U.R., that coined the term \"robot\".",
+  "old": "Karel Čapek was when the BBC Television produced the world's first science fiction television programme, an adaptation of his play R.U.R., which coined the term robot.",
+  "new": "Karel Čapek was when BBC Television produced the world's first ever science fiction television programme, an adaptation of a section of his play R.U.R. The play had coined the term \"robot\".",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "arts",
+   "technology"
+  ]
+ },
+ {
+  "id": 124,
+  "stratum": "extended_latin",
+  "name": "Antonín Dvořák",
+  "year": 1889,
+  "text": "Antonín Dvořák's Jakobín is premiered at National Theater in Prague",
+  "old": "Antonín Dvořák was when his opera Jakobín received its premiere at the National Theater in Prague.",
+  "new": "Antonín Dvořák was when his opera Jakobín was premiered at the National Theater in Prague.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "music"
+  ]
+ },
+ {
+  "id": 189,
+  "stratum": "posthumous",
+  "name": "Andrea Palladio",
+  "year": 1585,
+  "text": "The Olympic Theatre, designed by Andrea Palladio, is inaugurated in Vicenza.",
+  "old": "Andrea Palladio was when the Olympic Theatre, which he had designed, was inaugurated in Vicenza.",
+  "new": "Andrea Palladio was when the Olympic Theatre he had designed was inaugurated in Vicenza.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Andrea Palladio died in 1580, so the 1585 inauguration of his theatre was posthumous.",
+  "subj": null,
+  "tags": [
+   "arts",
+   "engineering"
+  ]
+ },
+ {
+  "id": 147,
+  "stratum": "posthumous",
+  "name": "Enver Hoxha",
+  "year": 1991,
+  "text": "In the Albanian capital Tirana, a gigantic statue of Albania's long-time leader, Enver Hoxha, is brought down by mobs of angry protesters.",
+  "old": "Enver Hoxha was when a gigantic statue of him was brought down by mobs of protesters in the Albanian capital Tirana.",
+  "new": "Enver Hoxha was when mobs of angry protesters brought down a gigantic statue of him, Albania's long-time leader, in the Albanian capital Tirana.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Enver Hoxha died in 1985, so the 1991 toppling of his statue was posthumous.",
+  "subj": null,
+  "tags": [
+   "politics",
+   "social"
+  ]
+ },
+ {
+  "id": 538,
+  "stratum": "ancient",
+  "name": "Marcus Aurelius",
+  "year": 173,
+  "text": "Marcomannic Wars: The Roman army in Moravia is encircled by the Quadi, who have broken the peace treaty (171). In a violent thunderstorm emperor Marcus Aurelius defeats and subdues them in the so-called \"miracle of the rain\".",
+  "old": "Emperor Marcus Aurelius was when, during the Marcomannic Wars, he defeated and subdued the Quadi in what became known as the \"miracle of the rain\".",
+  "new": "Emperor Marcus Aurelius was when he defeated and subdued the Quadi in a violent thunderstorm during the Marcomannic Wars, in the so-called \"miracle of the rain\". The Quadi had broken the peace treaty of 171 and encircled the Roman army in Moravia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 177,
+  "stratum": "ancient",
+  "name": "Theodosius II",
+  "year": 425,
+  "text": "The University of Constantinople is founded by Emperor Theodosius II at the urging of his wife Aelia Eudocia.",
+  "old": "Emperor Theodosius II was when he founded the University of Constantinople at the urging of his wife, Aelia Eudocia.",
+  "new": "Emperor Theodosius II was when he founded the University of Constantinople at the urging of his wife Aelia Eudocia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "education",
+   "royalty"
+  ]
+ },
+ {
+  "id": 170,
+  "stratum": "ancient",
+  "name": "Valentinian I",
+  "year": 364,
+  "text": "Valentinian I is proclaimed Roman Emperor.",
+  "old": "Valentinian I was when he was proclaimed Roman Emperor.",
+  "new": "Valentinian I was when he was proclaimed Roman Emperor.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 265,
+  "stratum": "embedded_name",
+  "name": "Louis Armstrong",
+  "year": 1967,
+  "text": "Delta Air Lines Flight 9877 crashes at Louis Armstrong New Orleans International Airport, killing 19.",
+  "old": "Louis Armstrong was when Delta Air Lines Flight 9877 crashed at the New Orleans International Airport bearing his name, killing 19.",
+  "new": "Louis Armstrong was when Delta Air Lines Flight 9877 crashed at Louis Armstrong New Orleans International Airport, killing 19.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Louis Armstrong appears only in the airport's name; he had no part in the crash.",
+  "subj": null,
+  "tags": [
+   "disaster"
+  ]
+ },
+ {
+  "id": 267,
+  "stratum": "random",
+  "name": "Oliver Cromwell",
+  "year": 1657,
+  "text": "The Long Parliament presents the Humble Petition and Advice offering Oliver Cromwell the British throne, which he eventually declines.",
+  "old": "Oliver Cromwell was when the Long Parliament presented the Humble Petition and Advice offering him the British throne, which he eventually declined.",
+  "new": "Oliver Cromwell was when the Long Parliament presented him with the Humble Petition and Advice, offering him the British throne. He eventually declined it.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 302,
+  "stratum": "short_text",
+  "name": "Benito Mussolini",
+  "year": 1939,
+  "text": "Benito Mussolini invades Albania.",
+  "old": "Benito Mussolini was when he invaded Albania.",
+  "new": "Benito Mussolini was when he invaded Albania.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 309,
+  "stratum": "ancient",
+  "name": "Septimius Severus",
+  "year": 193,
+  "text": "The distinguished soldier Septimius Severus is proclaimed emperor by the army in Illyricum.",
+  "old": "Septimius Severus was when, as a distinguished soldier, he was proclaimed emperor by the army in Illyricum.",
+  "new": "Septimius Severus was when, as a distinguished soldier, he was proclaimed emperor by the army in Illyricum.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 333,
+  "stratum": "random",
+  "name": "Abraham Lincoln",
+  "year": 1865,
+  "text": "President Abraham Lincoln dies after being shot the previous evening by actor John Wilkes Booth. Three hours later, Vice President Andrew Johnson is sworn in as president.",
+  "old": "President Abraham Lincoln was when he died after being shot the previous evening by actor John Wilkes Booth, and Vice President Andrew Johnson was sworn in as his successor.",
+  "new": "President Abraham Lincoln was when he died after being shot the previous evening by actor John Wilkes Booth. Three hours later, Vice President Andrew Johnson was sworn in as president.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 343,
+  "stratum": "short_text",
+  "name": "Marie Antoinette",
+  "year": 1770,
+  "text": "Marie Antoinette marries Louis XVI in a proxy wedding.",
+  "old": "Marie Antoinette was when she married Louis XVI in a proxy wedding.",
+  "new": "Marie Antoinette was when she married Louis XVI in a proxy wedding.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 807,
+  "stratum": "early_modern",
+  "name": "Tokugawa Ieyasu",
+  "year": 1600,
+  "text": "Battle of Gifu Castle: The eastern forces of Tokugawa Ieyasu defeat the western Japanese clans loyal to Toyotomi Hideyori, leading to the destruction of Gifu Castle and serving as a prelude to the Battle of Sekigahara.",
+  "old": "Tokugawa Ieyasu was when his eastern forces defeated the western Japanese clans loyal to Toyotomi Hideyori, destroying Gifu Castle in the process and setting the stage for the Battle of Sekigahara.",
+  "new": "Tokugawa Ieyasu was when his eastern forces defeated the western Japanese clans loyal to Toyotomi Hideyori at the Battle of Gifu Castle. The victory led to the destruction of Gifu Castle and served as a prelude to the Battle of Sekigahara.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 381,
+  "stratum": "random",
+  "name": "Benito Mussolini",
+  "year": 1945,
+  "text": "Benito Mussolini and his mistress Clara Petacci are shot dead by Walter Audisio, a member of the Italian resistance movement.",
+  "old": "Benito Mussolini was when he and his mistress Clara Petacci were shot dead by Walter Audisio, a member of the Italian resistance movement.",
+  "new": "Benito Mussolini was when he and his mistress Clara Petacci were shot dead by Walter Audisio, a member of the Italian resistance movement.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 411,
+  "stratum": "random",
+  "name": "Edward III of England",
+  "year": 1360,
+  "text": "Treaty of Brétigny drafted between King Edward III of England and King John II of France (the Good).",
+  "old": "King Edward III of England was when the Treaty of Brétigny was drafted between him and King John II of France, called the Good.",
+  "new": "King Edward III of England was when the Treaty of Brétigny was drafted between him and King John II of France (the Good).",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 422,
+  "stratum": "medieval",
+  "name": "Richard I of England",
+  "year": 1191,
+  "text": "Richard I of England marries Berengaria of Navarre in Cyprus; she is crowned Queen consort of England the same day.",
+  "old": "Richard I of England was when he married Berengaria of Navarre in Cyprus; she was crowned Queen consort of England that same day.",
+  "new": "Richard I of England was when he married Berengaria of Navarre in Cyprus. She was crowned Queen consort of England the same day.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 439,
+  "stratum": "short_text",
+  "name": "Thomas More",
+  "year": 1532,
+  "text": "Sir Thomas More resigns as Lord Chancellor of England.",
+  "old": "Sir Thomas More was when he resigned as Lord Chancellor of England.",
+  "new": "Sir Thomas More was when he resigned as Lord Chancellor of England.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "law"
+  ]
+ },
+ {
+  "id": 446,
+  "stratum": "extended_latin",
+  "name": "Muhammad Ali",
+  "year": 1805,
+  "text": "Muhammad Ali becomes Wāli of Egypt.",
+  "old": "Muhammad Ali was when he became Wāli of Egypt.",
+  "new": "Muhammad Ali was when he became Wāli of Egypt.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "This 1805 event is about Muhammad Ali of Egypt; check the matched person is not the boxer Muhammad Ali.",
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 465,
+  "stratum": "nbsp_symbols",
+  "name": "Abraham Lincoln",
+  "year": 1862,
+  "text": "U.S. President Abraham Lincoln signs the Homestead Act into law, opening eighty-four million acres (340,000 km2) of public land to settlers.",
+  "old": "Abraham Lincoln was when he signed the Homestead Act into law, opening eighty-four million acres of public land to settlers.",
+  "new": "President Abraham Lincoln was when he signed the Homestead Act into law, opening eighty-four million acres (340,000 km2) of public land to settlers.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law",
+   "politics",
+   "economics"
+  ]
+ },
+ {
+  "id": 475,
+  "stratum": "medieval",
+  "name": "Girolamo Savonarola",
+  "year": 1498,
+  "text": "Girolamo Savonarola is burned at the stake in Florence, Italy.",
+  "old": "Girolamo Savonarola was when he was burned at the stake in Florence, Italy.",
+  "new": "Girolamo Savonarola was when he was burned at the stake in Florence, Italy.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "law"
+  ]
+ },
+ {
+  "id": 511,
+  "stratum": "short_text",
+  "name": "Charles Baudelaire",
+  "year": 1857,
+  "text": "Charles Baudelaire's Les Fleurs du mal is published.",
+  "old": "Charles Baudelaire was when his work Les Fleurs du mal was published.",
+  "new": "Charles Baudelaire was when his Les Fleurs du mal was published.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "arts"
+  ]
+ },
+ {
+  "id": 553,
+  "stratum": "random",
+  "name": "Martin Luther",
+  "year": 1525,
+  "text": "Martin Luther marries Katharina von Bora, against the celibacy rule decreed by the Roman Catholic Church for priests and nuns.",
+  "old": "Martin Luther was when he married Katharina von Bora, defying the celibacy rule decreed by the Roman Catholic Church for priests.",
+  "new": "Martin Luther was when he married Katharina von Bora, defying the celibacy rule the Roman Catholic Church decreed for priests and nuns.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "social"
+  ]
+ },
+ {
+  "id": 569,
+  "stratum": "posthumous",
+  "name": "Francisco Franco",
+  "year": 1977,
+  "text": "After the death of dictator Francisco Franco in 1975, the first democratic elections take place in Spain.",
+  "old": "Francisco Franco was when, following his death as dictator in 1975, the first democratic elections took place in Spain.",
+  "new": "Francisco Franco was when the first democratic elections took place in Spain, following the dictator's death in 1975.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Franco had died in 1975; the event happened after his death.",
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 560,
+  "stratum": "multi_person_verbs",
+  "name": "Kublai Khan",
+  "year": 1287,
+  "text": "Kublai Khan defeats the force of Nayan and other traditionalist Borjigin princes in East Mongolia and Manchuria.",
+  "old": "Kublai Khan was when he defeated the force of Nayan and other traditionalist Borjigin princes in East Mongolia and Manchuria.",
+  "new": "Kublai Khan was when he defeated the force of Nayan and other traditionalist Borjigin princes in East Mongolia and Manchuria.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 588,
+  "stratum": "multi_person_verbs",
+  "name": "Ronald Reagan",
+  "year": 1982,
+  "text": "John Hinckley is found not guilty by reason of insanity for the attempted assassination of U.S. President Ronald Reagan.",
+  "old": "Ronald Reagan was when John Hinckley, who attempted his assassination, was found not guilty by reason of insanity.",
+  "new": "President Ronald Reagan was when John Hinckley was found not guilty by reason of insanity for his attempted assassination.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": "John Hinckley",
+  "tags": [
+   "law",
+   "politics"
+  ]
+ },
+ {
+  "id": 622,
+  "stratum": "random",
+  "name": "Guglielmo Marconi",
+  "year": 1897,
+  "text": "British-Italian engineer Guglielmo Marconi obtains a patent for radio in London.",
+  "old": "British-Italian engineer Guglielmo Marconi was when he obtained a patent for radio in London.",
+  "new": "Guglielmo Marconi was when, as a British-Italian engineer, he obtained a patent for radio in London.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "technology",
+   "science"
+  ]
+ },
+ {
+  "id": 632,
+  "stratum": "random",
+  "name": "Ronald Reagan",
+  "year": 1982,
+  "text": "Space Shuttle program: Columbia lands at Edwards Air Force Base at the end of the program's final test flight, STS-4. President Ronald Reagan declares the Space Shuttle to be operational.",
+  "old": "President Ronald Reagan was when the Space Shuttle Columbia landed at Edwards Air Force Base at the end of the program's final test flight, STS-4, and he declared the Space Shuttle to be operational.",
+  "new": "President Ronald Reagan was when he declared the Space Shuttle operational. That day Columbia landed at Edwards Air Force Base at the end of STS-4, the Space Shuttle program's final test flight.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space",
+   "politics"
+  ]
+ },
+ {
+  "id": 630,
+  "stratum": "posthumous",
+  "name": "Muhammad Ali",
+  "year": 1887,
+  "text": "The founder of Pakistan, Quaid-i-Azam Muhammad Ali Jinnah, joins Sindh-Madrasa-tul-Islam, Karachi.",
+  "old": "Quaid-i-Azam Muhammad Ali Jinnah was when he joined Sindh-Madrasa-tul-Islam in Karachi.",
+  "new": "Muhammad Ali was when Quaid-i-Azam Muhammad Ali Jinnah, the founder of Pakistan, joined Sindh-Madrasa-tul-Islam in Karachi.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about Muhammad Ali Jinnah, not Muhammad Ali.",
+  "subj": null,
+  "tags": [
+   "education",
+   "politics"
+  ]
+ },
+ {
+  "id": 738,
+  "stratum": "early_modern",
+  "name": "Antonio Salieri",
+  "year": 1778,
+  "text": "The theatre La Scala in Milan is inaugurated with the première of Antonio Salieri's Europa riconosciuta.",
+  "old": "Antonio Salieri was when his opera Europa riconosciuta premiered at the inauguration of the La Scala theatre in Milan.",
+  "new": "Antonio Salieri was when his Europa riconosciuta premiered at the inauguration of the theatre La Scala in Milan.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "music",
+   "arts"
+  ]
+ },
+ {
+  "id": 727,
+  "stratum": "short_text",
+  "name": "Fidel Castro",
+  "year": 2006,
+  "text": "Fidel Castro hands over power to his brother, Raúl.",
+  "old": "Fidel Castro was when he handed over power to his brother Raúl.",
+  "new": "Fidel Castro was when he handed over power to his brother, Raúl.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 748,
+  "stratum": "early_modern",
+  "name": "George Washington",
+  "year": 1782,
+  "text": "George Washington orders the creation of the Badge of Military Merit to honor soldiers wounded in battle. It is later renamed to the more poetic Purple Heart.",
+  "old": "George Washington was when he ordered the creation of the Badge of Military Merit to honor soldiers wounded in battle, which was later renamed the Purple Heart.",
+  "new": "George Washington was when he ordered the creation of the Badge of Military Merit to honor soldiers wounded in battle. It was later renamed the more poetic Purple Heart.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 769,
+  "stratum": "early_modern",
+  "name": "Cardinal Richelieu",
+  "year": 1624,
+  "text": "The French king Louis XIII appoints Cardinal Richelieu as prime minister.",
+  "old": "Cardinal Richelieu was when the French king Louis XIII appointed him as prime minister.",
+  "new": "Cardinal Richelieu was when the French king Louis XIII appointed him prime minister.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "religion"
+  ]
+ },
+ {
+  "id": 776,
+  "stratum": "short_text",
+  "name": "Pope Sixtus IV",
+  "year": 1483,
+  "text": "Pope Sixtus IV consecrates the Sistine Chapel.",
+  "old": "Pope Sixtus IV was when he consecrated the Sistine Chapel.",
+  "new": "Pope Sixtus IV was when he consecrated the Sistine Chapel.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "arts"
+  ]
+ },
+ {
+  "id": 763,
+  "stratum": "ancient",
+  "name": "Constantius II",
+  "year": 355,
+  "text": "Claudius Silvanus, accused of treason, proclaims himself Roman Emperor against Constantius II.",
+  "old": "Constantius II was when Claudius Silvanus, accused of treason, proclaimed himself Roman Emperor against him.",
+  "new": "Constantius II was when Claudius Silvanus, accused of treason, proclaimed himself Roman Emperor against him.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": "Claudius Silvanus",
+  "tags": [
+   "politics",
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 802,
+  "stratum": "posthumous",
+  "name": "James Cook",
+  "year": 1780,
+  "text": "James Cook's ship HMS Resolution returns to England (Cook having been killed on Hawaii during the voyage).",
+  "old": "James Cook was when his ship HMS Resolution returned to England after he was killed on Hawaii during the voyage.",
+  "new": "James Cook was when his ship HMS Resolution returned to England, after he had been killed on Hawaii during the voyage.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Cook was already dead; his ship returned after his death.",
+  "subj": null,
+  "tags": [
+   "exploration"
+  ]
+ },
+ {
+  "id": 805,
+  "stratum": "random",
+  "name": "Salvador Allende",
+  "year": 1973,
+  "text": "The Congress of Chile votes in favour of a resolution condemning President Salvador Allende's government and demands that he resign or else be unseated through force and new elections.",
+  "old": "Salvador Allende was when the Congress of Chile voted to condemn his government and demanded he resign or be unseated through force and new elections.",
+  "new": "President Salvador Allende was when the Congress of Chile voted for a resolution condemning his government. It demanded that he resign or else be unseated through force and new elections.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 873,
+  "stratum": "medieval",
+  "name": "James I of Aragon",
+  "year": 1229,
+  "text": "Battle of Portopí: The Aragonese army under the command of James I of Aragon disembarks at Santa Ponça, Mallorca, with the purpose of conquering the island.",
+  "old": "James I of Aragon was when he commanded the Aragonese army to disembark at Santa Ponça, Mallorca, with the purpose of conquering the island in the Battle of Portopí.",
+  "new": "James I of Aragon was when he led the Aragonese army ashore at Santa Ponça, Mallorca, intending to conquer the island, in the Battle of Portopí.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 885,
+  "stratum": "nbsp_symbols",
+  "name": "Charles Darwin",
+  "year": 1835,
+  "text": "HMS Beagle, with Charles Darwin aboard, reaches the Galápagos Islands. The ship lands at Chatham or San Cristobal, the easternmost of the archipelago.",
+  "old": "Charles Darwin was when HMS Beagle, carrying him, reached the Galápagos Islands, landing at Chatham or San Cristobal, the easternmost of the archipelago.",
+  "new": "Charles Darwin was when HMS Beagle, with him aboard, reached the Galápagos Islands. The ship landed at Chatham or San Cristobal, the easternmost of the archipelago.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "science",
+   "exploration"
+  ]
+ },
+ {
+  "id": 912,
+  "stratum": "medieval",
+  "name": "James I of Aragon",
+  "year": 1238,
+  "text": "King James I of Aragon conquers Valencia from the Moors. Shortly thereafter, he proclaims himself king of Valencia.",
+  "old": "King James I of Aragon was when he conquered Valencia from the Moors and proclaimed himself king of Valencia.",
+  "new": "King James I of Aragon was when he conquered Valencia from the Moors. Shortly afterwards, he proclaimed himself king of Valencia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 916,
+  "stratum": "early_modern",
+  "name": "Suleiman the Magnificent",
+  "year": 1520,
+  "text": "Suleiman the Magnificent is proclaimed sultan of the Ottoman Empire.",
+  "old": "Suleiman the Magnificent was when he was proclaimed sultan of the Ottoman Empire.",
+  "new": "Suleiman the Magnificent was when he was proclaimed sultan of the Ottoman Empire.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 923,
+  "stratum": "nonwestern_kw",
+  "name": "Theodosius I",
+  "year": 382,
+  "text": "Roman Emperor Theodosius I concludes a peace treaty with the Goths and settles them in the Balkans.",
+  "old": "Roman Emperor Theodosius I was when he concluded a peace treaty with the Goths and settled them in the Balkans.",
+  "new": "Roman Emperor Theodosius I was when he concluded a peace treaty with the Goths and settled them in the Balkans.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 961,
+  "stratum": "posthumous",
+  "name": "Huldrych Zwingli",
+  "year": 1534,
+  "text": "Anti-Catholic posters appear in Paris and other cities supporting Huldrych Zwingli's position on the Mass.",
+  "old": "Huldrych Zwingli was when anti-Catholic posters appeared in Paris and other cities supporting his position on the Mass.",
+  "new": "Huldrych Zwingli was when anti-Catholic posters supporting his position on the Mass appeared in Paris and other cities.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Zwingli had died in 1531, before this event.",
+  "subj": null,
+  "tags": [
+   "religion"
+  ]
+ },
+ {
+  "id": 955,
+  "stratum": "facts_flag",
+  "name": "John F. Kennedy",
+  "year": 1962,
+  "text": "Cuban Missile Crisis begins: U.S. President John F. Kennedy is informed of photos taken on October 14 by a U-2 showing nuclear missiles (the crisis will last for 13 days starting from this point).",
+  "old": "U.S. President John F. Kennedy was when he was informed of photos showing nuclear missiles, beginning the Cuban Missile Crisis.",
+  "new": "President John F. Kennedy was when he was informed of photos taken on October 14 by a U-2 showing nuclear missiles. This began the Cuban Missile Crisis, which lasted 13 days from that point.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 980,
+  "stratum": "ancient",
+  "name": "Valentinian III",
+  "year": 425,
+  "text": "Valentinian III is elevated as Roman emperor at the age of six.",
+  "old": "Valentinian III was when he was elevated as Roman emperor at the age of six.",
+  "new": "Valentinian III was when he was elevated as Roman emperor at the age of six.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1032,
+  "stratum": "random",
+  "name": "Ronald Reagan",
+  "year": 1980,
+  "text": "Ronald Reagan is elected as the 40th President of the United States, defeating incumbent Jimmy Carter.",
+  "old": "Ronald Reagan was when he was elected the 40th President of the United States, defeating incumbent Jimmy Carter.",
+  "new": "Ronald Reagan was when he was elected the 40th President of the United States, defeating incumbent Jimmy Carter.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1071,
+  "stratum": "early_modern",
+  "name": "Henry VIII of England",
+  "year": 1511,
+  "text": "Henry VIII of England concludes the Treaty of Westminster, a pledge of mutual aid against the French, with Ferdinand II of Aragon.",
+  "old": "Henry VIII of England was when he concluded the Treaty of Westminster with Ferdinand II of Aragon, a pledge of mutual aid against the French.",
+  "new": "King Henry VIII of England was when he concluded the Treaty of Westminster with Ferdinand II of Aragon, a pledge of mutual aid against the French.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty",
+   "military"
+  ]
+ },
+ {
+  "id": 479,
+  "stratum": "format_style",
+  "name": "Simón Bolívar",
+  "year": 1813,
+  "text": "South American independence leader Simón Bolívar enters Mérida, leading the invasion of Venezuela, and is proclaimed El Libertador (\"The Liberator\").",
+  "old": "South American independence leader Simón Bolívar was when he entered Mérida, leading the invasion of Venezuela, and was proclaimed El Libertador (The Liberator).",
+  "new": "Simón Bolívar was when, as a South American independence leader, he entered Mérida while leading the invasion of Venezuela. He was proclaimed El Libertador, \"The Liberator\".",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 492,
+  "stratum": "posthumous",
+  "name": "John F. Kennedy",
+  "year": 1967,
+  "text": "The U.S. Navy aircraft carrier USS John F. Kennedy is launched by Jacqueline Kennedy and her daughter Caroline.",
+  "old": "John F. Kennedy was when the U.S. Navy aircraft carrier bearing his name was launched by his wife Jacqueline Kennedy and their daughter Caroline.",
+  "new": "John F. Kennedy was when the U.S. Navy aircraft carrier USS John F. Kennedy was launched by Jacqueline Kennedy and her daughter Caroline.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "John F. Kennedy was already dead; the event is the launch of a ship named after him.",
+  "subj": "Jacqueline Kennedy",
+  "tags": [
+   "military",
+   "engineering"
+  ]
+ },
+ {
+  "id": 1133,
+  "stratum": "latin1_accents",
+  "name": "Napoleon Bonaparte",
+  "year": 1852,
+  "text": "Louis-Napoléon Bonaparte becomes Emperor of the French as Napoleon III.",
+  "old": "Louis-Napoléon Bonaparte was when he became Emperor of the French as Napoleon III.",
+  "new": "Napoleon Bonaparte was when Louis-Napoléon Bonaparte became Emperor of the French as Napoleon III.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about Louis-Napoléon Bonaparte (Napoleon III), not Napoleon Bonaparte.",
+  "subj": "Louis-Napoléon Bonaparte",
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 1151,
+  "stratum": "latin1_accents",
+  "name": "Louis the Stammerer",
+  "year": 877,
+  "text": "Louis the Stammerer (son of Charles the Bald) is crowned king of the West Frankish Kingdom at Compiègne.",
+  "old": "Louis the Stammerer was when he was crowned king of the West Frankish Kingdom at Compiègne.",
+  "new": "Louis the Stammerer was when, as the son of Charles the Bald, he was crowned king of the West Frankish Kingdom at Compiègne.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1165,
+  "stratum": "nbsp_symbols",
+  "name": "Guglielmo Marconi",
+  "year": 1901,
+  "text": "Guglielmo Marconi receives the first transatlantic radio signal (the letter \"S\" [•••] in Morse Code), at Signal Hill in St John's, Newfoundland.",
+  "old": "Guglielmo Marconi was when he received the first transatlantic radio signal—the letter S in Morse code—at Signal Hill in Saint John's, Newfoundland.",
+  "new": "Guglielmo Marconi was when he received the first transatlantic radio signal at Signal Hill in St John's, Newfoundland. The signal was the letter \"S\" (•••) in Morse Code.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "technology",
+   "science"
+  ]
+ },
+ {
+  "id": 1175,
+  "stratum": "random",
+  "name": "Oliver Cromwell",
+  "year": 1653,
+  "text": "English Interregnum: The Protectorate: Oliver Cromwell becomes Lord Protector of the Commonwealth of England, Scotland and Ireland.",
+  "old": "Oliver Cromwell was when he became Lord Protector of the Commonwealth of England, Scotland, and Ireland.",
+  "new": "Oliver Cromwell was when he became Lord Protector of the Commonwealth of England, Scotland and Ireland, beginning the Protectorate during the English Interregnum.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1182,
+  "stratum": "posthumous",
+  "name": "Franz Schubert",
+  "year": 1865,
+  "text": "First performance of the Unfinished Symphony by Franz Schubert.",
+  "old": "Franz Schubert was when the Unfinished Symphony was performed for the first time.",
+  "new": "Franz Schubert was when his Unfinished Symphony was performed for the first time.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Franz Schubert was already dead; this is a posthumous premiere of his work.",
+  "subj": null,
+  "tags": [
+   "music"
+  ]
+ },
+ {
+  "id": 1184,
+  "stratum": "cjk",
+  "name": "Kublai Khan",
+  "year": 1271,
+  "text": "Kublai Khan renames his empire \"Yuan\" (元 yuán), officially marking the start of the Yuan dynasty of Mongolia and China.",
+  "old": "Kublai Khan was when he renamed his empire Yuan, officially marking the start of the Yuan dynasty of Mongolia and China.",
+  "new": "Kublai Khan was when he renamed his empire \"Yuan\" (元 yuán), officially marking the start of the Yuan dynasty of Mongolia and China.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1186,
+  "stratum": "medieval",
+  "name": "Henry II of England",
+  "year": 1154,
+  "text": "Henry II of England is crowned at Westminster Abbey.",
+  "old": "Henry II of England was when he was crowned at Westminster Abbey.",
+  "new": "King Henry II of England was when he was crowned at Westminster Abbey.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 1187,
+  "stratum": "random",
+  "name": "George Washington",
+  "year": 1777,
+  "text": "American Revolutionary War: George Washington's Continental Army goes into winter quarters at Valley Forge, Pennsylvania.",
+  "old": "George Washington was when his Continental Army went into winter quarters at Valley Forge, Pennsylvania.",
+  "new": "General George Washington was when he led his Continental Army into winter quarters at Valley Forge, Pennsylvania, during the American Revolutionary War.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 1203,
+  "stratum": "extended_latin",
+  "name": "Lech Wałęsa",
+  "year": 1990,
+  "text": "Lech Wałęsa is elected President of Poland.",
+  "old": "Lech Wałęsa was when he was elected President of Poland.",
+  "new": "Lech Wałęsa was when he was elected President of Poland.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1208,
+  "stratum": "early_modern",
+  "name": "James Cook",
+  "year": 1777,
+  "text": "Kiritimati, also called Christmas Island, is discovered by James Cook.",
+  "old": "James Cook was when he discovered Kiritimati, also called Christmas Island.",
+  "new": "James Cook was when he discovered Kiritimati, also called Christmas Island.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "exploration"
+  ]
+ },
+ {
+  "id": 229,
+  "stratum": "ancient",
+  "name": "Commodus",
+  "year": 180,
+  "text": "Commodus becomes sole emperor of the Roman Empire at the age of eighteen, following the death of his father, Marcus Aurelius.",
+  "old": "Commodus was when he became sole emperor of the Roman Empire at the age of eighteen, following the death of his father, Marcus Aurelius.",
+  "new": "Commodus was when he became sole emperor of the Roman Empire at the age of eighteen, following the death of his father, Marcus Aurelius.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 741,
+  "stratum": "extended_latin",
+  "name": "Henry Kissinger",
+  "year": 1969,
+  "text": "Vietnam War: At the apartment of French intermediary Jean Sainteny in Paris, American representative Henry Kissinger and North Vietnamese representative Xuân Thuỷ begin secret peace negotiations. The negotiations will eventually fail.",
+  "old": "Henry Kissinger was when, at the apartment of French intermediary Jean Sainteny in Paris, he and North Vietnamese representative Xuân Thuỷ began secret peace negotiations that would eventually fail.",
+  "new": "Henry Kissinger was when, as the American representative, he began secret peace negotiations with North Vietnamese representative Xuân Thuỷ during the Vietnam War. They met at the apartment of French intermediary Jean Sainteny in Paris, and the negotiations eventually failed.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 760,
+  "stratum": "nonwestern_kw",
+  "name": "George Washington",
+  "year": 1835,
+  "text": "P. T. Barnum begins his career as a showman and circus entrepreneur by exhibiting Joice Heth, an octogenerian African slave whom he claims was George Washington's nursemaid.",
+  "old": "George Washington was when P. T. Barnum began his career as a showman and circus entrepreneur by exhibiting Joice Heth, an elderly African slave whom he claimed was his former nursemaid.",
+  "new": "George Washington was when P. T. Barnum began his career as a showman and circus entrepreneur by exhibiting Joice Heth. She was an octogenarian African slave whom Barnum claimed had been Washington's nursemaid.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "George Washington was already dead; the event is about P. T. Barnum.",
+  "subj": "P. T. Barnum",
+  "tags": [
+   "arts",
+   "social"
+  ]
+ },
+ {
+  "id": 587,
+  "stratum": "posthumous",
+  "name": "Eva Perón",
+  "year": 1978,
+  "text": "The original production of Tim Rice and Andrew Lloyd Webber's musical, Evita, based on the life of Eva Perón, opens at the Prince Edward Theatre, London.",
+  "old": "Eva Perón was when the original production of Tim Rice and Andrew Lloyd Webber's musical Evita, based on her life, opened at the Prince Edward Theatre in London.",
+  "new": "Eva Perón was when the original production of Evita, Tim Rice and Andrew Lloyd Webber's musical based on her life, opened at the Prince Edward Theatre, London.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Eva Perón was already dead; the event is a musical about her life opening.",
+  "subj": null,
+  "tags": [
+   "music",
+   "arts"
+  ]
+ },
+ {
+  "id": 862,
+  "stratum": "format_style",
+  "name": "George Washington",
+  "year": 1791,
+  "text": "Washington, D.C., the capital of the United States, is named after President George Washington.",
+  "old": "President George Washington was when Washington, D.C., the capital of the United States, was named after him.",
+  "new": "President George Washington was when Washington, D.C., the capital of the United States, was named after him.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "name repeated right after the hinge instead of a pronoun"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 820,
+  "stratum": "nonwestern_kw",
+  "name": "Suleiman the Magnificent",
+  "year": 1526,
+  "text": "Battle of Mohács: The Ottoman Turks led by Suleiman the Magnificent defeat and kill the last Jagiellonian king of Hungary and Bohemia.",
+  "old": "Suleiman the Magnificent was when he led the Ottoman Turks to victory at the Battle of Mohács, defeating and killing the last Jagiellonian king of Hungary and Bohemia.",
+  "new": "Suleiman the Magnificent was when he led the Ottoman Turks to victory at the Battle of Mohács, defeating and killing the last Jagiellonian king of Hungary and Bohemia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 976,
+  "stratum": "extended_latin",
+  "name": "Tokugawa Ieyasu",
+  "year": 1600,
+  "text": "Tokugawa Ieyasu defeats the leaders of rival Japanese clans in the Battle of Sekigahara and becomes shōgun of Japan.",
+  "old": "Tokugawa Ieyasu was when he defeated the leaders of rival Japanese clans at the Battle of Sekigahara and became shōgun of Japan.",
+  "new": "Tokugawa Ieyasu was when he defeated the leaders of rival Japanese clans in the Battle of Sekigahara and became shōgun of Japan.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 1171,
+  "stratum": "extended_latin",
+  "name": "Antonín Dvořák",
+  "year": 1893,
+  "text": "Symphony No. 9 (\"From the New World\" a.k.a. the \"New World Symphony\") by Antonín Dvořák premieres in a public afternoon rehearsal at Carnegie Hall in New York City, followed by a concert premiere on the evening of December 16.",
+  "old": "Antonín Dvořák was when his Symphony No. 9, known as the New World Symphony, premiered at Carnegie Hall in New York City.",
+  "new": "Antonín Dvořák was when his Symphony No. 9, \"From the New World\" (also known as the \"New World Symphony\"), premiered in a public afternoon rehearsal at Carnegie Hall in New York City. Its concert premiere followed on the evening of December 16.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "music"
+  ]
+ },
+ {
+  "id": 929,
+  "stratum": "embedded_name",
+  "name": "Enrico Fermi",
+  "year": 1966,
+  "text": "A reactor at the Enrico Fermi Nuclear Generating Station near Detroit suffers a partial meltdown.",
+  "old": "Enrico Fermi was when a reactor at the nuclear generating station bearing his name near Detroit suffered a partial meltdown.",
+  "new": "Enrico Fermi was when a reactor at the Enrico Fermi Nuclear Generating Station near Detroit suffered a partial meltdown.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Enrico Fermi was already dead and appears only in the name of a power station.",
+  "subj": null,
+  "tags": [
+   "disaster",
+   "technology"
+  ]
+ },
+ {
+  "id": 724,
+  "stratum": "medieval",
+  "name": "Charles VII of France",
+  "year": 1451,
+  "text": "Jacques Cœur is arrested by order of Charles VII of France.",
+  "old": "King Charles VII of France was when he ordered the arrest of Jacques Cœur.",
+  "new": "King Charles VII of France was when he ordered the arrest of Jacques Cœur.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law",
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 1243,
+  "stratum": "random",
+  "name": "David Beatty",
+  "year": 1910,
+  "text": "Captain David Beatty is promoted to rear admiral, and becomes the youngest admiral in the Royal Navy (except for royal family members) since Horatio Nelson.",
+  "old": "Captain David Beatty was when he was promoted to rear admiral and became the youngest admiral in the Royal Navy, except for royal family members, since Horatio Nelson.",
+  "new": "Captain David Beatty was when he was promoted to rear admiral, becoming the youngest admiral in the Royal Navy since Horatio Nelson, except for royal family members.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 1265,
+  "stratum": "multi_person_verbs",
+  "name": "Anne of Cleves",
+  "year": 1540,
+  "text": "King Henry VIII of England marries Anne of Cleves.",
+  "old": "Anne of Cleves was when King Henry VIII of England married her.",
+  "new": "Anne of Cleves was when she married King Henry VIII of England.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 1282,
+  "stratum": "embedded_name",
+  "name": "William Pitt",
+  "year": 1799,
+  "text": "British Prime Minister William Pitt the Younger introduces an income tax of two shillings to the pound to raise funds for Great Britain's war effort in the Napoleonic Wars.",
+  "old": "British Prime Minister William Pitt the Younger was when he introduced an income tax of two shillings to the pound to raise funds for Great Britain's war effort in the Napoleonic Wars.",
+  "new": "William Pitt was when, as British Prime Minister, William Pitt the Younger introduced an income tax of two shillings to the pound. It raised funds for Great Britain's war effort in the Napoleonic Wars.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about William Pitt the Younger, not William Pitt.",
+  "subj": "William Pitt the Younger",
+  "tags": [
+   "economics",
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 1316,
+  "stratum": "nonwestern_kw",
+  "name": "Ellen Johnson Sirleaf",
+  "year": 2006,
+  "text": "Ellen Johnson Sirleaf is sworn in as Liberia's new president. She becomes Africa's first female elected head of state.",
+  "old": "Ellen Johnson Sirleaf was when she was sworn in as Liberia's new president and became Africa's first female elected head of state.",
+  "new": "Ellen Johnson Sirleaf was when she was sworn in as Liberia's new president. She became Africa's first female elected head of state.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1382,
+  "stratum": "embedded_name",
+  "name": "Choudhry Rahmat Ali",
+  "year": 1933,
+  "text": "The name Pakistan is coined by Choudhry Rahmat Ali Khan and is accepted by Indian Muslims who then thereby adopted it further for the Pakistan Movement seeking independence.",
+  "old": "Choudhry Rahmat Ali was when he coined the name Pakistan, which was accepted by Indian Muslims and adopted for the Pakistan Movement seeking independence.",
+  "new": "Choudhry Rahmat Ali was when he coined the name Pakistan. Indian Muslims accepted it and adopted it further for the Pakistan Movement seeking independence.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Khan"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1383,
+  "stratum": "quotes_parens_numbers",
+  "name": "Rudolf Caracciola",
+  "year": 1938,
+  "text": "The World Land Speed Record on a public road is broken by Rudolf Caracciola in the Mercedes-Benz W125 Rekordwagen at a speed of 432.7 kilometres per hour (268.9 mph).",
+  "old": "Rudolf Caracciola was when he broke the World Land Speed Record on a public road in the Mercedes-Benz W125 Rekordwagen at a speed of 432.7 kilometres per hour (268.9 mph).",
+  "new": "Rudolf Caracciola was when he broke the World Land Speed Record on a public road, reaching 432.7 kilometres per hour (268.9 mph) in the Mercedes-Benz W125 Rekordwagen.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "sports",
+   "technology"
+  ]
+ },
+ {
+  "id": 1388,
+  "stratum": "nbsp_symbols",
+  "name": "Alvan Graham Clark",
+  "year": 1862,
+  "text": "Alvan Graham Clark discovers the white dwarf star Sirius B, a companion of Sirius, through an 18.5-inch (47 cm) telescope now located at Northwestern University.",
+  "old": "Alvan Graham Clark was when he discovered the white dwarf star Sirius B, a companion of Sirius, through an 18.5-inch telescope.",
+  "new": "Alvan Graham Clark was when he discovered the white dwarf star Sirius B, a companion of Sirius. He spotted it through an 18.5-inch (47 cm) telescope now located at Northwestern University.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "science"
+  ]
+ },
+ {
+  "id": 1407,
+  "stratum": "multi_person_verbs",
+  "name": "Alfredo Stroessner",
+  "year": 1989,
+  "text": "A military coup overthrows Alfredo Stroessner, dictator of Paraguay since 1954.",
+  "old": "Alfredo Stroessner was when a military coup overthrew him as dictator of Paraguay, a position he had held since 1954.",
+  "new": "Alfredo Stroessner was when he was overthrown by a military coup after ruling Paraguay as dictator since 1954.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 1410,
+  "stratum": "latin1_accents",
+  "name": "Hugo Chávez",
+  "year": 1992,
+  "text": "A coup d'état is led by Hugo Chávez against Venezuelan President Carlos Andrés Pérez.",
+  "old": "Hugo Chávez was when he led a coup d'état against Venezuelan President Carlos Andrés Pérez.",
+  "new": "Hugo Chávez was when he led a coup d'état against Venezuelan President Carlos Andrés Pérez.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 1435,
+  "stratum": "nonwestern_kw",
+  "name": "Ron Brown",
+  "year": 1989,
+  "text": "Ron Brown is elected chairman of the Democratic National Committee, becoming the first African American to lead a major American political party.",
+  "old": "Ron Brown was when he was elected chairman of the Democratic National Committee, becoming the first African American to lead a major American political party.",
+  "new": "Ron Brown was when he was elected chairman of the Democratic National Committee. He became the first African American to lead a major American political party.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "social"
+  ]
+ },
+ {
+  "id": 1451,
+  "stratum": "random",
+  "name": "Yuri Andropov",
+  "year": 1984,
+  "text": "Konstantin Chernenko succeeds the late Yuri Andropov as general secretary of the Communist Party of the Soviet Union.",
+  "old": "Yuri Andropov was when Konstantin Chernenko succeeded him as general secretary of the Communist Party of the Soviet Union.",
+  "new": "Yuri Andropov was when Konstantin Chernenko succeeded him as general secretary of the Communist Party of the Soviet Union following his death.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Yuri Andropov was already dead; the event is Konstantin Chernenko succeeding him.",
+  "subj": "Konstantin Chernenko",
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1496,
+  "stratum": "vietnamese",
+  "name": "Ngô Đình Diệm",
+  "year": 1957,
+  "text": "Ngô Đình Diệm of South Vietnam survives a communist shooting assassination attempt in Buôn Ma Thuột.",
+  "old": "Ngô Đình Diệm was when he survived a communist shooting assassination attempt in Buôn Ma Thuột.",
+  "new": "Ngô Đình Diệm was when he survived a communist shooting assassination attempt in Buôn Ma Thuột, South Vietnam.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1516,
+  "stratum": "vietnamese",
+  "name": "Ngô Đình Diệm",
+  "year": 1962,
+  "text": "Vietnam War: Two dissident Republic of Vietnam Air Force pilots bomb the Independence Palace in Saigon in a failed attempt to assassinate South Vietnam President Ngô Đình Diệm.",
+  "old": "Ngô Đình Diệm was when two dissident Republic of Vietnam Air Force pilots attempted to assassinate him by bombing the Independence Palace in Saigon.",
+  "new": "President Ngô Đình Diệm was when he survived a bombing of the Independence Palace in Saigon during the Vietnam War. Two dissident Republic of Vietnam Air Force pilots carried out the attack in a failed attempt to assassinate the South Vietnam leader.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 1538,
+  "stratum": "medieval",
+  "name": "Charles the Bold",
+  "year": 1476,
+  "text": "Burgundian Wars: The Old Swiss Confederacy hands Charles the Bold, Duke of Burgundy, a major defeat in the Battle of Grandson in Canton of Neuchâtel.",
+  "old": "Charles the Bold was when he suffered a major defeat at the hands of the Old Swiss Confederacy at the Battle of Grandson.",
+  "new": "Charles the Bold was when, as Duke of Burgundy, he suffered a major defeat at the hands of the Old Swiss Confederacy in the Battle of Grandson in Canton of Neuchâtel, during the Burgundian Wars.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 1554,
+  "stratum": "multi_person_verbs",
+  "name": "Patsy Cline",
+  "year": 1963,
+  "text": "American country music stars Patsy Cline, Hawkshaw Hawkins, Cowboy Copas and their pilot Randy Hughes are killed in a plane crash in Camden, Tennessee.",
+  "old": "Patsy Cline was when she, along with country music stars Hawkshaw Hawkins, Cowboy Copas, and pilot Randy Hughes, were killed in a plane crash in Camden, Tennessee.",
+  "new": "Patsy Cline was when she was killed in a plane crash in Camden, Tennessee, along with fellow American country music stars Hawkshaw Hawkins and Cowboy Copas and their pilot Randy Hughes.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "music",
+   "disaster"
+  ]
+ },
+ {
+  "id": 1559,
+  "stratum": "facts_flag",
+  "name": "Svetlana Alliluyeva",
+  "year": 1967,
+  "text": "Cold War: Joseph Stalin's daughter Svetlana Alliluyeva defects to the United States.",
+  "old": "Svetlana Alliluyeva was when she, the daughter of Joseph Stalin, defected to the United States.",
+  "new": "Svetlana Alliluyeva was when, as Joseph Stalin's daughter, she defected to the United States during the Cold War.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1562,
+  "stratum": "ancient",
+  "name": "Lucius Verus",
+  "year": 161,
+  "text": "Marcus Aurelius and L. Commodus (who changes his name to Lucius Verus) become joint emperors of Rome on the death of Antoninus Pius.",
+  "old": "Lucius Verus was when he became joint emperor of Rome with Marcus Aurelius upon the death of Antoninus Pius.",
+  "new": "Lucius Verus was when he and Marcus Aurelius became joint emperors of Rome on the death of Antoninus Pius. Previously known as L. Commodus, he changed his name to Lucius Verus.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1567,
+  "stratum": "medieval",
+  "name": "Alfonso VII",
+  "year": 1126,
+  "text": "Following the death of his mother, queen Urraca of León, Alfonso VII is proclaimed king of León.",
+  "old": "Alfonso VII was when, following the death of his mother, queen Urraca of León, he was proclaimed king of León.",
+  "new": "Alfonso VII was when he was proclaimed king of León following the death of his mother, Queen Urraca of León.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 1589,
+  "stratum": "vietnamese",
+  "name": "Zoran Đinđić",
+  "year": 2003,
+  "text": "Zoran Đinđić, Prime Minister of Serbia, is assassinated in Belgrade.",
+  "old": "Zoran Đinđić was when he, the Prime Minister of Serbia, was assassinated in Belgrade.",
+  "new": "Prime Minister Zoran Đinđić was when he was assassinated in Belgrade while serving as Prime Minister of Serbia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 1671,
+  "stratum": "latin1_accents",
+  "name": "Gustav IV Adolf of Sweden",
+  "year": 1809,
+  "text": "King Gustav IV Adolf of Sweden abdicates after a coup d'état.",
+  "old": "King Gustav IV Adolf of Sweden was when he abdicated after a coup d'état.",
+  "new": "King Gustav IV Adolf of Sweden was when he abdicated after a coup d'état.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1714,
+  "stratum": "random",
+  "name": "Matthew Henson",
+  "year": 1909,
+  "text": "Robert Peary and Matthew Henson become the first people to reach the North Pole; Peary's claim has been disputed because of failings in his navigational ability.",
+  "old": "Matthew Henson was when he and Robert Peary became the first people to reach the North Pole, though Peary's navigation has been disputed.",
+  "new": "Matthew Henson was when he and Robert Peary became the first people to reach the North Pole. Peary's claim has been disputed because of failings in his navigational ability.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "exploration"
+  ]
+ },
+ {
+  "id": 1786,
+  "stratum": "nonwestern_kw",
+  "name": "Charles VI",
+  "year": 1713,
+  "text": "With no living male heirs, Charles VI, Holy Roman Emperor, issues the Pragmatic Sanction of 1713 to ensure that Habsburg lands and the Austrian throne would be inheritable by a female; his daughter and successor, Maria Theresa, was not born until 1717.",
+  "old": "Charles VI was when, as Holy Roman Emperor with no living male heirs, he issued the Pragmatic Sanction of 1713 to ensure Habsburg lands and the Austrian throne would be inheritable by a female, allowing his daughter Maria Theresa to eventually succeed him.",
+  "new": "Charles VI was when, as Holy Roman Emperor with no living male heirs, he issued the Pragmatic Sanction of 1713 to make the Habsburg lands and the Austrian throne inheritable by a female. His daughter and successor, Maria Theresa, was not born until 1717.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "law",
+   "politics"
+  ]
+ },
+ {
+  "id": 1799,
+  "stratum": "embedded_name",
+  "name": "Luis García",
+  "year": 1993,
+  "text": "The Supreme Court in La Paz, Bolivia, sentences former dictator Luis García Meza to 30 years in jail without parole for murder, theft, fraud and violating the constitution.",
+  "old": "Luis García was when he was sentenced to 30 years in prison without parole by the Supreme Court in La Paz, Bolivia, for murder, theft, fraud, and violating the constitution.",
+  "new": "Luis García was when the Supreme Court in La Paz, Bolivia, sentenced former dictator Luis García Meza to 30 years in jail without parole for murder, theft, fraud and violating the constitution.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about Luis García Meza, not Luis García.",
+  "subj": "Luis García Meza",
+  "tags": [
+   "law",
+   "politics"
+  ]
+ },
+ {
+  "id": 1837,
+  "stratum": "facts_flag",
+  "name": "Eva Braun",
+  "year": 1945,
+  "text": "World War II: Adolf Hitler marries his longtime partner Eva Braun in a Berlin bunker and designates Admiral Karl Dönitz as his successor.",
+  "old": "Eva Braun was when she married Adolf Hitler in a Berlin bunker, and he designated Admiral Karl Dönitz as his successor.",
+  "new": "Eva Braun was when she married her longtime partner Adolf Hitler in a Berlin bunker during World War II. Hitler also designated Admiral Karl Dönitz as his successor.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 1910,
+  "stratum": "ancient",
+  "name": "Constantine the Great",
+  "year": 330,
+  "text": "Constantine the Great dedicates the much-expanded and rebuilt city of Byzantium, changing its name to New Rome and declaring it the new capital of the Eastern Roman Empire.",
+  "old": "Constantine the Great was when he dedicated the rebuilt city of Byzantium, renamed it New Rome, and declared it the new capital of the Eastern Roman Empire.",
+  "new": "Constantine the Great was when he dedicated the much-expanded and rebuilt city of Byzantium. He renamed it New Rome and declared it the new capital of the Eastern Roman Empire.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 1923,
+  "stratum": "early_modern",
+  "name": "Johan van Oldenbarnevelt",
+  "year": 1619,
+  "text": "Dutch statesman Johan van Oldenbarnevelt is executed in The Hague after being convicted of treason.",
+  "old": "Johan van Oldenbarnevelt was when he was executed in The Hague after being convicted of treason.",
+  "new": "Johan van Oldenbarnevelt was when, as a Dutch statesman, he was executed in The Hague after being convicted of treason.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law",
+   "politics"
+  ]
+ },
+ {
+  "id": 1955,
+  "stratum": "nonwestern_kw",
+  "name": "Constantine the Great",
+  "year": 332,
+  "text": "Emperor Constantine the Great announces free distributions of food to the citizens in Constantinople.",
+  "old": "Emperor Constantine the Great was when he announced free distributions of food to the citizens in Constantinople.",
+  "new": "Emperor Constantine the Great was when he announced free distributions of food to the citizens of Constantinople.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "economics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 1958,
+  "stratum": "medieval",
+  "name": "John II of Castile",
+  "year": 1445,
+  "text": "John II of Castile defeats the Infantes of Aragon at the First Battle of Olmedo.",
+  "old": "John II of Castile was when he defeated the Infantes of Aragon at the First Battle of Olmedo.",
+  "new": "John II of Castile was when he defeated the Infantes of Aragon at the First Battle of Olmedo.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 1984,
+  "stratum": "format_style",
+  "name": "François de Neufville",
+  "year": 1706,
+  "text": "John Churchill, 1st Duke of Marlborough, defeats a French army under Marshal François de Neufville, duc de Villeroy at the Battle of Ramillies.",
+  "old": "Marshal François de Neufville, duc de Villeroy was when his French army was defeated by John Churchill, 1st Duke of Marlborough at the Battle of Ramillies.",
+  "new": "Marshal François de Neufville was when, as duc de Villeroy, he led a French army to defeat at the Battle of Ramillies against John Churchill, 1st Duke of Marlborough.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 1995,
+  "stratum": "latin1_accents",
+  "name": "Leon Trotsky",
+  "year": 1940,
+  "text": "Acting on the orders of Soviet leader Joseph Stalin, NKVD agent Iosif Grigulevich orchestrates an unsuccessful assassination attempt on exiled Russian revolutionary Leon Trotsky in Coyoacán, Mexico.",
+  "old": "Leon Trotsky was when an NKVD agent, Iosif Grigulevich, acting on Stalin's orders, orchestrated an unsuccessful assassination attempt on him in Coyoacán, Mexico.",
+  "new": "Leon Trotsky was when, as an exiled Russian revolutionary in Coyoacán, Mexico, he survived an assassination attempt. NKVD agent Iosif Grigulevich orchestrated the unsuccessful attack on the orders of Soviet leader Joseph Stalin.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2001,
+  "stratum": "random",
+  "name": "John Spenkelink",
+  "year": 1979,
+  "text": "John Spenkelink, a convicted murderer, is executed in Florida; he is the first person to be executed in the state after the reintroduction of capital punishment in 1976.",
+  "old": "John Spenkelink was when he was executed in Florida, becoming the first person to be executed in the state after the reintroduction of capital punishment in 1976.",
+  "new": "John Spenkelink was when he was executed in Florida as a convicted murderer. He was the first person executed in the state after the reintroduction of capital punishment in 1976.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law"
+  ]
+ },
+ {
+  "id": 2004,
+  "stratum": "format_style",
+  "name": "Alfonso VII",
+  "year": 1135,
+  "text": "Alfonso VII of León and Castile is crowned in León Cathedral as Imperator totius Hispaniae (Emperor of all of Spain).",
+  "old": "Alfonso VII of León and Castile was when he was crowned in León Cathedral as Imperator totius Hispaniae, Emperor of all of Spain.",
+  "new": "Alfonso VII was when he was crowned in León Cathedral as Imperator totius Hispaniae, Emperor of all of Spain, as king of León and Castile.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 2014,
+  "stratum": "early_modern",
+  "name": "James Stanley",
+  "year": 1644,
+  "text": "English Civil War: Bolton Massacre by Royalist troops under the command of James Stanley, 7th Earl of Derby.",
+  "old": "James Stanley, 7th Earl of Derby, was when he led Royalist troops in the Bolton Massacre during the English Civil War.",
+  "new": "James Stanley was when, as the 7th Earl of Derby, he commanded the Royalist troops who carried out the Bolton Massacre during the English Civil War.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2146,
+  "stratum": "quotes_parens_numbers",
+  "name": "Mehmet Ali Ağca",
+  "year": 2000,
+  "text": "Italy pardons Mehmet Ali Ağca, the Turkish gunman who tried to kill Pope John Paul II in 1981.",
+  "old": "Mehmet Ali Ağca was when Italy pardoned him for his 1981 attempt to kill Pope John Paul II.",
+  "new": "Mehmet Ali Ağca was when Italy pardoned him. He was the Turkish gunman who had tried to kill Pope John Paul II in 1981.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law",
+   "religion"
+  ]
+ },
+ {
+  "id": 2170,
+  "stratum": "vietnamese",
+  "name": "Ngô Đình Diệm",
+  "year": 1963,
+  "text": "A day after South Vietnamese President Ngô Đình Diệm announced the Joint Communiqué to end the Buddhist crisis, a riot involving around 2,000 people breaks out. One person is killed.",
+  "old": "Ngô Đình Diệm was when, a day after he announced the Joint Communiqué to end the Buddhist crisis, a riot involving around 2,000 people broke out, killing one person.",
+  "new": "President Ngô Đình Diệm was when, a day after he announced the Joint Communiqué to end the Buddhist crisis in South Vietnam, a riot involving around 2,000 people broke out. One person was killed.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Vietnamese"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "religion",
+   "social"
+  ]
+ },
+ {
+  "id": 2214,
+  "stratum": "multi_person_verbs",
+  "name": "Jiang Zemin",
+  "year": 1989,
+  "text": "Jiang Zemin succeeds Zhao Ziyang to become the General Secretary of the Chinese Communist Party after the 1989 Tiananmen Square protests and massacre.",
+  "old": "Jiang Zemin was when he succeeded Zhao Ziyang to become the General Secretary of the Chinese Communist Party following the 1989 Tiananmen Square protests and massacre.",
+  "new": "Jiang Zemin was when he succeeded Zhao Ziyang as General Secretary of the Chinese Communist Party after the 1989 Tiananmen Square protests and massacre.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2243,
+  "stratum": "random",
+  "name": "Isabel Perón",
+  "year": 1974,
+  "text": "Vice President Isabel Perón assumes powers and duties as Acting President of Argentina, while her husband President Juan Perón is terminally ill.",
+  "old": "Vice President Isabel Perón was when she assumed powers and duties as Acting President of Argentina while her husband President Juan Perón was terminally ill.",
+  "new": "Vice President Isabel Perón was when she assumed the powers and duties of Acting President of Argentina while her husband, President Juan Perón, was terminally ill.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2300,
+  "stratum": "random",
+  "name": "Ratko Mladić",
+  "year": 1995,
+  "text": "In the Bosnian War, under the command of General Ratko Mladić, Serbia begins its attack on the Bosnian town of Srebrenica.",
+  "old": "General Ratko Mladić was when he commanded Serbian forces to begin their attack on the Bosnian town of Srebrenica during the Bosnian War.",
+  "new": "General Ratko Mladić was when Serbian forces under his command began their attack on the Bosnian town of Srebrenica during the Bosnian War.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2287,
+  "stratum": "vietnamese",
+  "name": "Minh Mạng",
+  "year": 1833,
+  "text": "Lê Văn Khôi along with 27 soldiers stage a mutiny taking over the Phiên An citadel, developing into the Lê Văn Khôi revolt against Emperor Minh Mạng.",
+  "old": "Emperor Minh Mạng was when Lê Văn Khôi and 27 soldiers staged a mutiny taking over the Phiên An citadel, developing into a full revolt against his rule.",
+  "new": "Emperor Minh Mạng was when Lê Văn Khôi and 27 soldiers staged a mutiny and took over the Phiên An citadel. It developed into the Lê Văn Khôi revolt against him.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2348,
+  "stratum": "short_text",
+  "name": "Alexander III",
+  "year": 1249,
+  "text": "Coronation of Alexander III as King of Scots.",
+  "old": "Alexander III was when he was crowned King of Scots.",
+  "new": "Alexander III was when he was crowned King of Scots.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 2400,
+  "stratum": "facts_flag",
+  "name": "Klaus Fuchs",
+  "year": 1950,
+  "text": "Cold War: In Philadelphia, Harry Gold pleads guilty to spying for the Soviet Union by passing secrets from atomic scientist Klaus Fuchs.",
+  "old": "Klaus Fuchs was when his atomic secrets were exposed as having been passed to the Soviet Union by Harry Gold, who pleaded guilty to espionage.",
+  "new": "Klaus Fuchs was when, during the Cold War, Harry Gold pleaded guilty in Philadelphia to spying for the Soviet Union by passing secrets from him, the atomic scientist.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": "Harry Gold",
+  "tags": [
+   "law",
+   "science",
+   "politics"
+  ]
+ },
+ {
+  "id": 2457,
+  "stratum": "format_style",
+  "name": "Syngman Rhee",
+  "year": 1953,
+  "text": "Cessation of hostilities is achieved in the Korean War when the United States, China, and North Korea sign an armistice agreement. Syngman Rhee, President of South Korea, refuses to sign but pledges to observe the armistice.",
+  "old": "President Syngman Rhee of South Korea was when he refused to sign the Korean War armistice agreement but pledged to observe it, following the cessation of hostilities.",
+  "new": "President Syngman Rhee was when he refused to sign the Korean War armistice signed by the United States, China and North Korea, but pledged to observe it. The agreement achieved a cessation of hostilities.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: South"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 2484,
+  "stratum": "latin1_accents",
+  "name": "Niki Lauda",
+  "year": 1976,
+  "text": "Niki Lauda has a severe accident that almost claims his life at the German Grand Prix at Nürburgring.",
+  "old": "Niki Lauda was when he had a severe accident that almost claimed his life at the German Grand Prix at Nürburgring.",
+  "new": "Niki Lauda was when he had a severe accident at the German Grand Prix at Nürburgring that almost claimed his life.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "sports"
+  ]
+ },
+ {
+  "id": 2502,
+  "stratum": "random",
+  "name": "Abd-ar-Rahman III",
+  "year": 939,
+  "text": "The Battle of Alhandic is fought between Ramiro II of León and Abd-ar-Rahman III at Zamora in the context of the Spanish Reconquista. The battle resulted in a victory for the Emirate of Córdoba.",
+  "old": "Abd-ar-Rahman III was when his Emirate of Córdoba won the Battle of Alhandic against Ramiro II of León at Zamora during the Spanish Reconquista.",
+  "new": "Abd-ar-Rahman III was when he fought Ramiro II of León at the Battle of Alhandic at Zamora during the Spanish Reconquista. The battle ended in victory for the Emirate of Córdoba.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2517,
+  "stratum": "random",
+  "name": "Takao Doi",
+  "year": 1985,
+  "text": "Takao Doi, Mamoru Mohri and Chiaki Mukai are chosen to be Japan's first astronauts.",
+  "old": "Takao Doi was when he was chosen, along with Chiaki Mukai and Mamoru Mohri, to be Japan's first astronauts.",
+  "new": "Takao Doi was when he, Mamoru Mohri and Chiaki Mukai were chosen to be Japan's first astronauts.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space",
+   "exploration"
+  ]
+ },
+ {
+  "id": 2541,
+  "stratum": "format_style",
+  "name": "Santiago de Liniers",
+  "year": 1806,
+  "text": "Santiago de Liniers, 1st Count of Buenos Aires re-takes the city of Buenos Aires, Argentina after the first British invasion.",
+  "old": "Santiago de Liniers, 1st Count of Buenos Aires was when he re-took the city of Buenos Aires, Argentina after the first British invasion.",
+  "new": "Santiago de Liniers was when, as the 1st Count of Buenos Aires, he retook the city of Buenos Aires, Argentina, after the first British invasion.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2551,
+  "stratum": "random",
+  "name": "Gustave Whitehead",
+  "year": 1901,
+  "text": "The first claimed powered flight, by Gustave Whitehead in his Number 21.",
+  "old": "Gustave Whitehead was when he made the first claimed powered flight in his aircraft Number 21.",
+  "new": "Gustave Whitehead was when he made the first claimed powered flight, in his Number 21.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "technology",
+   "engineering"
+  ]
+ },
+ {
+  "id": 2553,
+  "stratum": "multi_person_verbs",
+  "name": "Mohamed Morsi",
+  "year": 2013,
+  "text": "Egypt declares a state of emergency as security forces kill hundreds of demonstrators supporting former president Mohamed Morsi.",
+  "old": "Mohamed Morsi was when Egypt declared a state of emergency as security forces killed hundreds of demonstrators supporting him.",
+  "new": "Mohamed Morsi was when, as former president, he saw Egypt declare a state of emergency after security forces killed hundreds of demonstrators supporting him.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "social"
+  ]
+ },
+ {
+  "id": 2568,
+  "stratum": "embedded_name",
+  "name": "Gustavo Rojas Pinilla",
+  "year": 2010,
+  "text": "AIRES Flight 8250 crashes at Gustavo Rojas Pinilla International Airport in San Andrés, San Andrés y Providencia, Colombia, killing two people.",
+  "old": "Gustavo Rojas Pinilla was when AIRES Flight 8250 crashed at the international airport named after him in San Andrés, San Andrés y Providencia, Colombia, killing two people.",
+  "new": "Gustavo Rojas Pinilla was when AIRES Flight 8250 crashed at the airport named after him, Gustavo Rojas Pinilla International Airport in San Andrés, San Andrés y Providencia, Colombia, killing two people.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Name appears only in the airport's name; the person is not involved in the event.",
+  "subj": null,
+  "tags": [
+   "disaster"
+  ]
+ },
+ {
+  "id": 2579,
+  "stratum": "facts_flag",
+  "name": "William Lyon Mackenzie King",
+  "year": 1943,
+  "text": "World War II: First Québec Conference of Winston Churchill, Franklin D. Roosevelt, and William Lyon Mackenzie King begins.",
+  "old": "William Lyon Mackenzie King was when the First Québec Conference began with him, Winston Churchill, and Franklin D. Roosevelt.",
+  "new": "William Lyon Mackenzie King was when he began the First Québec Conference with Winston Churchill and Franklin D. Roosevelt during World War II.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 2601,
+  "stratum": "random",
+  "name": "Yue Fei",
+  "year": 1140,
+  "text": "Song dynasty general Yue Fei defeats an army led by Jin dynasty general Wuzhu at the Battle of Yancheng during the Jin-Song Wars.",
+  "old": "Yue Fei was when the Song dynasty general defeated an army led by Jin dynasty general Wuzhu at the Battle of Yancheng during the Jin-Song Wars.",
+  "new": "General Yue Fei was when, as a Song dynasty general, he defeated an army led by Jin dynasty general Wuzhu at the Battle of Yancheng during the Jin-Song Wars.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2602,
+  "stratum": "cjk",
+  "name": "Minamoto no Yoritomo",
+  "year": 1192,
+  "text": "Minamoto no Yoritomo becomes Sei-i Taishōgun and the de facto ruler of Japan. (Traditional Japanese date: the 12th day of the seventh month in the third year of the Kenkyū (建久) era).",
+  "old": "Minamoto no Yoritomo was when he became Sei-i Taishōgun and the de facto ruler of Japan.",
+  "new": "Minamoto no Yoritomo was when he became Sei-i Taishōgun and the de facto ruler of Japan. By the traditional Japanese calendar, it was the 12th day of the seventh month in the third year of the Kenkyū (建久) era.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2607,
+  "stratum": "facts_flag",
+  "name": "Henry VII",
+  "year": 1485,
+  "text": "The Battle of Bosworth Field occurs; King Richard III of England's death in battle marks the end of the reigning Plantagenet dynasty and the beginning of the Tudors under Henry VII.",
+  "old": "Henry VII was when the Battle of Bosworth Field ended the reigning Plantagenet dynasty and King Richard III's death marked the beginning of the Tudors under him.",
+  "new": "Henry VII was when the Battle of Bosworth Field began the reign of the Tudors under him. King Richard III of England died in the battle, ending the reigning Plantagenet dynasty.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 2623,
+  "stratum": "nonwestern_kw",
+  "name": "George Rogers Clark",
+  "year": 1781,
+  "text": "American Revolutionary War: A small force of Pennsylvania militia is ambushed and overwhelmed by an American Indian group, which forces George Rogers Clark to abandon his attempt to attack Detroit.",
+  "old": "George Rogers Clark was when an American Indian group ambushed and overwhelmed a small force of Pennsylvania militia, forcing him to abandon his attempt to attack Detroit during the American Revolutionary War.",
+  "new": "George Rogers Clark was when he was forced to abandon his attempt to attack Detroit during the American Revolutionary War. An American Indian group had ambushed and overwhelmed a small force of Pennsylvania militia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2643,
+  "stratum": "quotes_parens_numbers",
+  "name": "Won Gyun",
+  "year": 1597,
+  "text": "Jeongyu War: Battle of Chilcheollyang: A Japanese fleet of 500 ships destroys Joseon commander Won Gyun's fleet of 200 ships at Chilcheollyang.",
+  "old": "Won Gyun was when a Japanese fleet of 500 ships destroyed his Joseon fleet of 200 ships at Chilcheollyang during the Jeongyu War.",
+  "new": "Joseon commander Won Gyun was when a Japanese fleet of 500 ships destroyed his fleet of 200 ships at the Battle of Chilcheollyang, during the Jeongyu War.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2663,
+  "stratum": "extended_latin",
+  "name": "Ngô Đình Diệm",
+  "year": 1959,
+  "text": "A parcel bomb sent by Ngô Đình Nhu, younger brother and chief adviser of South Vietnamese President Ngô Đình Diệm, fails to kill King Norodom Sihanouk of Cambodia.",
+  "old": "Ngô Đình Diệm was when his brother Ngô Đình Nhu sent a parcel bomb that failed to kill King Norodom Sihanouk of Cambodia.",
+  "new": "South Vietnamese President Ngô Đình Diệm was when a parcel bomb sent by his younger brother and chief adviser, Ngô Đình Nhu, failed to kill King Norodom Sihanouk of Cambodia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": "Ngô Đình Nhu",
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2649,
+  "stratum": "long_text",
+  "name": "Ong Teng Cheong",
+  "year": 1993,
+  "text": "Singaporean presidential election: Former Deputy Prime Minister Ong Teng Cheong is elected President of Singapore. Although it is the first presidential election to be determined by popular vote, the allowed candidates consist only of Ong and a reluctant whom the government had asked to run to confer upon the election the semblance of an opposition.",
+  "old": "Ong Teng Cheong was when the former Deputy Prime Minister was elected President of Singapore in the first presidential election determined by popular vote.",
+  "new": "Ong Teng Cheong was when, as a former Deputy Prime Minister, he was elected President of Singapore. It was the first Singaporean presidential election decided by popular vote, but the only other allowed candidate was a reluctant one whom the government had asked to run to give the election the semblance of an opposition.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ],
+   [
+    "facts",
+    "missing from phrase: Although"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2654,
+  "stratum": "short_text",
+  "name": "Pope Paul II",
+  "year": 1464,
+  "text": "Pope Paul II succeeds Pope Pius II as the 211th pope.",
+  "old": "Pope Paul II was when he succeeded Pope Pius II as the 211th pope.",
+  "new": "Pope Paul II was when he succeeded Pope Pius II as the 211th pope.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion"
+  ]
+ },
+ {
+  "id": 2677,
+  "stratum": "extended_latin",
+  "name": "Emperor Meiji of Japan",
+  "year": 1867,
+  "text": "Mutsuhito, Emperor Meiji of Japan, marries Masako Ichijō, thereafter known as Empress Shōken.",
+  "old": "Emperor Meiji of Japan was when he married Masako Ichijō, thereafter known as Empress Shōken.",
+  "new": "Emperor Meiji of Japan was when, as Mutsuhito, he married Masako Ichijō, who was thereafter known as Empress Shōken.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 2687,
+  "stratum": "random",
+  "name": "Robert E. Lee",
+  "year": 1862,
+  "text": "American Civil War Maryland Campaign: General Robert E. Lee takes the Army of Northern Virginia, and the war, into the North.",
+  "old": "Robert E. Lee was when the General took the Army of Northern Virginia, and the war, into the North during the Maryland Campaign.",
+  "new": "General Robert E. Lee was when he took the Army of Northern Virginia, and the American Civil War, into the North in the Maryland Campaign.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2691,
+  "stratum": "nbsp_symbols",
+  "name": "Pierre Le Moyne d'Iberville",
+  "year": 1697,
+  "text": "War of the Grand Alliance : A French warship commanded by Captain Pierre Le Moyne d'Iberville defeated an English squadron at the Battle of Hudson's Bay.",
+  "old": "Pierre Le Moyne d'Iberville was when the French warship he commanded defeated an English squadron at the Battle of Hudson's Bay during the War of the Grand Alliance.",
+  "new": "Captain Pierre Le Moyne d'Iberville was when the French warship he commanded defeated an English squadron at the Battle of Hudson's Bay, during the War of the Grand Alliance.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "exploration"
+  ]
+ },
+ {
+  "id": 2705,
+  "stratum": "nonwestern_kw",
+  "name": "Henry Every",
+  "year": 1695,
+  "text": "Henry Every perpetrates one of the most profitable pirate raids in history with the capture of the Grand Mughal ship Ganj-i-Sawai. In response, Emperor Aurangzeb threatens to end all English trading in India.",
+  "old": "Henry Every was when he perpetrated one of the most profitable pirate raids in history, capturing the Grand Mughal ship Ganj-i-Sawai.",
+  "new": "Henry Every was when he carried out one of the most profitable pirate raids in history, capturing the Grand Mughal ship Ganj-i-Sawai. In response, Emperor Aurangzeb threatened to end all English trading in India.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "economics",
+   "exploration"
+  ]
+ },
+ {
+  "id": 2706,
+  "stratum": "extended_latin",
+  "name": "Stanisław August Poniatowski",
+  "year": 1764,
+  "text": "Election of Stanisław August Poniatowski as the last ruler of the Polish-Lithuanian Commonwealth.",
+  "old": "Stanisław August Poniatowski was when he was elected the last ruler of the Polish-Lithuanian Commonwealth.",
+  "new": "Stanisław August Poniatowski was when he was elected the last ruler of the Polish-Lithuanian Commonwealth.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 2721,
+  "stratum": "multi_person_verbs",
+  "name": "John the Fearless",
+  "year": 1419,
+  "text": "John the Fearless, Duke of Burgundy is assassinated by adherents of the Dauphin, the future Charles VII of France.",
+  "old": "John the Fearless, Duke of Burgundy was when he was assassinated by adherents of the Dauphin, the future Charles VII of France.",
+  "new": "John the Fearless was when, as Duke of Burgundy, he was assassinated by adherents of the Dauphin, the future Charles VII of France.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 2734,
+  "stratum": "format_style",
+  "name": "Ferdinand IV of Castile",
+  "year": 1297,
+  "text": "The Treaty of Alcañices, mediated by the pope, between the king Denis of Portugal and king Ferdinand IV of Castile defines the border between the two countries and establishes an alliance of friendship.",
+  "old": "King Ferdinand IV was when he signed the Treaty of Alcañices with King Denis of Portugal, which defined the border between the two countries and established an alliance of friendship.",
+  "new": "King Ferdinand IV of Castile was when he and King Denis of Portugal agreed the Treaty of Alcañices, mediated by the pope. It defined the border between the two countries and established an alliance of friendship.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": "opening names 'King Ferdinand IV', expected it to contain 'Ferdinand IV of Castile'",
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty",
+   "law"
+  ]
+ },
+ {
+  "id": 2748,
+  "stratum": "ancient",
+  "name": "Al-Hadi",
+  "year": 786,
+  "text": "\"Night of the three Caliphs\": Harun al-Rashid becomes the Abbasid caliph upon the death of his brother al-Hadi. Birth of Harun's son al-Ma'mun.",
+  "old": "Al-Hadi was when his brother Harun al-Rashid became the Abbasid caliph upon his death, and Harun's son al-Ma'mun was born.",
+  "new": "Al-Hadi was when he died and his brother Harun al-Rashid became the Abbasid caliph, on the \"Night of the three Caliphs\". Harun's son al-Ma'mun was born the same night.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Birth"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": "Harun al-Rashid",
+  "tags": [
+   "royalty",
+   "religion",
+   "politics"
+  ]
+ },
+ {
+  "id": 2769,
+  "stratum": "medieval",
+  "name": "Alfonso VII",
+  "year": 1111,
+  "text": "Highest Galician nobility led by Pedro Fróilaz de Traba and the bishop Diego Gelmírez crown Alfonso VII as \"King of Galicia\".",
+  "old": "Alfonso VII was when the highest Galician nobility led by Pedro Fróilaz de Traba and the bishop Diego Gelmírez crowned him as \"King of Galicia\".",
+  "new": "Alfonso VII was when the highest Galician nobility, led by Pedro Fróilaz de Traba and the bishop Diego Gelmírez, crowned him \"King of Galicia\".",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 2823,
+  "stratum": "facts_flag",
+  "name": "Samuel Huntington",
+  "year": 1779,
+  "text": "American Revolution: Samuel Huntington is elected President of the Continental Congress, succeeding John Jay.",
+  "old": "Samuel Huntington was when he was elected President of the Continental Congress, succeeding John Jay.",
+  "new": "Samuel Huntington was when he was elected President of the Continental Congress during the American Revolution, succeeding John Jay.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2871,
+  "stratum": "multi_person_verbs",
+  "name": "Malala Yousafzai",
+  "year": 2012,
+  "text": "Pakistani Taliban attempt to assassinate outspoken schoolgirl Malala Yousafzai.",
+  "old": "Malala Yousafzai, an outspoken schoolgirl, was when Pakistani Taliban attempted to assassinate her.",
+  "new": "Malala Yousafzai was when, as an outspoken schoolgirl, she survived an assassination attempt by the Pakistani Taliban.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "social",
+   "education",
+   "politics"
+  ]
+ },
+ {
+  "id": 2875,
+  "stratum": "random",
+  "name": "Sheikh Muszaphar Shukor",
+  "year": 2007,
+  "text": "Sheikh Muszaphar Shukor becomes the first Malaysian in space on board Soyuz TMA-11.",
+  "old": "Sheikh Muszaphar Shukor was when he became the first Malaysian in space aboard Soyuz TMA-11.",
+  "new": "Sheikh Muszaphar Shukor was when he became the first Malaysian in space, on board Soyuz TMA-11.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": 2933,
+  "stratum": "medieval",
+  "name": "Isabella I of Castile",
+  "year": 1469,
+  "text": "Ferdinand II of Aragon marries Isabella I of Castile, a marriage that paves the way to the unification of Aragon and Castile into a single country, Spain.",
+  "old": "Isabella I of Castile was when she married Ferdinand II of Aragon, a union that paved the way to the unification of Aragon and Castile into Spain.",
+  "new": "Isabella I of Castile was when she married Ferdinand II of Aragon. The marriage paved the way for the unification of Aragon and Castile into a single country, Spain.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 2935,
+  "stratum": "posthumous",
+  "name": "Mother Teresa",
+  "year": 2003,
+  "text": "Mother Teresa is beatified by Pope John Paul II.",
+  "old": "Mother Teresa was when she was beatified by Pope John Paul II.",
+  "new": "Mother Teresa was when she was beatified by Pope John Paul II.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Mother Teresa was already dead by 2003; the beatification is a posthumous honour.",
+  "subj": null,
+  "tags": [
+   "religion"
+  ]
+ },
+ {
+  "id": 2957,
+  "stratum": "nbsp_symbols",
+  "name": "Stephen Decatur",
+  "year": 1812,
+  "text": "War of 1812: The American frigate, USS United States, commanded by Stephen Decatur, captures the British frigate HMS Macedonian.",
+  "old": "Stephen Decatur was when he commanded the American frigate USS United States in capturing the British frigate HMS Macedonian during the War of 1812.",
+  "new": "Stephen Decatur was when the American frigate he commanded, USS United States, captured the British frigate HMS Macedonian during the War of 1812.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2960,
+  "stratum": "multi_person_verbs",
+  "name": "Payne Stewart",
+  "year": 1999,
+  "text": "A Learjet 35 crashes in Mina near Aberdeen, South Dakota, killing all six people on board, including PGA golfer Payne Stewart and golf course designer Bruce Borland.",
+  "old": "PGA golfer Payne Stewart was when a Learjet 35 crashed in Mina near Aberdeen, South Dakota, killing him and five others on board, including golf course designer Bruce Borland.",
+  "new": "Payne Stewart was when the PGA golfer died with golf course designer Bruce Borland and four others in a Learjet 35 crash in Mina, near Aberdeen, South Dakota. All six people on board were killed.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "sports",
+   "disaster"
+  ]
+ },
+ {
+  "id": 2995,
+  "stratum": "nonwestern_kw",
+  "name": "Agustín de Iturbide",
+  "year": 1822,
+  "text": "Emperor Agustín de Iturbide attempts to dissolve the Congress of the Mexican Empire.",
+  "old": "Emperor Agustín de Iturbide was when he attempted to dissolve the Congress of the Mexican Empire.",
+  "new": "Emperor Agustín de Iturbide was when he attempted to dissolve the Congress of the Mexican Empire.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2996,
+  "stratum": "long_text",
+  "name": "József Mindszenty",
+  "year": 1956,
+  "text": "Hungarian Revolution of 1956: A Revolutionary Headquarters is established in Hungary. Following Imre Nagy's announcement of October 30, banned non-Communist political parties are reformed, and the MDP is replaced by the MSZMP.  József Mindszenty is released from prison. The Soviet Politburo makes the decision to crush the Revolution.",
+  "old": "József Mindszenty was when he was released from prison during the Hungarian Revolution of 1956.",
+  "new": "József Mindszenty was when he was released from prison during the Hungarian Revolution of 1956. That day a Revolutionary Headquarters was established, banned non-Communist parties re-formed after Imre Nagy's announcement of October 30, and the MSZMP replaced the MDP. The Soviet Politburo decided to crush the Revolution.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Hungary, Following"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "religion"
+  ]
+ },
+ {
+  "id": 3008,
+  "stratum": "multi_person_verbs",
+  "name": "Mario Draghi",
+  "year": 2011,
+  "text": "Mario Draghi succeeds Jean-Claude Trichet and becomes the third president of the European Central Bank.",
+  "old": "Mario Draghi was when he became the third president of the European Central Bank, succeeding Jean-Claude Trichet.",
+  "new": "Mario Draghi was when he succeeded Jean-Claude Trichet to become the third president of the European Central Bank.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "economics",
+   "politics"
+  ]
+ },
+ {
+  "id": 3015,
+  "stratum": "format_style",
+  "name": "Olympe de Gouges",
+  "year": 1793,
+  "text": "French playwright, journalist and feminist Olympe de Gouges is guillotined.",
+  "old": "French playwright, journalist, and feminist Olympe de Gouges was when she was guillotined.",
+  "new": "Olympe de Gouges was when, as a French playwright, journalist and feminist, she was guillotined.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "social",
+   "law"
+  ]
+ },
+ {
+  "id": 3024,
+  "stratum": "nonwestern_kw",
+  "name": "Hara Takashi",
+  "year": 1921,
+  "text": "Japanese Prime Minister Hara Takashi is assassinated in Tokyo.",
+  "old": "Japanese Prime Minister Hara Takashi was when he was assassinated in Tokyo.",
+  "new": "Hara Takashi was when, as Japanese Prime Minister, he was assassinated in Tokyo.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 3030,
+  "stratum": "quotes_parens_numbers",
+  "name": "Susan B. Anthony",
+  "year": 1872,
+  "text": "Women's suffrage in the United States: In defiance of the law, suffragist Susan B. Anthony votes for the first time, and is later fined $100.",
+  "old": "Suffragist Susan B. Anthony was when she defied the law by voting for the first time and was later fined $100.",
+  "new": "Susan B. Anthony was when, as a suffragist fighting for women's suffrage in the United States, she voted for the first time in defiance of the law. She was later fined $100.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "social",
+   "politics",
+   "law"
+  ]
+ },
+ {
+  "id": 3042,
+  "stratum": "format_style",
+  "name": "Willi Stoph",
+  "year": 1989,
+  "text": "East German Prime Minister Willi Stoph, along with his entire cabinet, is forced to resign after huge anti-government protests.",
+  "old": "East German Prime Minister Willi Stoph was when he and his entire cabinet were forced to resign after massive anti-government protests.",
+  "new": "Prime Minister Willi Stoph was when he and his entire East German cabinet were forced to resign after huge anti-government protests.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 3043,
+  "stratum": "ancient",
+  "name": "Sayf al-Dawla",
+  "year": 960,
+  "text": "Battle of Andrassos: Byzantines under Leo Phokas the Younger score a crushing victory over the Hamdanid Emir of Aleppo, Sayf al-Dawla.",
+  "old": "Sayf al-Dawla was when he suffered a crushing defeat by Byzantine forces under Leo Phokas the Younger at the Battle of Andrassos.",
+  "new": "Sayf al-Dawla was when, as the Hamdanid Emir of Aleppo, he suffered a crushing defeat by the Byzantines under Leo Phokas the Younger at the Battle of Andrassos.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 3044,
+  "stratum": "vietnamese",
+  "name": "Trần Thánh Tông",
+  "year": 1278,
+  "text": "Trần Thánh Tông, the second emperor of the Trần dynasty, decides to pass the throne to his crown prince Trần Khâm and take up the post of Retired Emperor.",
+  "old": "Trần Thánh Tông was when he, the second emperor of the Trần dynasty, passed the throne to his crown prince Trần Khâm and became Retired Emperor.",
+  "new": "Trần Thánh Tông was when, as the second emperor of the Trần dynasty, he decided to pass the throne to his crown prince Trần Khâm and take up the post of Retired Emperor.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 3055,
+  "stratum": "extended_latin",
+  "name": "Władysław III",
+  "year": 1444,
+  "text": "Battle of Varna: The crusading forces of King Władysław III of Poland (aka Ulaszlo I of Hungary and Władysław III of Varna) are defeated by the Turks under Sultan Murad II and Władysław is killed.",
+  "old": "King Władysław III of Poland was when his crusading forces were defeated by the Turks under Sultan Murad II at the Battle of Varna, and he was killed.",
+  "new": "King Władysław III was when his crusading forces were defeated by the Turks under Sultan Murad II at the Battle of Varna, and he was killed. He was King of Poland, also known as Ulaszlo I of Hungary and Władysław III of Varna.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "royalty",
+   "religion"
+  ]
+ },
+ {
+  "id": 3107,
+  "stratum": "quotes_parens_numbers",
+  "name": "Alan Bean",
+  "year": 1969,
+  "text": "Apollo program: Apollo 12 astronauts Pete Conrad and Alan Bean land at Oceanus Procellarum (the \"Ocean of Storms\") and become the third and fourth humans to walk on the Moon.",
+  "old": "Alan Bean was when he and fellow astronaut Pete Conrad landed at Oceanus Procellarum and became the third and fourth humans to walk on the Moon.",
+  "new": "Alan Bean was when he and fellow Apollo 12 astronaut Pete Conrad landed at Oceanus Procellarum, the \"Ocean of Storms\". The two became the third and fourth humans to walk on the Moon, as part of the Apollo program.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space",
+   "exploration"
+  ]
+ },
+ {
+  "id": 3136,
+  "stratum": "random",
+  "name": "Miloš Jakeš",
+  "year": 1989,
+  "text": "After a week of mass protests against the Communist regime known as the Velvet Revolution, Miloš Jakeš and the entire Politburo of the Czechoslovak Communist Party resign from office.  This brings an effective end to Communist rule in Czechoslovakia.",
+  "old": "Miloš Jakeš was when he and the entire Politburo of the Czechoslovak Communist Party resigned from office following a week of mass protests, bringing an effective end to Communist rule in Czechoslovakia during the Velvet Revolution.",
+  "new": "Miloš Jakeš was when he and the entire Politburo of the Czechoslovak Communist Party resigned from office after a week of mass protests against the Communist regime known as the Velvet Revolution. This brought an effective end to Communist rule in Czechoslovakia.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 3146,
+  "stratum": "latin1_accents",
+  "name": "Elián González",
+  "year": 1999,
+  "text": "A five-year-old Cuban boy, Elián González, is rescued by fishermen while floating in an inner tube off the Florida coast.",
+  "old": "Five-year-old Elián González was when he was rescued by fishermen while floating in an inner tube off the Florida coast.",
+  "new": "Elián González was when, as a five-year-old Cuban boy, he was rescued by fishermen while floating in an inner tube off the Florida coast.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "social"
+  ]
+ },
+ {
+  "id": 3162,
+  "stratum": "ancient",
+  "name": "Emperor Taizong of Liao",
+  "year": 936,
+  "text": "Shi Jingtang is enthroned as the first emperor of the Later Jin by Emperor Taizong of Liao, following a revolt against Emperor Fei of Later Tang.",
+  "old": "Emperor Taizong of Liao was when he enthroned Shi Jingtang as the first emperor of the Later Jin following a revolt against Emperor Fei of Later Tang.",
+  "new": "Emperor Taizong of Liao was when he enthroned Shi Jingtang as the first emperor of the Later Jin, following a revolt against Emperor Fei of Later Tang.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty",
+   "politics"
+  ]
+ },
+ {
+  "id": 3217,
+  "stratum": "short_text",
+  "name": "Gustaf V of Sweden",
+  "year": 1907,
+  "text": "King Gustaf V of Sweden accedes to the Swedish throne.",
+  "old": "King Gustaf V was when he acceded to the Swedish throne.",
+  "new": "King Gustaf V of Sweden was when he acceded to the Swedish throne.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": "opening names 'King Gustaf V', expected it to contain 'Gustaf V of Sweden'",
+  "match": null,
+  "subj": null,
+  "tags": [
+   "royalty"
+  ]
+ },
+ {
+  "id": 3249,
+  "stratum": "early_modern",
+  "name": "Elizabeth Schuyler Hamilton",
+  "year": 1780,
+  "text": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York.",
+  "old": "Elizabeth Schuyler Hamilton was when she married Founding Father Alexander Hamilton at the Schuyler Mansion in Albany, New York.",
+  "new": "Elizabeth Schuyler Hamilton was when she married Founding Father Alexander Hamilton at the Schuyler Mansion in Albany, New York.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "social"
+  ]
+ },
+ {
+  "id": 3275,
+  "stratum": "embedded_name",
+  "name": "William Pitt",
+  "year": 1783,
+  "text": "William Pitt the Younger becomes the youngest Prime Minister of the United Kingdom at 24.",
+  "old": "William Pitt the Younger was when he became the youngest Prime Minister of the United Kingdom at 24.",
+  "new": "William Pitt was when William Pitt the Younger became the youngest Prime Minister of the United Kingdom, at 24.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "name repeated right after the hinge instead of a pronoun"
+   ]
+  ],
+  "old_hard": null,
+  "match": "Text is about William Pitt the Younger, not William Pitt.",
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 3305,
+  "stratum": "quotes_parens_numbers",
+  "name": "Anthony Wayne",
+  "year": 1793,
+  "text": "Northwest Indian War: General \"Mad Anthony\" Wayne and a 300 man detachment identify the site of St. Clair's 1791 defeat by the large number of unburied human remains at modern Fort Recovery, Ohio.",
+  "old": "General Mad Anthony Wayne was when he and a 300-man detachment identified the site of St. Clair's 1791 defeat by the large number of unburied remains at Fort Recovery, Ohio.",
+  "new": "General Anthony Wayne was when, during the Northwest Indian War, \"Mad Anthony\" and a 300-man detachment identified the site of St. Clair's 1791 defeat at modern Fort Recovery, Ohio, by the large number of unburied human remains.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 3315,
+  "stratum": "extended_latin",
+  "name": "Mehmet Ali Ağca",
+  "year": 1983,
+  "text": "Pope John Paul II visits Mehmet Ali Ağca in Rebibbia's prison and personally forgives him for the 1981 attack on him in St. Peter's Square.",
+  "old": "Mehmet Ali Ağca was when Pope John Paul II visited him in Rebibbia's prison and personally forgave him for the 1981 attack in St. Peter's Square.",
+  "new": "Mehmet Ali Ağca was when Pope John Paul II visited him in Rebibbia's prison and personally forgave him for the 1981 attack on the Pope in St. Peter's Square.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "law"
+  ]
+ },
+ {
+  "id": 3329,
+  "stratum": "nbsp_symbols",
+  "name": "Robert Falcon Scott",
+  "year": 1902,
+  "text": "The Discovery Expedition under Robert Falcon Scott attained a Farthest South at 82°17′S in Antarctica.",
+  "old": "Robert Falcon Scott was when his Discovery Expedition attained a Farthest South at 82°17′S in Antarctica.",
+  "new": "Robert Falcon Scott was when his Discovery Expedition attained a Farthest South of 82°17′S in Antarctica.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "exploration"
+  ]
+ },
+ {
+  "id": 744,
+  "stratum": "long_text",
+  "name": "Deng Xiaoping",
+  "year": 1966,
+  "text": "A group of red guards at Experimental High in Beijing, including Deng Rong and Liu Pingping, daughters of Deng Xiaoping and Liu Shaoqi respectively, beat the deputy vice principal, Bian Zhongyun, to death with sticks after accusing her of counter-revolutionary revisionism, producing one of the first fatalities of the Cultural Revolution.",
+  "old": "Deng Xiaoping was when red guards at Experimental High in Beijing, including his daughter Deng Rong, beat the deputy vice principal Bian Zhongyun to death with sticks, producing one of the first fatalities of the Cultural Revolution.",
+  "new": "Deng Xiaoping was when his daughter Deng Rong was among a group of red guards at Experimental High in Beijing, along with Liu Shaoqi's daughter Liu Pingping, who beat the deputy vice principal, Bian Zhongyun, to death with sticks. They had accused her of counter-revolutionary revisionism, and hers was one of the first fatalities of the Cultural Revolution.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Deng Xiaoping appears only as the father of Deng Rong; the event is not his action.",
+  "subj": null,
+  "tags": [
+   "politics",
+   "social",
+   "education"
+  ]
+ },
+ {
+  "id": 795,
+  "stratum": "format_style",
+  "name": "Winston Churchill",
+  "year": 1940,
+  "text": "World War II: British Prime Minister Winston Churchill makes the fourth of his famous wartime speeches, containing the line \"Never was so much owed by so many to so few\".",
+  "old": "British Prime Minister Winston Churchill was when he delivered the fourth of his famous wartime speeches, containing the line \"Never was so much owed by so many to so few.\"",
+  "new": "Winston Churchill was when, as British Prime Minister during World War II, he made the fourth of his famous wartime speeches, containing the line \"Never was so much owed by so many to so few\".",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": "phrase does not end with terminal punctuation",
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 1055,
+  "stratum": "short_text",
+  "name": "Tycho Brahe",
+  "year": 1572,
+  "text": "Tycho Brahe observes the supernova SN 1572.",
+  "old": "Tycho Brahe was when he observed the supernova SN 1572.",
+  "new": "Tycho Brahe was when he observed the supernova SN 1572.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "science"
+  ]
+ },
+ {
+  "id": 1211,
+  "stratum": "ancient",
+  "name": "Constantius II",
+  "year": 350,
+  "text": "Vetranio meets Constantius II at Naissus (Serbia) and is forced to abdicate his imperial title. Constantius allows him to live as a private citizen on a state pension.",
+  "old": "Constantius II was when he forced Vetranio to abdicate his imperial title at Naissus and allowed him to live as a private citizen on a state pension.",
+  "new": "Constantius II was when he met Vetranio at Naissus (Serbia) and forced him to abdicate his imperial title. Constantius allowed Vetranio to live as a private citizen on a state pension.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 176,
+  "stratum": "ancient",
+  "name": "Theodosius I",
+  "year": 380,
+  "text": "Edict of Thessalonica: Emperor Theodosius I and his co-emperors Gratian and Valentinian II declare their wish that all Roman citizens convert to Nicene Christianity.",
+  "old": "Emperor Theodosius I was when he and his co-emperors Gratian and Valentinian II declared their wish that all Roman citizens convert to Nicene Christianity.",
+  "new": "Emperor Theodosius I was when he and his co-emperors Gratian and Valentinian II issued the Edict of Thessalonica, declaring their wish that all Roman citizens convert to Nicene Christianity.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "politics",
+   "law"
+  ]
+ },
+ {
+  "id": 466,
+  "stratum": "long_text",
+  "name": "Charles Lindbergh",
+  "year": 1927,
+  "text": "Charles Lindbergh takes off for Paris from Roosevelt Field in Long Island, N.Y., aboard the Spirit of St. Louis on the first nonstop solo flight across the Atlantic Ocean, landing .mw-parser-output .frac{white-space:nowrap}.mw-parser-output .frac .num,.mw-parser-output .frac .den{font-size:80%;line-height:0;vertical-align:super}.mw-parser-output .frac .den{vertical-align:sub}.mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}33+1⁄2 hours later.",
+  "old": "Charles Lindbergh was when he took off from Roosevelt Field in Long Island, New York, aboard the Spirit of St. Louis to complete the first nonstop solo flight across the Atlantic Ocean, landing in Paris 33 and a half hours later.",
+  "new": "Charles Lindbergh was when he took off for Paris from Roosevelt Field in Long Island, N.Y., aboard the Spirit of St. Louis on the first nonstop solo flight across the Atlantic Ocean. He landed 33½ hours later.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: 80, 0, 1, 2"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "exploration",
+   "technology"
+  ]
+ },
+ {
+  "id": 1258,
+  "stratum": "multi_person_verbs",
+  "name": "Qasem Soleimani",
+  "year": 2020,
+  "text": "Iranian General Qasem Soleimani is killed by an American airstrike near Baghdad International Airport, igniting global concerns of a potential armed conflict.",
+  "old": "Iranian General Qasem Soleimani was when he was killed by an American airstrike near Baghdad International Airport, igniting global concerns of a potential armed conflict.",
+  "new": "General Qasem Soleimani was when he was killed by an American airstrike near Baghdad International Airport. His death ignited global concerns of a potential armed conflict.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "politics"
+  ]
+ },
+ {
+  "id": 1438,
+  "stratum": "random",
+  "name": "Bernadette Soubirous",
+  "year": 1858,
+  "text": "Bernadette Soubirous's first vision of the Blessed Virgin Mary occurs in Lourdes, France.",
+  "old": "Bernadette Soubirous was when she had her first vision of the Blessed Virgin Mary in Lourdes, France.",
+  "new": "Bernadette Soubirous was when she had her first vision of the Blessed Virgin Mary in Lourdes, France.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion"
+  ]
+ },
+ {
+  "id": 1609,
+  "stratum": "random",
+  "name": "Robin Cook",
+  "year": 2003,
+  "text": "Leader of the House of Commons and Lord President of the Council, Robin Cook, resigns from the British Cabinet in disagreement with government plans for the 2003 invasion of Iraq.",
+  "old": "Leader of the House of Commons and Lord President of the Council, Robin Cook was when he resigned from the British Cabinet in disagreement with government plans for the 2003 invasion of Iraq.",
+  "new": "Robin Cook was when he resigned from the British Cabinet as Leader of the House of Commons and Lord President of the Council. He disagreed with government plans for the 2003 invasion of Iraq.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 1627,
+  "stratum": "embedded_name",
+  "name": "Reza Shah",
+  "year": 1935,
+  "text": "Shah of Iran Reza Shah Pahlavi formally asks the international community to call Persia by its native name, Iran.",
+  "old": "Shah of Iran Reza Shah Pahlavi was when he formally asked the international community to call Persia by its native name, Iran.",
+  "new": "Reza Shah was when, as Shah of Iran, he formally asked the international community to call Persia by its native name, Iran.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "name repeated right after the hinge instead of a pronoun"
+   ],
+   [
+    "facts",
+    "missing from phrase: Pahlavi"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 1647,
+  "stratum": "facts_flag",
+  "name": "Isabel Perón",
+  "year": 1976,
+  "text": "In Argentina, the armed forces overthrow the constitutional government of President Isabel Perón and start a seven-year dictatorial period self-styled the National Reorganization Process.",
+  "old": "Isabel Perón was when she was overthrown by the armed forces in Argentina, which subsequently began a seven-year dictatorial period called the National Reorganization Process.",
+  "new": "President Isabel Perón was when the armed forces overthrew her constitutional government in Argentina. It began a seven-year dictatorial period self-styled the National Reorganization Process.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military"
+  ]
+ },
+ {
+  "id": 1666,
+  "stratum": "long_text",
+  "name": "John J. Pershing",
+  "year": 1918,
+  "text": "General John J. Pershing, during World War I, cancels 42nd 'Rainbow' Division's orders to Rolampont for further training and diverted it to the occupy the Baccarat sector. Rainbow Division becomes \"the first American division to take over an entire sector on its own, which it held longer than any other American division-occupied sector alone for a period of three months\".",
+  "old": "General John J. Pershing was when he cancelled the 42nd 'Rainbow' Division's orders to Rolampont and diverted it to occupy the Baccarat sector, becoming the first American division to take over an entire sector on its own.",
+  "new": "General John J. Pershing was when, during World War I, he cancelled the 42nd 'Rainbow' Division's orders to train further at Rolampont and diverted it to occupy the Baccarat sector. It became \"the first American division to take over an entire sector on its own, which it held longer than any other American division-occupied sector alone for a period of three months\".",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 1313,
+  "stratum": "nonwestern_kw",
+  "name": "Srinivasa Ramanujan",
+  "year": 1913,
+  "text": "Indian mathematician Srinivasa Ramanujan writes his first letter to G. H. Hardy at Cambridge, stating without proof various formulae involving integrals, infinite series, and continued fractions, beginning a long correspondence between the two as well as widespread recognition of Ramanujan's results.",
+  "old": "Srinivasa Ramanujan was when he wrote his first letter to G. H. Hardy at Cambridge, stating various formulae and beginning a long correspondence.",
+  "new": "Srinivasa Ramanujan was when, as an Indian mathematician, he wrote his first letter to G. H. Hardy at Cambridge, stating without proof various formulae involving integrals, infinite series and continued fractions. It began a long correspondence between the two and widespread recognition of his results.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "style",
+    "identity label attached with 'as a/an' (reads as if it caused the event)"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "science"
+  ]
+ },
+ {
+  "id": 1962,
+  "stratum": "extended_latin",
+  "name": "Traian Băsescu",
+  "year": 2007,
+  "text": "President of Romania Traian Băsescu survives an impeachment referendum and returns to office from suspension.",
+  "old": "President of Romania Traian Băsescu was when he survived an impeachment referendum and returned to office from suspension.",
+  "new": "President Traian Băsescu was when he survived an impeachment referendum and returned from suspension to office as President of Romania.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2067,
+  "stratum": "long_text",
+  "name": "Julia Ward Howe",
+  "year": 1917,
+  "text": "The first Pulitzer Prizes are awarded: Laura E. Richards, Maude H. Elliott, and Florence Hall receive the first Pulitzer for biography (for Julia Ward Howe). Jean Jules Jusserand receives the first Pulitzer for history for his work With Americans of Past and Present Days. Herbert B. Swope receives the first Pulitzer for journalism for his work for the New York World.",
+  "old": "Julia Ward Howe was when the first Pulitzer Prize for biography was awarded to Laura E. Richards, Maude H. Elliott, and Florence Hall for their biography of her.",
+  "new": "Julia Ward Howe was when Laura E. Richards, Maude H. Elliott and Florence Hall received the first Pulitzer Prize for biography for their book about her. At the first Pulitzer Prizes, Jean Jules Jusserand also won the first history prize for With Americans of Past and Present Days, and Herbert B. Swope the first journalism prize for his work for the New York World.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Julia Ward Howe was already dead; the prize-winning biography was about her, not her own act.",
+  "subj": null,
+  "tags": [
+   "arts"
+  ]
+ },
+ {
+  "id": 2075,
+  "stratum": "extended_latin",
+  "name": "Tự Đức",
+  "year": 1862,
+  "text": "As the Treaty of Saigon is signed, ceding parts of southern Vietnam to France, the guerrilla leader Trương Định decides to defy Emperor Tự Đức of Vietnam and fight on against the Europeans.",
+  "old": "Tự Đức was when the Treaty of Saigon was signed, ceding parts of southern Vietnam to France, and the guerrilla leader Trương Định decided to defy him and fight on against the Europeans.",
+  "new": "Emperor Tự Đức was when the Treaty of Saigon was signed, ceding parts of southern Vietnam to France. The guerrilla leader Trương Định then decided to defy him and fight on against the Europeans.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": "Trương Định",
+  "tags": [
+   "military",
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2081,
+  "stratum": "facts_flag",
+  "name": "Franklin Chang Díaz",
+  "year": 2002,
+  "text": "Space Shuttle Endeavour launches on STS-111, carrying the Expedition 5 crew to the International Space Station to replace the Expedition 4 crew. Astronaut Franklin Chang-Díaz becomes the second person to have flown on seven spaceflights.",
+  "old": "Franklin Chang-Díaz was when Space Shuttle Endeavour launched on STS-111, carrying him and the Expedition 5 crew to the International Space Station to replace the Expedition 4 crew, making him the second person to have flown on seven spaceflights.",
+  "new": "Franklin Chang Díaz was when he became the second person to have flown on seven spaceflights, as Space Shuttle Endeavour launched on STS-111. The mission carried the Expedition 5 crew to the International Space Station to replace the Expedition 4 crew.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Astronaut"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space",
+   "exploration"
+  ]
+ },
+ {
+  "id": 2371,
+  "stratum": "medieval",
+  "name": "Afonso II of Portugal",
+  "year": 1212,
+  "text": "Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Berber Muslim leader Almohad, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.",
+  "old": "Afonso II of Portugal was when he, alongside Alfonso VIII of Castile, Sancho VII of Navarre, and Peter II of Aragon, defeated the Berber Muslim leader Almohad at the Battle of Las Navas de Tolosa, a significant turning point in the Reconquista and medieval Spanish history.",
+  "new": "King Afonso II of Portugal was when his forces, with those of kings Alfonso VIII of Castile, Sancho VII of Navarre and Peter II of Aragon, defeated the Berber Muslim leader Almohad at the Battle of Las Navas de Tolosa. Pope Innocent III had called European knights to a crusade, and the victory marked a significant turning point in the Reconquista and in the medieval history of Spain.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: After"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "religion",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2372,
+  "stratum": "long_text",
+  "name": "Alfonso VIII of Castile",
+  "year": 1212,
+  "text": "Battle of Las Navas de Tolosa: After Pope Innocent III calls European knights to a crusade, the forces of kings Alfonso VIII of Castile, Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal defeat those of the Berber Muslim leader Almohad, thus marking a significant turning point in the Reconquista and in the medieval history of Spain.",
+  "old": "Alfonso VIII of Castile was when he, alongside Sancho VII of Navarre, Peter II of Aragon, and Afonso II of Portugal, defeated the Berber Muslim leader Almohad at the Battle of Las Navas de Tolosa, a significant turning point in the Reconquista and medieval Spanish history.",
+  "new": "King Alfonso VIII of Castile was when his forces, with those of kings Sancho VII of Navarre, Peter II of Aragon and Afonso II of Portugal, defeated the Berber Muslim leader Almohad at the Battle of Las Navas de Tolosa. Pope Innocent III had called European knights to a crusade, and the victory marked a significant turning point in the Reconquista and in the medieval history of Spain.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: After"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military",
+   "religion",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2118,
+  "stratum": "long_text",
+  "name": "James Hood",
+  "year": 1963,
+  "text": "American Civil Rights Movement: Governor of Alabama George Wallace defiantly stands at the door of Foster Auditorium at the University of Alabama in an attempt to block two black students, Vivian Malone and James Hood, from attending that school. Later in the day, accompanied by federalized National Guard troops, they are able to register.",
+  "old": "James Hood was when Governor George Wallace of Alabama attempted to block him and Vivian Malone from attending the University of Alabama, but they successfully registered after federalized National Guard troops were deployed.",
+  "new": "James Hood was when Governor of Alabama George Wallace defiantly stood at the door of Foster Auditorium at the University of Alabama to block him and Vivian Malone, two black students, from attending. Later that day, accompanied by federalized National Guard troops, they were able to register, a moment in the American Civil Rights Movement.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "social",
+   "education",
+   "law"
+  ]
+ },
+ {
+  "id": 2262,
+  "stratum": "nonwestern_kw",
+  "name": "Jiang Zemin",
+  "year": 1997,
+  "text": "China resumes sovereignty over the city-state of Hong Kong, ending 156 years of British colonial rule. The handover ceremony is attended by British Prime Minister Tony Blair, Charles, Prince of Wales, Chinese President Jiang Zemin and U.S. Secretary of State Madeleine Albright.",
+  "old": "Chinese President Jiang Zemin was when China resumed sovereignty over Hong Kong, ending 156 years of British colonial rule at a handover ceremony attended by Tony Blair, Charles Prince of Wales, and U.S. Secretary of State Madeleine Albright.",
+  "new": "President Jiang Zemin was when he attended the ceremony as China resumed sovereignty over Hong Kong, ending 156 years of British colonial rule. British Prime Minister Tony Blair, Charles, Prince of Wales, and U.S. Secretary of State Madeleine Albright also attended the handover.",
+  "new_hard": null,
+  "new_find": [
+   [
+    "facts",
+    "missing from phrase: Chinese"
+   ]
+  ],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ },
+ {
+  "id": 2506,
+  "stratum": "nbsp_symbols",
+  "name": "Peter O'Connor",
+  "year": 1901,
+  "text": "Peter O'Connor sets the first World Athletics recognised long jump world record of 24 ft 11.75 in (7.6137 m), a record that would stand for 20 years.",
+  "old": "Peter O'Connor was when he set the first World Athletics recognised long jump world record of 24 ft 11.75 in (7.6137 m), a record that would stand for 20 years.",
+  "new": "Peter O'Connor was when he set the first World Athletics recognised long jump world record of 24 ft 11.75 in (7.6137 m). The record would stand for 20 years.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "sports"
+  ]
+ },
+ {
+  "id": 2626,
+  "stratum": "vietnamese",
+  "name": "Ngô Đình Diệm",
+  "year": 1963,
+  "text": "Buddhist crisis: As a result of the Xá Lợi Pagoda raids, the US State Department cables the United States Embassy, Saigon to encourage Army of the Republic of Vietnam generals to launch a coup against President Ngô Đình Diệm if he did not remove his brother Ngô Đình Nhu.",
+  "old": "Ngô Đình Diệm was when the US State Department encouraged a coup against him if he did not remove his brother Ngô Đình Nhu following the Xá Lợi Pagoda raids.",
+  "new": "President Ngô Đình Diệm was when, during the Buddhist crisis, the US State Department cabled the United States Embassy, Saigon to encourage Army of the Republic of Vietnam generals to launch a coup against him if he did not remove his brother Ngô Đình Nhu. The cable followed the Xá Lợi Pagoda raids.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "military",
+   "religion"
+  ]
+ },
+ {
+  "id": 2664,
+  "stratum": "random",
+  "name": "Norodom Sihanouk",
+  "year": 1959,
+  "text": "A parcel bomb sent by Ngô Đình Nhu, younger brother and chief adviser of South Vietnamese President Ngô Đình Diệm, fails to kill King Norodom Sihanouk of Cambodia.",
+  "old": "Norodom Sihanouk was when a parcel bomb sent by Ngô Đình Nhu failed to kill him.",
+  "new": "King Norodom Sihanouk was when he survived a parcel bomb sent to kill him in Cambodia. It was sent by Ngô Đình Nhu, younger brother and chief adviser of South Vietnamese President Ngô Đình Diệm.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics",
+   "royalty"
+  ]
+ },
+ {
+  "id": 2806,
+  "stratum": "quotes_parens_numbers",
+  "name": "Thurgood Marshall",
+  "year": 1961,
+  "text": "U.S. President John F. Kennedy nominates African American civil rights lawyer Thurgood Marshall to the Court of Appeals for the Second Circuit, although pro-segregation Southern senators manage to delay his confirmation until September 11, 1962.",
+  "old": "Thurgood Marshall was when President John F. Kennedy nominated him as an African American civil rights lawyer to the Court of Appeals for the Second Circuit, though pro-segregation Southern senators delayed his confirmation.",
+  "new": "Thurgood Marshall was when U.S. President John F. Kennedy nominated him, an African American civil rights lawyer, to the Court of Appeals for the Second Circuit. Pro-segregation Southern senators managed to delay his confirmation until September 11, 1962.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "law",
+   "politics",
+   "social"
+  ]
+ },
+ {
+  "id": 2827,
+  "stratum": "embedded_name",
+  "name": "Nelson Piquet",
+  "year": 2008,
+  "text": "The Singapore Grand Prix is held as Formula One's inaugural night race, with Fernando Alonso winning the event. Almost a year later it was revealed that Alonso's team-mate Nelson Piquet Jr. had been ordered to crash his car to help bring out the safety car and give Alonso the advantage and win.",
+  "old": "Nelson Piquet was when his team-mate Nelson Piquet Jr. was ordered to crash his car at the Singapore Grand Prix to help bring out the safety car and give Fernando Alonso the advantage and win.",
+  "new": "Nelson Piquet was when the Singapore Grand Prix was held as Formula One's inaugural night race, won by Fernando Alonso. Almost a year later it was revealed that Alonso's team-mate Nelson Piquet Jr. had been ordered to crash his car to bring out the safety car and give Alonso the advantage and the win.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about Nelson Piquet Jr., not Nelson Piquet.",
+  "subj": null,
+  "tags": [
+   "sports"
+  ]
+ },
+ {
+  "id": 2412,
+  "stratum": "long_text",
+  "name": "Christopher Nolan",
+  "year": 2023,
+  "text": "The Barbenheimer phenomenon begins as two major motion pictures, Greta Gerwig's fantasy comedy Barbie and Christopher Nolan's epic biographical thriller Oppenheimer, are released in theaters on the same day and audiences, instead of creating a rivalry between the extremely dissimilar films, instead attend and praise both as an informal, surreal double feature.",
+  "old": "Christopher Nolan was when his epic biographical thriller Oppenheimer was released alongside Greta Gerwig's fantasy comedy Barbie, sparking the Barbenheimer phenomenon as audiences attended and praised both films.",
+  "new": "Christopher Nolan was when his epic biographical thriller Oppenheimer was released in theaters on the same day as Greta Gerwig's fantasy comedy Barbie, starting the Barbenheimer phenomenon. Instead of creating a rivalry between the extremely dissimilar films, audiences attended and praised both as an informal, surreal double feature.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "film"
+  ]
+ },
+ {
+  "id": 2430,
+  "stratum": "vietnamese",
+  "name": "Phạm Tuân",
+  "year": 1980,
+  "text": "Phạm Tuân becomes the first Vietnamese citizen and the first Asian in space when he flies aboard the Soyuz 37 mission as an Intercosmos Research Cosmonaut.",
+  "old": "Phạm Tuân was when he became the first Vietnamese citizen and the first Asian in space, flying aboard the Soyuz 37 mission as an Intercosmos Research Cosmonaut.",
+  "new": "Phạm Tuân was when he became the first Vietnamese citizen and the first Asian in space, flying aboard the Soyuz 37 mission as an Intercosmos Research Cosmonaut.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "space",
+   "exploration"
+  ]
+ },
+ {
+  "id": 2454,
+  "stratum": "embedded_name",
+  "name": "John Howard",
+  "year": 1953,
+  "text": "Arizona Governor John Howard Pyle orders an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona, which becomes known as the Short Creek raid.",
+  "old": "John Howard was when Arizona Governor John Howard Pyle ordered an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona, which became known as the Short Creek raid.",
+  "new": "John Howard was when Arizona Governor John Howard Pyle ordered an anti-polygamy law enforcement crackdown on residents of Short Creek, Arizona. It became known as the Short Creek raid.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": "Text is about John Howard Pyle, not John Howard.",
+  "subj": null,
+  "tags": [
+   "law",
+   "religion"
+  ]
+ },
+ {
+  "id": 2469,
+  "stratum": "random",
+  "name": "Frederick Henry",
+  "year": 1635,
+  "text": "Eighty Years' War: The Siege of Schenkenschans begins; Frederick Henry, Prince of Orange, begins the recapture of the strategically important fortress from the Spanish Army.",
+  "old": "Frederick Henry, Prince of Orange was when he began the recapture of the strategically important fortress at Schenkenschans from the Spanish Army during the Eighty Years' War.",
+  "new": "Frederick Henry was when, as Prince of Orange, he began the Siege of Schenkenschans during the Eighty Years' War, setting out to recapture the strategically important fortress from the Spanish Army.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "military"
+  ]
+ },
+ {
+  "id": 2895,
+  "stratum": "nonwestern_kw",
+  "name": "B. R. Ambedkar",
+  "year": 1956,
+  "text": "Dr. B. R. Ambedkar, leader of India's Untouchable caste, converts to Buddhism along with 385,000 of his followers (see Neo-Buddhism).",
+  "old": "Dr. B. R. Ambedkar was when he converted to Buddhism along with 385,000 of his followers.",
+  "new": "B. R. Ambedkar was when, as leader of India's Untouchable caste, he converted to Buddhism along with 385,000 of his followers, a movement known as Neo-Buddhism.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "religion",
+   "social"
+  ]
+ },
+ {
+  "id": 2940,
+  "stratum": "random",
+  "name": "Moshe Dayan",
+  "year": 1979,
+  "text": "Moshe Dayan resigns from the Israeli government because of strong disagreements with Prime Minister Menachem Begin over policy towards the Arabs.",
+  "old": "Moshe Dayan was when he resigned from the Israeli government due to strong disagreements with Prime Minister Menachem Begin over policy towards the Arabs.",
+  "new": "Moshe Dayan was when he resigned from the Israeli government over strong disagreements with Prime Minister Menachem Begin about policy towards the Arabs.",
+  "new_hard": null,
+  "new_find": [],
+  "old_hard": null,
+  "match": null,
+  "subj": null,
+  "tags": [
+   "politics"
+  ]
+ }
+]

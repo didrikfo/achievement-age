@@ -1,3 +1,4 @@
+from ingest.enrichment import REWORD_PROMPT_VERSION
 # tests/test_backfill_event_enrichment.py
 import json
 from unittest.mock import MagicMock, patch
@@ -54,20 +55,23 @@ def test_resolve_event_update_applies_valid_tags_and_subject_correction():
 
     update, tags, review_entries = resolve_event_update(event, result, births_lookup)
 
-    assert update["event_phrase"] == "he hoisted the flag"
+    # The phrase was written about the original subject, so it is held back
+    # (and the row left below the current prompt version) while the corrected
+    # subject and the tags are still written.
+    assert "event_phrase" not in update
     assert update["name"] == "John Adams"
     assert update["age_days"] > 0
     assert tags == ["military"]
-    assert review_entries == []
+    assert [entry["issue_type"] for entry in review_entries] == ["format"]
 
 
 def test_resolve_event_update_flags_invalid_tags_but_still_writes_phrase():
-    event = {"id": 3, "text": "did a thing", "year": 2000, "month": 1, "day": 1}
-    result = {"event_phrase": "he did a thing", "tags": ["not-a-real-tag"], "suggested_subject": None}
+    event = {"id": 3, "name": "Someone", "text": "did a thing", "year": 2000, "month": 1, "day": 1}
+    result = {"event_phrase": "Someone was when he did a thing.", "tags": ["not-a-real-tag"], "suggested_subject": None}
 
     update, tags, review_entries = resolve_event_update(event, result, births_lookup={})
 
-    assert update == {"event_phrase": "he did a thing"}
+    assert update == {"event_phrase": "Someone was when he did a thing.", "reword_prompt_version": REWORD_PROMPT_VERSION}
     assert tags == []
     assert len(review_entries) == 1
     assert review_entries[0]["issue_type"] == "tags"
@@ -118,7 +122,7 @@ def test_merge_chunk_falls_back_to_name_text_match_when_result_has_no_id(tmp_pat
 
     # A subagent that faithfully followed a prompt lacking `id` in its output schema -
     # no "id" key at all, so the id-keyed lookup alone would miss this event entirely.
-    result = [{"name": "Ada Lovelace", "text": "did X", "event_phrase": "she did X", "tags": ["science"]}]
+    result = [{"name": "Ada Lovelace", "text": "did X", "event_phrase": "Ada Lovelace was when she did X.", "tags": ["science"]}]
     result_path = tmp_path / "chunk_0000_result.json"
     result_path.write_text(json.dumps(result), encoding="utf-8")
 
@@ -131,7 +135,9 @@ def test_merge_chunk_falls_back_to_name_text_match_when_result_has_no_id(tmp_pat
         merged_count = merge_chunk(chunk_path, result_path, review_path=review_path)
 
     assert merged_count == 1
-    mock_client._table_mocks["events"].update.assert_called_once_with({"event_phrase": "she did X"})
+    mock_client._table_mocks["events"].update.assert_called_once_with(
+        {"event_phrase": "Ada Lovelace was when she did X.", "reword_prompt_version": REWORD_PROMPT_VERSION}
+    )
     mock_client._table_mocks["events"].update.return_value.eq.assert_called_once_with("id", 5)
     mock_client._table_mocks["event_tags"].insert.assert_called_once_with([{"event_id": 5, "tag_id": 1}])
     assert not review_path.exists()
@@ -146,8 +152,8 @@ def test_merge_chunk_continues_past_a_per_event_failure_and_still_flushes_review
     chunk_path.write_text(json.dumps(chunk), encoding="utf-8")
 
     result = [
-        {"id": 1, "event_phrase": "they did A", "tags": ["science"]},
-        {"id": 2, "event_phrase": "they did B", "tags": ["science"]},
+        {"id": 1, "event_phrase": "Person One was when they did A.", "tags": ["science"]},
+        {"id": 2, "event_phrase": "Person Two was when they did B.", "tags": ["science"]},
     ]
     result_path = tmp_path / "chunk_0000_result.json"
     result_path.write_text(json.dumps(result), encoding="utf-8")
@@ -217,7 +223,7 @@ def test_merge_chunk_upserts_person_and_sets_person_id_on_accepted_correction(tm
     assert update_payload["name"] == "John Adams"
     assert update_payload["person_id"] == 99
     assert update_payload["age_days"] > 0
-    assert update_payload["event_phrase"] == "he hoisted the flag"
+    assert "event_phrase" not in update_payload
 
 
 from ingest.backfill_event_enrichment import pending_phrasing_events
@@ -306,7 +312,8 @@ def test_resolve_event_update_phrasing_mode_flags_a_malformed_phrase():
 
     update, _tags, review_entries = resolve_event_update(event, result, births_lookup={}, mode="phrasing")
 
-    assert update["event_phrase"] == "she published her notes"
+    # Nothing is written: the stored phrase stays and the row stays queued.
+    assert update is None
     assert [entry["issue_type"] for entry in review_entries] == ["format"]
 
 

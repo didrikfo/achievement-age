@@ -46,7 +46,7 @@ def test_load_births_lookup_indexes_by_normalized_name(tmp_path):
         '[{"name": "Ada Lovelace", "year": "1815", "month": "12", "day": "10"}]', encoding="utf-8"
     )
     lookup = load_births_lookup(births_path)
-    assert lookup == {"ada lovelace": {"name": "Ada Lovelace", "year": 1815, "month": 12, "day": 10}}
+    assert lookup == {"ada lovelace": {"name": "Ada Lovelace", "year": 1815, "month": 12, "day": 10, "death_year": None}}
 
 
 def test_validate_tags_keeps_valid_tags_case_insensitive():
@@ -222,10 +222,10 @@ def test_check_facts_preserved_deduplicates_repeated_tokens():
     assert check_facts_preserved(text, phrase) == ["Prussia", "Austria"]
 
 
-def test_reword_prompt_version_is_two():
+def test_reword_prompt_version_is_three():
     from ingest.enrichment import REWORD_PROMPT_VERSION
 
-    assert REWORD_PROMPT_VERSION == 2
+    assert REWORD_PROMPT_VERSION == 3
 
 
 def test_build_prompt_asks_for_a_name_onward_phrase_with_titles():
@@ -233,8 +233,9 @@ def test_build_prompt_asks_for_a_name_onward_phrase_with_titles():
     # The hinge, the freedom to restructure, and title placement are the three
     # things this rewrite exists to convey; the old fixed opening must be gone.
     assert "was when" in prompt
-    assert "title, rank, honorific" in prompt
-    assert "Preserving the source's sentence structure is not a goal" in prompt
+    assert "one short title or office" in prompt
+    assert "Restructure freely" in prompt
+    assert "match_problem" in prompt
     assert "Don't capitalize the first word" not in prompt
     assert "The same age that" not in prompt
 
